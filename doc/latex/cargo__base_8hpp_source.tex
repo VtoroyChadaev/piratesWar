@@ -1,0 +1,37 @@
+\doxysection{cargo\+\_\+base.\+hpp}
+\hypertarget{cargo__base_8hpp_source}{}\label{cargo__base_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Base/cargo\_base.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Base/cargo\_base.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ CARGO\_BASE\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ CARGO\_BASE\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}base.hpp"{}}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCargoBase}{CargoBase}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{structBase}{Base}}\ \{}
+\DoxyCodeLine{00007\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00008\ \ \ \textcolor{keywordtype}{double}\ width\_;}
+\DoxyCodeLine{00009\ \ \ \textcolor{keywordtype}{double}\ height\_;}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00012\ \ \ \textcolor{keywordtype}{double}\ width()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ width\_;\ \}}
+\DoxyCodeLine{00013\ \ \ \textcolor{keywordtype}{double}\ height()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ height\_;\ \}}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \ \ \mbox{\hyperlink{classCargoBase}{CargoBase}}()\ \{\};}
+\DoxyCodeLine{00016\ \ \ \mbox{\hyperlink{classCargoBase}{CargoBase}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&p,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&width,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&height)}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ :\ \mbox{\hyperlink{structBase}{Base}}(p),\ width\_(width),\ height\_(height)\ \{\};}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \ \ \textcolor{keywordtype}{bool}\ check\_arrival(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&point)\textcolor{keyword}{\ const\ override}\{}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keywordtype}{double}\ left\_side\ =\ coords\_.x\_\ -\/\ width\_\ /\ 2;}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordtype}{double}\ right\_side\ =\ coords\_.x\_\ +\ width\_\ /\ 2;}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordtype}{double}\ bottom\_side\ =\ coords\_.y\_\ -\/\ height\_\ /\ 2;}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{double}\ upper\_side\ =\ coords\_.y\_\ +\ height\_\ /\ 2;}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordtype}{bool}\ in\_weidth\ =\ point.x\_\ >=\ left\_side\ \&\&\ point.x\_\ <=\ right\_side;}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{bool}\ in\_height\ =\ point.y\_\ >=\ bottom\_side\ \&\&\ point.y\_\ <=\ upper\_side;}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordflow}{return}\ in\_weidth\ \&\&\ in\_height;}
+\DoxyCodeLine{00028\ \ \ \};}
+\DoxyCodeLine{00029\ \};}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ CARGO\_BASE\_HPP}}
+
+\end{DoxyCode}

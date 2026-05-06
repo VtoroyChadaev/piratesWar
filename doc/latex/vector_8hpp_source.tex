@@ -1,0 +1,310 @@
+\doxysection{vector.\+hpp}
+\hypertarget{vector_8hpp_source}{}\label{vector_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Table/vector.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Table/vector.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ VECTOR\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ VECTOR\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <iterator>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <stdexcept>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{namespace\ }vector\ \{}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00012\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classvector_1_1Vector}{Vector}}\ \{}
+\DoxyCodeLine{00013\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00017\ \ \ \mbox{\hyperlink{classvector_1_1Vector_a2fd659051e2790ec74cb0d640752f450}{Vector}}()\ :\ \mbox{\hyperlink{classvector_1_1Vector_a45ca45c4d541c1c85b8b27d5124f310f}{size\_}}(0),\ capacity\_(0),\ \mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}}(nullptr)\ \{\};}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00023\ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classvector_1_1Vector_a56d54129185faccbba190ad962c238b6}{Vector}}(\textcolor{keyword}{const}\ std::vector<T>\ \&elems);}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00029\ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classvector_1_1Vector_a6a59e748584997cf16ab6102438180ee}{Vector}}(\textcolor{keyword}{const}\ T\ \&elem);}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00035\ \ \ \mbox{\hyperlink{classvector_1_1Vector_a4034b0e9b6acc20953aedf49740ac5e4}{Vector}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classvector_1_1Vector}{Vector}}\ \&vec);}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00041\ \ \ \mbox{\hyperlink{classvector_1_1Vector_a97f4deabad7688f5ed4c0b077062c2db}{Vector}}(\mbox{\hyperlink{classvector_1_1Vector}{Vector}}\ \&\&vec)\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00047\ \ \ \mbox{\hyperlink{classvector_1_1Vector}{Vector}}\ \&\mbox{\hyperlink{classvector_1_1Vector_ab03b6025d156e1cd2dc388c2aabceb5d}{operator=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classvector_1_1Vector}{Vector}}\ \&vec);}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00053\ \ \ \mbox{\hyperlink{classvector_1_1Vector}{Vector}}\ \&\mbox{\hyperlink{classvector_1_1Vector_a4719404246d60377ad5c23af656941ec}{operator=}}(\mbox{\hyperlink{classvector_1_1Vector}{Vector}}\ \&\&vec)\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00059\ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{classvector_1_1Vector_a0c7d26966f32b668ce502f6bd48d3a63}{size}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classvector_1_1Vector_a45ca45c4d541c1c85b8b27d5124f310f}{size\_}};\ \}}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00065\ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{classvector_1_1Vector_aff3a9eae2265d9e66e36b4331f09cfb8}{capacity}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ capacity\_;\ \}}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00072\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classvector_1_1Vector_a799449fa1b63fddc29d696cebed38f79}{reserve}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ new\_capacity);}
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00079\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classvector_1_1Vector_a5f17ab8baf361ff4285e2d46ecea7c90}{append}}(\textcolor{keyword}{const}\ T\ \&elem);}
+\DoxyCodeLine{00080\ \ \ }
+\DoxyCodeLine{00086\ \ \ \mbox{\hyperlink{classvector_1_1Vector}{Vector}}\ \&\mbox{\hyperlink{classvector_1_1Vector_a487c494735697acf64a34194f94afce3}{operator+=}}(\textcolor{keyword}{const}\ T\ \&elem);}
+\DoxyCodeLine{00087\ }
+\DoxyCodeLine{00093\ \ \ T\ \&\mbox{\hyperlink{classvector_1_1Vector_aeef141d800eb5fef69f542f0b1dfcae2}{operator[]}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ elem\_index);}
+\DoxyCodeLine{00094\ }
+\DoxyCodeLine{00100\ \ \ \textcolor{keyword}{const}\ T\ \&\mbox{\hyperlink{classvector_1_1Vector_ab0a4712eea60f1718a29771762eef0b7}{operator[]}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ elem\_index)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00101\ }
+\DoxyCodeLine{00107\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classvector_1_1Vector_ad7567275163cd795445a7deb14e85b78}{remove}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ elem\_index);}
+\DoxyCodeLine{00108\ }
+\DoxyCodeLine{00109\ \ \ \mbox{\hyperlink{classvector_1_1Vector}{\string~Vector}}()\ \{\ \textcolor{keyword}{delete}[]\ \mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}};\ \}}
+\DoxyCodeLine{00110\ }
+\DoxyCodeLine{00114\ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}}\ \{}
+\DoxyCodeLine{00115\ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00116\ \ \ \ \ \textcolor{keyword}{using\ }iterator\_category\ =\ std::random\_access\_iterator\_tag;}
+\DoxyCodeLine{00117\ \ \ \ \ \textcolor{keyword}{using\ }value\_type\ =\ T;}
+\DoxyCodeLine{00118\ \ \ \ \ \textcolor{keyword}{using\ }difference\_type\ =\ std::ptrdiff\_t;}
+\DoxyCodeLine{00119\ \ \ \ \ \textcolor{keyword}{using\ }pointer\ =\ T\ *;}
+\DoxyCodeLine{00120\ \ \ \ \ \textcolor{keyword}{using\ }reference\ =\ T\ \&;}
+\DoxyCodeLine{00121\ }
+\DoxyCodeLine{00126\ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}(pointer\ ptr)\ :\ ptr\_(ptr)\ \{\}}
+\DoxyCodeLine{00127\ }
+\DoxyCodeLine{00128\ \ \ \ \ reference\ operator*()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ *ptr\_;\ \}}
+\DoxyCodeLine{00129\ }
+\DoxyCodeLine{00130\ \ \ \ \ pointer\ operator-\/>()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ ptr\_;\ \}}
+\DoxyCodeLine{00131\ }
+\DoxyCodeLine{00132\ \ \ \ \ \textcolor{comment}{//\ PreIncrement}}
+\DoxyCodeLine{00133\ \ \ \ \ Iterator\ \&operator++()\ \{}
+\DoxyCodeLine{00134\ \ \ \ \ \ \ ++ptr\_;}
+\DoxyCodeLine{00135\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00136\ \ \ \ \ \}}
+\DoxyCodeLine{00137\ }
+\DoxyCodeLine{00138\ \ \ \ \ \textcolor{comment}{//\ PostIncrement}}
+\DoxyCodeLine{00139\ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}\ operator++(\textcolor{keywordtype}{int})\ \{}
+\DoxyCodeLine{00140\ \ \ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}\ temp\ =\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00141\ \ \ \ \ \ \ ++(*this);}
+\DoxyCodeLine{00142\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ temp;}
+\DoxyCodeLine{00143\ \ \ \ \ \}}
+\DoxyCodeLine{00144\ }
+\DoxyCodeLine{00145\ \ \ \ \ \textcolor{comment}{//\ PreDecrement}}
+\DoxyCodeLine{00146\ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}\ \&operator-\/-\/()\ \{}
+\DoxyCodeLine{00147\ \ \ \ \ \ \ -\/-\/ptr\_;}
+\DoxyCodeLine{00148\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00149\ \ \ \ \ \}}
+\DoxyCodeLine{00150\ }
+\DoxyCodeLine{00151\ \ \ \ \ \textcolor{comment}{//\ PostDecrement}}
+\DoxyCodeLine{00152\ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}\ operator-\/-\/(\textcolor{keywordtype}{int})\ \{}
+\DoxyCodeLine{00153\ \ \ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}\ temp\ =\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00154\ \ \ \ \ \ \ -\/-\/(*this);}
+\DoxyCodeLine{00155\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ temp;}
+\DoxyCodeLine{00156\ \ \ \ \ \}}
+\DoxyCodeLine{00157\ }
+\DoxyCodeLine{00158\ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}\ \&operator+=(difference\_type\ n)\ \{}
+\DoxyCodeLine{00159\ \ \ \ \ \ \ ptr\_\ +=\ n;}
+\DoxyCodeLine{00160\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00161\ \ \ \ \ \}}
+\DoxyCodeLine{00162\ }
+\DoxyCodeLine{00163\ \ \ \ \ \textcolor{comment}{//\ new\_it\ =\ it\ +\ n;}}
+\DoxyCodeLine{00164\ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}\ operator+(difference\_type\ n)\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}(ptr\_\ +\ n);\ \}}
+\DoxyCodeLine{00165\ }
+\DoxyCodeLine{00166\ \ \ \ \ \textcolor{comment}{//\ new\_it\ =\ n\ +\ it;}}
+\DoxyCodeLine{00167\ \ \ \ \ \textcolor{keyword}{friend}\ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}\ operator+(difference\_type\ n,\ \textcolor{keyword}{const}\ Iterator\ \&it)\ \{}
+\DoxyCodeLine{00168\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}(it.ptr\_\ +\ n);}
+\DoxyCodeLine{00169\ \ \ \ \ \}}
+\DoxyCodeLine{00170\ }
+\DoxyCodeLine{00171\ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}\ \&operator-\/=(difference\_type\ n)\ \{}
+\DoxyCodeLine{00172\ \ \ \ \ \ \ ptr\_\ -\/=\ n;}
+\DoxyCodeLine{00173\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00174\ \ \ \ \ \}}
+\DoxyCodeLine{00175\ }
+\DoxyCodeLine{00176\ \ \ \ \ \textcolor{comment}{//\ new\_it\ =\ it\ -\/\ n;}}
+\DoxyCodeLine{00177\ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}\ operator-\/(difference\_type\ n)\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}}(ptr\_\ -\/\ n);\ \}}
+\DoxyCodeLine{00178\ }
+\DoxyCodeLine{00179\ \ \ \ \ \textcolor{comment}{//\ diff\ =\ it\ -\/\ other\_it}}
+\DoxyCodeLine{00180\ \ \ \ \ difference\_type\ operator-\/(\textcolor{keyword}{const}\ Iterator\ \&other)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00181\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ ptr\_\ -\/\ other.ptr\_;}
+\DoxyCodeLine{00182\ \ \ \ \ \}}
+\DoxyCodeLine{00183\ }
+\DoxyCodeLine{00184\ \ \ \ \ \textcolor{keywordtype}{bool}\ operator==(\textcolor{keyword}{const}\ Iterator\ \&other)\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ ptr\_\ ==\ other.ptr\_;\ \}}
+\DoxyCodeLine{00185\ \ \ \ \ \textcolor{keywordtype}{bool}\ operator!=(\textcolor{keyword}{const}\ Iterator\ \&other)\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ ptr\_\ !=\ other.ptr\_;\ \}}
+\DoxyCodeLine{00186\ \ \ \ \ \textcolor{keywordtype}{bool}\ operator<(\textcolor{keyword}{const}\ Iterator\ \&other)\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ ptr\_\ <\ other.ptr\_;\ \}}
+\DoxyCodeLine{00187\ \ \ \ \ \textcolor{keywordtype}{bool}\ operator<=(\textcolor{keyword}{const}\ Iterator\ \&other)\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ ptr\_\ <=\ other.ptr\_;\ \}}
+\DoxyCodeLine{00188\ \ \ \ \ \textcolor{keywordtype}{bool}\ operator>(\textcolor{keyword}{const}\ Iterator\ \&other)\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ ptr\_\ >\ other.ptr\_;\ \}}
+\DoxyCodeLine{00189\ \ \ \ \ \textcolor{keywordtype}{bool}\ operator>=(\textcolor{keyword}{const}\ Iterator\ \&other)\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ ptr\_\ >=\ other.ptr\_;\ \}}
+\DoxyCodeLine{00190\ }
+\DoxyCodeLine{00191\ \ \ \ \ std::strong\_ordering\ operator<=>(\textcolor{keyword}{const}\ Iterator\ \&other)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00192\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ ptr\_\ <=>\ other.ptr\_;}
+\DoxyCodeLine{00193\ \ \ \ \ \}}
+\DoxyCodeLine{00194\ }
+\DoxyCodeLine{00195\ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00196\ \ \ \ \ pointer\ ptr\_;\ }
+\DoxyCodeLine{00197\ \ \ \};}
+\DoxyCodeLine{00198\ }
+\DoxyCodeLine{00199\ \ \ Iterator\ begin()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ Iterator(\mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}});\ \}}
+\DoxyCodeLine{00200\ }
+\DoxyCodeLine{00201\ \ \ Iterator\ end()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ Iterator(\mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}}\ +\ \mbox{\hyperlink{classvector_1_1Vector_a45ca45c4d541c1c85b8b27d5124f310f}{size\_}});\ \}}
+\DoxyCodeLine{00202\ }
+\DoxyCodeLine{00203\ \ \ std::reverse\_iterator<Iterator>\ rbegin()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00204\ \ \ \ \ \textcolor{keywordflow}{return}\ std::reverse\_iterator<Iterator>(end());}
+\DoxyCodeLine{00205\ \ \ \}}
+\DoxyCodeLine{00206\ }
+\DoxyCodeLine{00207\ \ \ std::reverse\_iterator<Iterator>\ rend()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00208\ \ \ \ \ \textcolor{keywordflow}{return}\ std::reverse\_iterator<Iterator>(begin());}
+\DoxyCodeLine{00209\ \ \ \}}
+\DoxyCodeLine{00210\ \ \ }
+\DoxyCodeLine{00211\ \ \ T\ *\mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}};\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00212\ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{classvector_1_1Vector_a45ca45c4d541c1c85b8b27d5124f310f}{size\_}};\ \ \ \ \ }
+\DoxyCodeLine{00213\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00214\ \ \ \textcolor{keywordtype}{size\_t}\ capacity\_;\ }
+\DoxyCodeLine{00215\ \};}
+\DoxyCodeLine{00216\ }
+\DoxyCodeLine{00219\ }
+\DoxyCodeLine{00220\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ \mbox{\hyperlink{classvector_1_1Vector_a2fd659051e2790ec74cb0d640752f450}{Vector<T>::Vector}}(\textcolor{keyword}{const}\ std::vector<T>\ \&elems)\ \{}
+\DoxyCodeLine{00221\ \ \ capacity\_\ =\ elems.size();}
+\DoxyCodeLine{00222\ \ \ size\_\ =\ capacity\_;}
+\DoxyCodeLine{00223\ }
+\DoxyCodeLine{00224\ \ \ \textcolor{keywordflow}{if}\ (!size\_)\ \{}
+\DoxyCodeLine{00225\ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00226\ \ \ \}}
+\DoxyCodeLine{00227\ }
+\DoxyCodeLine{00228\ \ \ elems\_\ =\ \textcolor{keyword}{new}\ T[capacity\_];}
+\DoxyCodeLine{00229\ }
+\DoxyCodeLine{00230\ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{size\_t}\ i\ =\ 0;\ i\ <\ size\_;\ ++i)\ \{}
+\DoxyCodeLine{00231\ \ \ \ \ elems\_[i]\ =\ elems[i];}
+\DoxyCodeLine{00232\ \ \ \}}
+\DoxyCodeLine{00233\ \}}
+\DoxyCodeLine{00234\ }
+\DoxyCodeLine{00235\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ \mbox{\hyperlink{classvector_1_1Vector_a2fd659051e2790ec74cb0d640752f450}{Vector<T>::Vector}}(\textcolor{keyword}{const}\ T\ \&elem)\ \{}
+\DoxyCodeLine{00236\ \ \ capacity\_\ =\ 1;}
+\DoxyCodeLine{00237\ \ \ size\_\ =\ 1;}
+\DoxyCodeLine{00238\ \ \ elems\_\ =\ \textcolor{keyword}{new}\ T[capacity\_];}
+\DoxyCodeLine{00239\ \ \ elems\_[size\_\ -\/\ 1]\ =\ elem;}
+\DoxyCodeLine{00240\ \}}
+\DoxyCodeLine{00241\ }
+\DoxyCodeLine{00242\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{00243\ \mbox{\hyperlink{classvector_1_1Vector_a2fd659051e2790ec74cb0d640752f450}{Vector<T>::Vector}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classvector_1_1Vector}{Vector}}\ \&vec)}
+\DoxyCodeLine{00244\ \ \ \ \ :\ size\_(vec.size\_),\ capacity\_(vec.capacity\_),\ elems\_(nullptr)\ \{}
+\DoxyCodeLine{00245\ \ \ \textcolor{keywordflow}{if}\ (capacity\_)\ \{}
+\DoxyCodeLine{00246\ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}}\ =\ \textcolor{keyword}{new}\ T[capacity\_];}
+\DoxyCodeLine{00247\ }
+\DoxyCodeLine{00248\ \ \ \ \ std::copy(vec.\mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}},\ vec.\mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}}\ +\ \mbox{\hyperlink{classvector_1_1Vector_a45ca45c4d541c1c85b8b27d5124f310f}{size\_}},\ \mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}});}
+\DoxyCodeLine{00249\ \ \ \}}
+\DoxyCodeLine{00250\ \}}
+\DoxyCodeLine{00251\ }
+\DoxyCodeLine{00252\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{00253\ \mbox{\hyperlink{classvector_1_1Vector_a2fd659051e2790ec74cb0d640752f450}{Vector<T>::Vector}}(\mbox{\hyperlink{classvector_1_1Vector}{Vector}}\ \&\&vec)\ noexcept}
+\DoxyCodeLine{00254\ \ \ \ \ :\ size\_(vec.size\_),\ capacity\_(vec.capacity\_),\ elems\_(vec.elems\_)\ \{}
+\DoxyCodeLine{00255\ \ \ vec.capacity\_\ =\ 0;}
+\DoxyCodeLine{00256\ \ \ vec.size\_\ =\ 0;}
+\DoxyCodeLine{00257\ \ \ vec.elems\_\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00258\ \}}
+\DoxyCodeLine{00259\ }
+\DoxyCodeLine{00260\ \textcolor{comment}{//\ strong\ exception\ safety}}
+\DoxyCodeLine{00261\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ \mbox{\hyperlink{classvector_1_1Vector}{Vector<T>}}\ \&\mbox{\hyperlink{classvector_1_1Vector_ab03b6025d156e1cd2dc388c2aabceb5d}{Vector<T>::operator=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classvector_1_1Vector}{Vector<T>}}\ \&vec)\ \{}
+\DoxyCodeLine{00262\ \ \ \textcolor{keywordflow}{if}\ (\textcolor{keyword}{this}\ !=\ \&vec)\ \{}
+\DoxyCodeLine{00263\ \ \ \ \ \textcolor{keywordflow}{if}\ (vec.\mbox{\hyperlink{classvector_1_1Vector_a0c7d26966f32b668ce502f6bd48d3a63}{size}}()\ !=\ 0)\ \{}
+\DoxyCodeLine{00264\ \ \ \ \ \ \ T\ *new\_elems\ =\ \textcolor{keyword}{new}\ T[vec.\mbox{\hyperlink{classvector_1_1Vector_aff3a9eae2265d9e66e36b4331f09cfb8}{capacity}}()];}
+\DoxyCodeLine{00265\ }
+\DoxyCodeLine{00266\ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (elems\_)\ \{}
+\DoxyCodeLine{00267\ \ \ \ \ \ \ \ \ \textcolor{keyword}{delete}[]\ elems\_;}
+\DoxyCodeLine{00268\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00269\ }
+\DoxyCodeLine{00270\ \ \ \ \ \ \ elems\_\ =\ new\_elems;}
+\DoxyCodeLine{00271\ \ \ \ \ \ \ size\_\ =\ vec.\mbox{\hyperlink{classvector_1_1Vector_a45ca45c4d541c1c85b8b27d5124f310f}{size\_}};}
+\DoxyCodeLine{00272\ \ \ \ \ \ \ capacity\_\ =\ vec.capacity\_;}
+\DoxyCodeLine{00273\ }
+\DoxyCodeLine{00274\ \ \ \ \ \ \ std::copy(vec.begin(),\ vec.end(),\ this-\/>begin());}
+\DoxyCodeLine{00275\ \ \ \ \ \}}
+\DoxyCodeLine{00276\ \ \ \}}
+\DoxyCodeLine{00277\ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00278\ \}}
+\DoxyCodeLine{00279\ }
+\DoxyCodeLine{00280\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ \mbox{\hyperlink{classvector_1_1Vector}{Vector<T>}}\ \&\mbox{\hyperlink{classvector_1_1Vector_ab03b6025d156e1cd2dc388c2aabceb5d}{Vector<T>::operator=}}(\mbox{\hyperlink{classvector_1_1Vector}{Vector<T>}}\ \&\&vec)\ \textcolor{keyword}{noexcept}\ \{}
+\DoxyCodeLine{00281\ \ \ \textcolor{keywordflow}{if}\ (elems\_)\ \{}
+\DoxyCodeLine{00282\ \ \ \ \ \textcolor{keyword}{delete}[]\ elems\_;}
+\DoxyCodeLine{00283\ \ \ \}}
+\DoxyCodeLine{00284\ }
+\DoxyCodeLine{00285\ \ \ size\_\ =\ vec.\mbox{\hyperlink{classvector_1_1Vector_a45ca45c4d541c1c85b8b27d5124f310f}{size\_}};}
+\DoxyCodeLine{00286\ \ \ capacity\_\ =\ vec.capacity\_;}
+\DoxyCodeLine{00287\ \ \ elems\_\ =\ vec.elems\_;}
+\DoxyCodeLine{00288\ \ \ vec.elems\_\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00289\ \ \ vec.size\_\ =\ 0;}
+\DoxyCodeLine{00290\ \ \ vec.capacity\_\ =\ 0;}
+\DoxyCodeLine{00291\ }
+\DoxyCodeLine{00292\ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00293\ \}}
+\DoxyCodeLine{00294\ }
+\DoxyCodeLine{00295\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classvector_1_1Vector_a799449fa1b63fddc29d696cebed38f79}{Vector<T>::reserve}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ new\_capacity)\ \{}
+\DoxyCodeLine{00296\ \ \ \textcolor{keywordflow}{if}\ (new\_capacity\ ==\ capacity\_)\ \{}
+\DoxyCodeLine{00297\ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00298\ \ \ \}}
+\DoxyCodeLine{00299\ }
+\DoxyCodeLine{00300\ \ \ \textcolor{keywordflow}{if}\ (new\_capacity\ <\ size\_)\ \{}
+\DoxyCodeLine{00301\ \ \ \ \ \textcolor{keywordflow}{throw}\ std::logic\_error(\textcolor{stringliteral}{"{}Can't\ reserve\ less\ capacity\ than\ size"{}});}
+\DoxyCodeLine{00302\ \ \ \}}
+\DoxyCodeLine{00303\ }
+\DoxyCodeLine{00304\ \ \ \textcolor{keywordflow}{if}\ (new\_capacity\ <\ capacity\_)\ \{}
+\DoxyCodeLine{00305\ \ \ \ \ capacity\_\ =\ new\_capacity;}
+\DoxyCodeLine{00306\ \ \ \}}
+\DoxyCodeLine{00307\ }
+\DoxyCodeLine{00308\ \ \ T\ *new\_elems\ =\ \textcolor{keyword}{new}\ T[new\_capacity];}
+\DoxyCodeLine{00309\ }
+\DoxyCodeLine{00310\ \ \ std::copy(elems\_,\ elems\_\ +\ size\_,\ new\_elems);}
+\DoxyCodeLine{00311\ }
+\DoxyCodeLine{00312\ \ \ \textcolor{keywordflow}{if}\ (elems\_)\ \{}
+\DoxyCodeLine{00313\ \ \ \ \ \textcolor{keyword}{delete}[]\ elems\_;}
+\DoxyCodeLine{00314\ \ \ \}}
+\DoxyCodeLine{00315\ }
+\DoxyCodeLine{00316\ \ \ elems\_\ =\ new\_elems;}
+\DoxyCodeLine{00317\ \ \ capacity\_\ =\ new\_capacity;}
+\DoxyCodeLine{00318\ \}}
+\DoxyCodeLine{00319\ }
+\DoxyCodeLine{00320\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classvector_1_1Vector_a5f17ab8baf361ff4285e2d46ecea7c90}{Vector<T>::append}}(\textcolor{keyword}{const}\ T\ \&elem)\ \{}
+\DoxyCodeLine{00321\ \ \ \textcolor{keywordflow}{if}\ (!elems\_)\ \{}
+\DoxyCodeLine{00322\ \ \ \ \ elems\_\ =\ \textcolor{keyword}{new}\ T[++(capacity\_)];}
+\DoxyCodeLine{00323\ \ \ \ \ ++size\_;}
+\DoxyCodeLine{00324\ \ \ \ \ elems\_[0]\ =\ elem;}
+\DoxyCodeLine{00325\ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00326\ \ \ \}}
+\DoxyCodeLine{00327\ }
+\DoxyCodeLine{00328\ \ \ \textcolor{keywordflow}{if}\ (size\_\ <\ capacity\_)\ \{}
+\DoxyCodeLine{00329\ \ \ \ \ elems\_[size\_++]\ =\ elem;}
+\DoxyCodeLine{00330\ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00331\ \ \ \}}
+\DoxyCodeLine{00332\ }
+\DoxyCodeLine{00333\ \ \ T\ *new\_arr\ =\ \textcolor{keyword}{new}\ T[capacity\_\ *\ 2];\ \textcolor{comment}{//\ x2\ capacity}}
+\DoxyCodeLine{00334\ }
+\DoxyCodeLine{00335\ \ \ std::copy(elems\_,\ elems\_\ +\ size\_,\ new\_arr);}
+\DoxyCodeLine{00336\ }
+\DoxyCodeLine{00337\ \ \ \textcolor{keyword}{delete}[]\ elems\_;}
+\DoxyCodeLine{00338\ \ \ elems\_\ =\ new\_arr;}
+\DoxyCodeLine{00339\ \ \ capacity\_\ *=\ 2;}
+\DoxyCodeLine{00340\ \ \ elems\_[size\_++]\ =\ elem;}
+\DoxyCodeLine{00341\ \}}
+\DoxyCodeLine{00342\ }
+\DoxyCodeLine{00343\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ \mbox{\hyperlink{classvector_1_1Vector}{Vector<T>}}\ \&\mbox{\hyperlink{classvector_1_1Vector_a487c494735697acf64a34194f94afce3}{Vector<T>::operator+=}}(\textcolor{keyword}{const}\ T\ \&elem)\ \{}
+\DoxyCodeLine{00344\ \ \ append(elem);}
+\DoxyCodeLine{00345\ \ \ \textcolor{keywordflow}{return}\ (*\textcolor{keyword}{this});}
+\DoxyCodeLine{00346\ \}}
+\DoxyCodeLine{00347\ }
+\DoxyCodeLine{00348\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ T\ \&\mbox{\hyperlink{classvector_1_1Vector_aeef141d800eb5fef69f542f0b1dfcae2}{Vector<T>::operator[]}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ elem\_index)\ \{}
+\DoxyCodeLine{00349\ \ \ \textcolor{keywordflow}{if}\ (elem\_index\ >=\ size\_)\ \{}
+\DoxyCodeLine{00350\ \ \ \ \ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}elem\ index\ >=\ len\ of\ vector"{}});}
+\DoxyCodeLine{00351\ \ \ \}}
+\DoxyCodeLine{00352\ }
+\DoxyCodeLine{00353\ \ \ \textcolor{keywordflow}{return}\ elems\_[elem\_index];}
+\DoxyCodeLine{00354\ \}}
+\DoxyCodeLine{00355\ }
+\DoxyCodeLine{00356\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{00357\ \textcolor{keyword}{const}\ T\ \&\mbox{\hyperlink{classvector_1_1Vector_aeef141d800eb5fef69f542f0b1dfcae2}{Vector<T>::operator[]}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ elem\_index)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00358\ \ \ \textcolor{keywordflow}{if}\ (elem\_index\ >=\ size\_)\ \{}
+\DoxyCodeLine{00359\ \ \ \ \ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}elem\ index\ >=\ len\ of\ vector"{}});}
+\DoxyCodeLine{00360\ \ \ \}}
+\DoxyCodeLine{00361\ }
+\DoxyCodeLine{00362\ \ \ \textcolor{keywordflow}{return}\ elems\_[elem\_index];}
+\DoxyCodeLine{00363\ \}}
+\DoxyCodeLine{00364\ }
+\DoxyCodeLine{00365\ \textcolor{comment}{//\ size\ -\/-\/}}
+\DoxyCodeLine{00366\ \textcolor{comment}{//\ capacity\ const}}
+\DoxyCodeLine{00367\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ T>\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classvector_1_1Vector_ad7567275163cd795445a7deb14e85b78}{Vector<T>::remove}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ elem\_index)\ \{}
+\DoxyCodeLine{00368\ \ \ \textcolor{keywordflow}{if}\ (elem\_index\ >=\ size\_)\ \{}
+\DoxyCodeLine{00369\ \ \ \ \ \textcolor{keywordflow}{throw}\ std::out\_of\_range(\textcolor{stringliteral}{"{}elem\ index\ >=\ len\ of\ vector"{}});}
+\DoxyCodeLine{00370\ \ \ \}}
+\DoxyCodeLine{00371\ }
+\DoxyCodeLine{00372\ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{size\_t}\ i\ =\ elem\_index;\ i\ <\ size\_\ -\/\ 1;\ ++i)\ \{}
+\DoxyCodeLine{00373\ \ \ \ \ elems\_[i]\ =\ elems\_[i\ +\ 1];}
+\DoxyCodeLine{00374\ \ \ \}}
+\DoxyCodeLine{00375\ }
+\DoxyCodeLine{00376\ \ \ -\/-\/size\_;}
+\DoxyCodeLine{00377\ \}}
+\DoxyCodeLine{00378\ }
+\DoxyCodeLine{00379\ \}\ \textcolor{comment}{//\ namespace\ vector}}
+\DoxyCodeLine{00380\ }
+\DoxyCodeLine{00381\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

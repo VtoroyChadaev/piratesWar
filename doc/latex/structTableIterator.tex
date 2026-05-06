@@ -1,0 +1,220 @@
+\doxysection{Table\+Iterator\texorpdfstring{$<$}{<} K, D \texorpdfstring{$>$}{>} Class Template Reference}
+\hypertarget{structTableIterator}{}\label{structTableIterator}\index{TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}}
+
+
+Provides bidirectional iteration over elements in a table.  
+
+
+
+
+{\ttfamily \#include $<$table.\+hpp$>$}
+
+\doxysubsubsection*{Public Types}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{structTableIterator_acb7a494377b2cd58bc2add754bb49b0a}\label{structTableIterator_acb7a494377b2cd58bc2add754bb49b0a} 
+using {\bfseries iterator\+\_\+category} = std\+::bidirectional\+\_\+iterator\+\_\+tag
+\item 
+\Hypertarget{structTableIterator_afca8eb6c0150568334e93a2a5480932d}\label{structTableIterator_afca8eb6c0150568334e93a2a5480932d} 
+using {\bfseries difference\+\_\+type} = std\+::ptrdiff\+\_\+t
+\item 
+\Hypertarget{structTableIterator_a486c4a281214a12adaf2c8c1f47b94da}\label{structTableIterator_a486c4a281214a12adaf2c8c1f47b94da} 
+using {\bfseries value\+\_\+type} = \mbox{\hyperlink{classElem}{Elem}}$<$ K, std\+::shared\+\_\+ptr$<$ D $>$ $>$
+\item 
+\Hypertarget{structTableIterator_a1f2db83d214e660f8b441b911ab618d4}\label{structTableIterator_a1f2db83d214e660f8b441b911ab618d4} 
+using {\bfseries pointer} = \mbox{\hyperlink{classElem}{value\+\_\+type}} \texorpdfstring{$\ast$}{*}
+\item 
+\Hypertarget{structTableIterator_a0779e8d8a81aaa753a8022bffa9efde2}\label{structTableIterator_a0779e8d8a81aaa753a8022bffa9efde2} 
+using {\bfseries reference} = \mbox{\hyperlink{classElem}{value\+\_\+type}} \&
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{structTableIterator_ae920a24c3854ebc45ea024ff188df799}\label{structTableIterator_ae920a24c3854ebc45ea024ff188df799} 
+{\bfseries Table\+Iterator} ()
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structTableIterator_ab09b242748dcf7d73f7279929efa96cf}{Table\+Iterator}} (\mbox{\hyperlink{classElem}{pointer}} start, \mbox{\hyperlink{classElem}{pointer}} end, \mbox{\hyperlink{classElem}{pointer}} current)
+\begin{DoxyCompactList}\small\item\em Constructor with range and position. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classElem}{reference}} \mbox{\hyperlink{structTableIterator_af8517f4d1e8cb557d847971428ba0a78}{operator\texorpdfstring{$\ast$}{*}}} () const noexcept
+\begin{DoxyCompactList}\small\item\em Dereference operator. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classElem}{pointer}} \mbox{\hyperlink{structTableIterator_a52e8895f0d81f0b3049ac415de48e52a}{operator-\/$>$}} () const
+\begin{DoxyCompactList}\small\item\em Arrow operator. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}} \& \mbox{\hyperlink{structTableIterator_ae92caba6014c1a4e2f2c5cda0785b65c}{operator++}} ()
+\begin{DoxyCompactList}\small\item\em Pre-\/increment operator. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}} \mbox{\hyperlink{structTableIterator_a28f66dedc01cee928ecef09608431758}{operator++}} (int)
+\begin{DoxyCompactList}\small\item\em Post-\/increment operator. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}} \& \mbox{\hyperlink{structTableIterator_a21bd404d2fea57225724dfc4f7c67bfc}{operator-\/-\/}} ()
+\begin{DoxyCompactList}\small\item\em Pre-\/decrement operator. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}} \mbox{\hyperlink{structTableIterator_a926db352a661b7e9aeb6b78579fc9318}{operator-\/-\/}} (int)
+\begin{DoxyCompactList}\small\item\em Post-\/decrement operator. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{structTableIterator_aeafc65b4188f32cc1b46368c75e77658}{operator==}} (const \mbox{\hyperlink{structTableIterator}{Table\+Iterator}} \&other) const
+\begin{DoxyCompactList}\small\item\em Equality operator. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{structTableIterator_ad7227c6e06c29415f9dcbab37be9f49a}{operator!=}} (const \mbox{\hyperlink{structTableIterator}{Table\+Iterator}} \&other) const
+\begin{DoxyCompactList}\small\item\em Inequality operator. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$class K, class D$>$\newline
+class Table\+Iterator$<$ K, D $>$}
+Provides bidirectional iteration over elements in a table. 
+
+
+\begin{DoxyTemplParams}{Template Parameters}
+{\em K} & Type of the key. \\
+\hline
+{\em D} & Type of the data. \\
+\hline
+\end{DoxyTemplParams}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{structTableIterator_ab09b242748dcf7d73f7279929efa96cf}\label{structTableIterator_ab09b242748dcf7d73f7279929efa96cf} 
+\index{TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}!TableIterator@{TableIterator}}
+\index{TableIterator@{TableIterator}!TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{TableIterator()}{TableIterator()}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$\mbox{\hyperlink{structTableIterator}{\+::\+Table\+Iterator}} (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classElem}{pointer}}}]{start,  }\item[{\mbox{\hyperlink{classElem}{pointer}}}]{end,  }\item[{\mbox{\hyperlink{classElem}{pointer}}}]{current }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor with range and position. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em start} & Start of the table. \\
+\hline
+{\em end} & End of the table. \\
+\hline
+{\em current} & Current position. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{structTableIterator_ad7227c6e06c29415f9dcbab37be9f49a}\label{structTableIterator_ad7227c6e06c29415f9dcbab37be9f49a} 
+\index{TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}!operator"!=@{operator"!=}}
+\index{operator"!=@{operator"!=}!TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{operator"!=()}{operator!=()}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+bool \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$\+::operator!= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$ \&}]{other }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Inequality operator. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & Another iterator. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if not equal, false otherwise. 
+\end{DoxyReturn}
+\Hypertarget{structTableIterator_af8517f4d1e8cb557d847971428ba0a78}\label{structTableIterator_af8517f4d1e8cb557d847971428ba0a78} 
+\index{TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}!operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}}
+\index{operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}!TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}()}{operator*()}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+\mbox{\hyperlink{classElem}{reference}} \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$\+::operator\texorpdfstring{$\ast$}{*} (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [noexcept]}}
+
+
+
+Dereference operator. 
+
+\begin{DoxyReturn}{Returns}
+Reference to the current element. 
+\end{DoxyReturn}
+\Hypertarget{structTableIterator_ae92caba6014c1a4e2f2c5cda0785b65c}\label{structTableIterator_ae92caba6014c1a4e2f2c5cda0785b65c} 
+\index{TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}!operator++@{operator++}}
+\index{operator++@{operator++}!TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{operator++()}{operator++()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}} \& \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$\+::operator++ (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Pre-\/increment operator. 
+
+\begin{DoxyReturn}{Returns}
+Reference to the current iterator. 
+\end{DoxyReturn}
+\Hypertarget{structTableIterator_a28f66dedc01cee928ecef09608431758}\label{structTableIterator_a28f66dedc01cee928ecef09608431758} 
+\index{TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}!operator++@{operator++}}
+\index{operator++@{operator++}!TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{operator++()}{operator++()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}} \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$\+::operator++ (\begin{DoxyParamCaption}\item[{int}]{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Post-\/increment operator. 
+
+\begin{DoxyReturn}{Returns}
+Copy of the iterator before increment. 
+\end{DoxyReturn}
+\Hypertarget{structTableIterator_a21bd404d2fea57225724dfc4f7c67bfc}\label{structTableIterator_a21bd404d2fea57225724dfc4f7c67bfc} 
+\index{TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}!operator-\/-\/@{operator-\/-\/}}
+\index{operator-\/-\/@{operator-\/-\/}!TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{operator-\/-\/()}{operator--()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}} \& \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$\+::operator-\/-\/ (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Pre-\/decrement operator. 
+
+\begin{DoxyReturn}{Returns}
+Reference to the current iterator. 
+\end{DoxyReturn}
+\Hypertarget{structTableIterator_a926db352a661b7e9aeb6b78579fc9318}\label{structTableIterator_a926db352a661b7e9aeb6b78579fc9318} 
+\index{TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}!operator-\/-\/@{operator-\/-\/}}
+\index{operator-\/-\/@{operator-\/-\/}!TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{operator-\/-\/()}{operator--()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}} \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$\+::operator-\/-\/ (\begin{DoxyParamCaption}\item[{int}]{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Post-\/decrement operator. 
+
+\begin{DoxyReturn}{Returns}
+Copy of the iterator before decrement. 
+\end{DoxyReturn}
+\Hypertarget{structTableIterator_a52e8895f0d81f0b3049ac415de48e52a}\label{structTableIterator_a52e8895f0d81f0b3049ac415de48e52a} 
+\index{TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}!operator-\/$>$@{operator-\/$>$}}
+\index{operator-\/$>$@{operator-\/$>$}!TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{operator-\/$>$()}{operator->()}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+\mbox{\hyperlink{classElem}{pointer}} \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$\+::operator-\/$>$ (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Arrow operator. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the current element. 
+\end{DoxyReturn}
+\Hypertarget{structTableIterator_aeafc65b4188f32cc1b46368c75e77658}\label{structTableIterator_aeafc65b4188f32cc1b46368c75e77658} 
+\index{TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}!operator==@{operator==}}
+\index{operator==@{operator==}!TableIterator$<$ K, D $>$@{TableIterator$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{operator==()}{operator==()}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+bool \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$\+::operator== (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$ \&}]{other }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Equality operator. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & Another iterator. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if equal, false otherwise. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Table/table.\+hpp\end{DoxyCompactItemize}

@@ -1,0 +1,31 @@
+\chapter{Lab3}
+\hypertarget{index}{}\label{index}\index{Lab3@{Lab3}}
+\label{index_md__2home_2students_2m_2malakhov_8am_2oop2024_23_2Readme}%
+\Hypertarget{index_md__2home_2students_2m_2malakhov_8am_2oop2024_23_2Readme}%
+ \hypertarget{index_autotoc_md1}{}\doxysection{\texorpdfstring{How to compile project}{How to compile project}}\label{index_autotoc_md1}
+Go to project root directory {\ttfamily cd your/abs/path/3}
+
+Create build directory {\ttfamily mkdir build}
+
+Then run cmake {\ttfamily cmake -\/B ./build/}
+
+Go to build directory {\ttfamily cd ./build/}
+
+Finally, run make {\ttfamily make}
+
+Main program called "{}program"{} will appear in {\ttfamily 3/build/} directory. Tests program will appear in {\ttfamily 3/build/tests/} directory.\hypertarget{index_autotoc_md2}{}\doxysection{\texorpdfstring{How to test}{How to test}}\label{index_autotoc_md2}
+\hypertarget{index_autotoc_md3}{}\doxysubsection{\texorpdfstring{1. Compile executables}{1. Compile executables}}\label{index_autotoc_md3}
+(w. How to compile)\hypertarget{index_autotoc_md4}{}\doxysubsection{\texorpdfstring{2. Run tests}{2. Run tests}}\label{index_autotoc_md4}
+Go to project root directory {\ttfamily cd your/abs/path/3}
+
+Run tests program {\ttfamily ./build/tests/tests\+\_\+program}\hypertarget{index_autotoc_md5}{}\doxysubsection{\texorpdfstring{3. Create coverage report}{3. Create coverage report}}\label{index_autotoc_md5}
+Create directory for report files {\ttfamily mkdir tests/report}
+
+Run gcovr {\ttfamily gcovr -\/e build/\+CMake\+Files/ -\/-\/html-\/details -\/o tests/report/coverage.\+html} or {\ttfamily gcovre -\/e build/\+CMake\+Files/ -\/-\/txt} if you don\textquotesingle{}t need a file
+
+report files wil be in {\ttfamily ./tests/report} directory\hypertarget{index_autotoc_md6}{}\doxysection{\texorpdfstring{How to compile documentation}{How to compile documentation}}\label{index_autotoc_md6}
+Go to project doc directory {\ttfamily cd your/abs/path/3/doc}
+
+Run doxygen \textquotesingle{}doxygen Doxyfile.\+in\`{}
+
+Compiled documentation will appear in {\ttfamily html} and {\ttfamily latex} directories 

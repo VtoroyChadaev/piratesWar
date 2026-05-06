@@ -1,0 +1,95 @@
+\doxysection{Escort\+Service Class Reference}
+\hypertarget{classEscortService}{}\label{classEscortService}\index{EscortService@{EscortService}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classEscortService_a7b22787072ec7b155fa94874d526aeb0}\label{classEscortService_a7b22787072ec7b155fa94874d526aeb0} 
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ std\+::string, \mbox{\hyperlink{structShip}{Ship}} $>$ {\bfseries begin} ()
+\item 
+\Hypertarget{classEscortService_a67fc6979052610cf645e91fb18140f97}\label{classEscortService_a67fc6979052610cf645e91fb18140f97} 
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ std\+::string, \mbox{\hyperlink{structShip}{Ship}} $>$ {\bfseries end} ()
+\item 
+\Hypertarget{classEscortService_ae0eb08865ae3301a6caf593bb45ad66f}\label{classEscortService_ae0eb08865ae3301a6caf593bb45ad66f} 
+std\+::reverse\+\_\+iterator$<$ \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ std\+::string, \mbox{\hyperlink{structShip}{Ship}} $>$ $>$ {\bfseries rbegin} ()
+\item 
+\Hypertarget{classEscortService_a0fe638e6b693112bac9aec04c990a954}\label{classEscortService_a0fe638e6b693112bac9aec04c990a954} 
+std\+::reverse\+\_\+iterator$<$ \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ std\+::string, \mbox{\hyperlink{structShip}{Ship}} $>$ $>$ {\bfseries rend} ()
+\item 
+\Hypertarget{classEscortService_a73616d2c3f3f1b9bd382d571e3573dc5}\label{classEscortService_a73616d2c3f3f1b9bd382d571e3573dc5} 
+{\bfseries Escort\+Service} (\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ \mbox{\hyperlink{classElem}{Elem}}$<$ std\+::string, std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{structShip}{Ship}} $>$ $>$ $>$ \&\&ships)
+\item 
+\Hypertarget{classEscortService_afb2b971106b08c64ecdfa7be099d0e20}\label{classEscortService_afb2b971106b08c64ecdfa7be099d0e20} 
+void friend {\bfseries display\+\_\+bought\+\_\+ships} (const \mbox{\hyperlink{classEscortService}{Escort\+Service}} \&escort)
+\item 
+\Hypertarget{classEscortService_aa7d7fc0f37c99715048775c6c2b2e9d8}\label{classEscortService_aa7d7fc0f37c99715048775c6c2b2e9d8} 
+const double \& {\bfseries speed} () const
+\item 
+\Hypertarget{classEscortService_afdbff45048b3812de0d891dade96d5ed}\label{classEscortService_afdbff45048b3812de0d891dade96d5ed} 
+const \mbox{\hyperlink{structCaptain}{Captain}} \& {\bfseries commander} () const
+\item 
+\Hypertarget{classEscortService_a9a9a32f517d919cc1461d16c6455abe4}\label{classEscortService_a9a9a32f517d919cc1461d16c6455abe4} 
+const \mbox{\hyperlink{structPoint}{Point}} \& {\bfseries commander\+\_\+ship\+\_\+coords} () const
+\item 
+\Hypertarget{classEscortService_ab5e7e6571f33efa70f659e40e33db908}\label{classEscortService_ab5e7e6571f33efa70f659e40e33db908} 
+double {\bfseries lost\+\_\+cargo\+\_\+weight} () const
+\item 
+\Hypertarget{classEscortService_a8d82873fdac6b276e4226ffbad57bd19}\label{classEscortService_a8d82873fdac6b276e4226ffbad57bd19} 
+double {\bfseries distance\+\_\+covered} () const
+\item 
+\Hypertarget{classEscortService_ac3f43e26fc923feb9ed06c867c52c9f6}\label{classEscortService_ac3f43e26fc923feb9ed06c867c52c9f6} 
+const size\+\_\+t {\bfseries size} () const
+\item 
+\Hypertarget{classEscortService_a860de1070c2b7e4be4de422bf78b71ea}\label{classEscortService_a860de1070c2b7e4be4de422bf78b71ea} 
+std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{structShip}{Ship}} $>$ {\bfseries commander\+\_\+ship} ()
+\item 
+\Hypertarget{classEscortService_a87d49c393da038e0739d5cf41a8a7292}\label{classEscortService_a87d49c393da038e0739d5cf41a8a7292} 
+const std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{structShip}{Ship}} $>$ {\bfseries commander\+\_\+ship} () const
+\item 
+\Hypertarget{classEscortService_a86b2bb2413661b5a8141afc1ae20e3f1}\label{classEscortService_a86b2bb2413661b5a8141afc1ae20e3f1} 
+void {\bfseries set\+\_\+commander} (const std\+::string \&full\+\_\+name)
+\item 
+\Hypertarget{classEscortService_a4428361ed28bcaaad0af71fd9a75f3f6}\label{classEscortService_a4428361ed28bcaaad0af71fd9a75f3f6} 
+void {\bfseries set\+\_\+coords} (const \mbox{\hyperlink{structPoint}{Point}} \&coords)
+\item 
+\Hypertarget{classEscortService_ac1cae8087d15016e3c70d4d8a15f2d6f}\label{classEscortService_ac1cae8087d15016e3c70d4d8a15f2d6f} 
+void {\bfseries recalc\+\_\+max\+\_\+speed} ()
+\item 
+\Hypertarget{classEscortService_a22059e4b4a360be493c033b3ed5178a7}\label{classEscortService_a22059e4b4a360be493c033b3ed5178a7} 
+void {\bfseries depart} ()
+\item 
+\Hypertarget{classEscortService_a8ad6ccf0c35f547b130f5e71dfe61c5c}\label{classEscortService_a8ad6ccf0c35f547b130f5e71dfe61c5c} 
+void {\bfseries add\+\_\+ship} (const std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{structShip}{Ship}} $>$ \&ship)
+\item 
+\Hypertarget{classEscortService_a4e0c60a13a43a5619ddb5f6995165be4}\label{classEscortService_a4e0c60a13a43a5619ddb5f6995165be4} 
+void {\bfseries remove\+\_\+ship} (const std\+::string \&name)
+\item 
+\Hypertarget{classEscortService_a5a30a286aa988559c8cba520cf9514f6}\label{classEscortService_a5a30a286aa988559c8cba520cf9514f6} 
+\mbox{\hyperlink{structShip}{Ship}} \& {\bfseries get\+\_\+ship} (const std\+::string \&name)
+\item 
+\Hypertarget{classEscortService_afe27df8afd5810548d16b147ef6aee76}\label{classEscortService_afe27df8afd5810548d16b147ef6aee76} 
+\mbox{\hyperlink{structShip}{Ship}} \& {\bfseries get\+\_\+ship} (const \mbox{\hyperlink{structPoint}{Point}} \&point)
+\item 
+\Hypertarget{classEscortService_a582ef2baaf50cda3bbb0329f9ab7bf67}\label{classEscortService_a582ef2baaf50cda3bbb0329f9ab7bf67} 
+const \mbox{\hyperlink{structShip}{Ship}} \& {\bfseries find\+\_\+ship} (const std\+::string \&name) const
+\item 
+\Hypertarget{classEscortService_aef853f6e6064e2f19a6e76998dff2b73}\label{classEscortService_aef853f6e6064e2f19a6e76998dff2b73} 
+const \mbox{\hyperlink{structShip}{Ship}} \& {\bfseries find\+\_\+ship} (const \mbox{\hyperlink{structPoint}{Point}} \&point) const
+\item 
+\Hypertarget{classEscortService_aeddcd13b6efdef225e054e203ca142f3}\label{classEscortService_aeddcd13b6efdef225e054e203ca142f3} 
+void {\bfseries move\+\_\+ships} (const double \&time, const \mbox{\hyperlink{structPoint}{Point}} \&radius\+\_\+vector)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Friends}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classEscortService_a9c6165345dda2dbc61d07b46dbdd0837}\label{classEscortService_a9c6165345dda2dbc61d07b46dbdd0837} 
+std\+::ostream \& {\bfseries operator$<$$<$} (std\+::ostream \&os, const \mbox{\hyperlink{classEscortService}{Escort\+Service}} \&) noexcept
+\item 
+\Hypertarget{classEscortService_a8e9696334150e2e5afe1190191164604}\label{classEscortService_a8e9696334150e2e5afe1190191164604} 
+std\+::ostream \& {\bfseries operator$<$$<$} (std\+::ostream \&os, const \mbox{\hyperlink{classEscortService}{Escort\+Service}} \&escort) noexcept
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Mission/escort\+\_\+service.\+hpp\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Mission/escort\+\_\+service.\+cpp\end{DoxyCompactItemize}

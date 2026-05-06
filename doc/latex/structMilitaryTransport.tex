@@ -1,0 +1,317 @@
+\doxysection{Military\+Transport Struct Reference}
+\hypertarget{structMilitaryTransport}{}\label{structMilitaryTransport}\index{MilitaryTransport@{MilitaryTransport}}
+Inheritance diagram for Military\+Transport\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{structMilitaryTransport}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{structShip}{Ship}} $>$ \mbox{\hyperlink{structMilitaryTransport_af2b01146863c8426d2e5dc4b58c4d1ea}{clone}} () const override
+\begin{DoxyCompactList}\small\item\em Clones the ship. \end{DoxyCompactList}\item 
+\Hypertarget{structMilitaryTransport_a1cc5ff7b5f73d92964432da27750d26d}\label{structMilitaryTransport_a1cc5ff7b5f73d92964432da27750d26d} 
+{\bfseries Military\+Transport} (const std\+::string \&name, const std\+::string \&\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\+\_\+model\+\_\+}}, const \mbox{\hyperlink{structCaptain}{Captain}} \&captain, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost, const double \&armour, const double \&max\+\_\+load, const double \&speed\+\_\+decrease\+\_\+rate)
+\item 
+\Hypertarget{structMilitaryTransport_a84bf2a653ba68c18b46b8516f0848e27}\label{structMilitaryTransport_a84bf2a653ba68c18b46b8516f0848e27} 
+{\bfseries Military\+Transport} (const std\+::string \&name, const std\+::string \&\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\+\_\+model\+\_\+}}, const \mbox{\hyperlink{structCaptain}{Captain}} \&captain, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost, const double \&armour, const double \&max\+\_\+load)
+\item 
+\Hypertarget{structMilitaryTransport_acb2ef4368a53ec0cecdaa786d1973114}\label{structMilitaryTransport_acb2ef4368a53ec0cecdaa786d1973114} 
+{\bfseries Military\+Transport} (const std\+::string \&\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\+\_\+model\+\_\+}}, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost, const double \&armour, const double \&max\+\_\+load, const double \&speed\+\_\+decrease\+\_\+rate)
+\item 
+\Hypertarget{structMilitaryTransport_a6ebc57856680c8678e7bda9da297fbde}\label{structMilitaryTransport_a6ebc57856680c8678e7bda9da297fbde} 
+{\bfseries Military\+Transport} (const std\+::string \&\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\+\_\+model\+\_\+}}, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost, const double \&armour, const double \&max\+\_\+load)
+\item 
+\Hypertarget{structMilitaryTransport_a13cd4b4c8e3012f36ee1e6f5bfa341da}\label{structMilitaryTransport_a13cd4b4c8e3012f36ee1e6f5bfa341da} 
+{\bfseries Military\+Transport} (const \mbox{\hyperlink{structMilitaryTransport}{Military\+Transport}} \&ship)
+\item 
+void \mbox{\hyperlink{structMilitaryTransport_a667aa5dda2c68cbe11d5a4bea24be494}{calc\+\_\+max\+\_\+speed}} () override
+\item 
+void \mbox{\hyperlink{structMilitaryTransport_a76f7b1966bd1db2df2423b0a7e8fe840}{add\+\_\+weapon}} (const \mbox{\hyperlink{classWeapon}{Weapon}} \&weapon) override
+\item 
+void \mbox{\hyperlink{structMilitaryTransport_a50575e640da4616aedd362962bf92f0e}{take\+\_\+damage}} (const double \&amount) override
+\begin{DoxyCompactList}\small\item\em Applies damage to the ship. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{structMilitaryTransport_a57815e4748125a796f8696ebbab1093b}{load\+\_\+stuff}} (const double \&amount) override
+\item 
+void \mbox{\hyperlink{structMilitaryTransport_afcc8571b0d98a29caa18da648d300492}{output}} (std\+::ostream \&os) const override
+\begin{DoxyCompactList}\small\item\em Outputs the ship details to a stream. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{structMilitaryTransport_a8cbbcdb446e21a416a88931f6b0896f7}{shop\+\_\+output}} (std\+::ostream \&os) const override
+\begin{DoxyCompactList}\small\item\em Outputs the ship details for a shop context. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{structMilitaryTransport_a355f314043446b89bda84a8e269e25ab}{mission\+\_\+output}} (std\+::ostream \&os) const override
+\begin{DoxyCompactList}\small\item\em Outputs the ship details for a mission context. \end{DoxyCompactList}\item 
+unsigned \mbox{\hyperlink{structMilitaryTransport_a80b21238f000690a3f39f100db468cba}{max\+\_\+weapons\+\_\+amount}} () const override
+\item 
+double \mbox{\hyperlink{structMilitaryTransport_ae73748e9d56cf61765ad854170462cd3}{current\+\_\+load}} () const override
+\item 
+double \mbox{\hyperlink{structMilitaryTransport_a66510e1c7f5cfe4e92f377c6d875117c}{max\+\_\+load}} () const override
+\item 
+double \mbox{\hyperlink{structMilitaryTransport_a9f8932e7e23ec4b517c6cfc312b7e266}{try\+\_\+shoot}} (const \mbox{\hyperlink{structPoint}{Point}} \&target) override
+\item 
+void \mbox{\hyperlink{structMilitaryTransport_a17a557449d65d462e3e91729064a10d9}{try\+\_\+shoot}} (std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{structShip}{Ship}} $>$ ship) override
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{structShip}{Ship}}}
+\begin{DoxyCompactItemize}
+\item 
+{\bfseries Ship} ()
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structShip_a37336ec7265ee971b95315b9c80d68d8}{Ship}} (const std\+::string \&name, const std\+::string \&\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\+\_\+model\+\_\+}}, const \mbox{\hyperlink{structCaptain}{Captain}} \&captain, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost)
+\begin{DoxyCompactList}\small\item\em Parameterized constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structShip_a3851bf0c40c5491baa9356ef825bec92}{Ship}} (const std\+::string \&\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\+\_\+model\+\_\+}}, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost)
+\begin{DoxyCompactList}\small\item\em Constructor without a captain. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structShip_a2279b0efb7870a09addb4c9e6bd054da}{Ship}} (const \mbox{\hyperlink{structShip}{Ship}} \&ship)
+\begin{DoxyCompactList}\small\item\em Copy constructor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{structShip_a4bf0e998f9e06b956b21e13a88294165}{set\+\_\+speed}} (const double \&speed)
+\begin{DoxyCompactList}\small\item\em Sets the current speed of the ship. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{structShip_a943721fad979fef5c07893f88cae6b7c}{move}} (const double \&time, const \mbox{\hyperlink{structPoint}{Point}} \&radius\+\_\+vector)
+\begin{DoxyCompactList}\small\item\em Moves the ship. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{structShip_a37ce4cdeba51c04adabd9bedd4319dde}{is\+\_\+destroyed}} () const
+\begin{DoxyCompactList}\small\item\em Checks if the ship is destroyed. \end{DoxyCompactList}\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Ship} ()=default
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{structMilitaryTransport_a95a549c6da698abf3529a29a4f7b68f9}\label{structMilitaryTransport_a95a549c6da698abf3529a29a4f7b68f9} 
+std\+::array$<$ \mbox{\hyperlink{classWeapon}{Weapon}}, places\+\_\+amount\+\_\+ $>$ {\bfseries weapons\+\_\+} = \{\}
+\item 
+std\+::array$<$ bool, places\+\_\+amount\+\_\+ $>$ \mbox{\hyperlink{structMilitaryTransport_aafb62597eaee773acabe5bbcee056dd4}{places\+\_\+occupied}}
+\item 
+\Hypertarget{structMilitaryTransport_aff3b7e7a63fe61c93b340d071b6904e2}\label{structMilitaryTransport_aff3b7e7a63fe61c93b340d071b6904e2} 
+double {\bfseries armour\+\_\+} = 0.\+0
+\item 
+\Hypertarget{structMilitaryTransport_a8453e6e805b5d8b6b1ee79af9db6ceab}\label{structMilitaryTransport_a8453e6e805b5d8b6b1ee79af9db6ceab} 
+unsigned {\bfseries weapons\+\_\+installed\+\_\+} = 0
+\item 
+\Hypertarget{structMilitaryTransport_a97e56d71a29a71af75f67f0882e36075}\label{structMilitaryTransport_a97e56d71a29a71af75f67f0882e36075} 
+double {\bfseries max\+\_\+load\+\_\+} = 0.\+0
+\item 
+\Hypertarget{structMilitaryTransport_a2ed921d14522566b458a6d503841fdb5}\label{structMilitaryTransport_a2ed921d14522566b458a6d503841fdb5} 
+double {\bfseries current\+\_\+load\+\_\+} = 0.\+0
+\item 
+\Hypertarget{structMilitaryTransport_ac22371af2191be6d2de9dbd16dfd28f0}\label{structMilitaryTransport_ac22371af2191be6d2de9dbd16dfd28f0} 
+double {\bfseries speed\+\_\+decrease\+\_\+rate\+\_\+} = 0.\+001
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes inherited from \mbox{\hyperlink{structShip}{Ship}}}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string {\bfseries name\+\_\+} = "{}"{}
+\begin{DoxyCompactList}\small\item\em The name of the ship. \end{DoxyCompactList}\item 
+std\+::string {\bfseries ship\+\_\+model\+\_\+} = "{}"{}
+\begin{DoxyCompactList}\small\item\em The model of the ship. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structCaptain}{Captain}} {\bfseries captain\+\_\+}
+\begin{DoxyCompactList}\small\item\em The captain of the ship. \end{DoxyCompactList}\item 
+double {\bfseries max\+\_\+speed\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Maximum speed of the ship (in m/s). \end{DoxyCompactList}\item 
+double {\bfseries current\+\_\+speed\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Current speed of the ship (in m/s). \end{DoxyCompactList}\item 
+double {\bfseries max\+\_\+health\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Maximum health of the ship. \end{DoxyCompactList}\item 
+double {\bfseries current\+\_\+health\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Current health of the ship. \end{DoxyCompactList}\item 
+double {\bfseries cost\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Cost of the ship. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structPoint}{Point}} {\bfseries coords\+\_\+}
+\begin{DoxyCompactList}\small\item\em Current coordinates of the ship. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{structMilitaryTransport_a5496ece0963ce692170288efcb54ae0c}\label{structMilitaryTransport_a5496ece0963ce692170288efcb54ae0c} 
+static const unsigned {\bfseries places\+\_\+amount\+\_\+} = 4
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{structMilitaryTransport_a76f7b1966bd1db2df2423b0a7e8fe840}\label{structMilitaryTransport_a76f7b1966bd1db2df2423b0a7e8fe840} 
+\index{MilitaryTransport@{MilitaryTransport}!add\_weapon@{add\_weapon}}
+\index{add\_weapon@{add\_weapon}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{add\_weapon()}{add\_weapon()}}
+{\footnotesize\ttfamily void Military\+Transport\+::add\+\_\+weapon (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classWeapon}{Weapon}} \&}]{weapon }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structMilitary}{Military}}.
+
+\Hypertarget{structMilitaryTransport_a667aa5dda2c68cbe11d5a4bea24be494}\label{structMilitaryTransport_a667aa5dda2c68cbe11d5a4bea24be494} 
+\index{MilitaryTransport@{MilitaryTransport}!calc\_max\_speed@{calc\_max\_speed}}
+\index{calc\_max\_speed@{calc\_max\_speed}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{calc\_max\_speed()}{calc\_max\_speed()}}
+{\footnotesize\ttfamily void Military\+Transport\+::calc\+\_\+max\+\_\+speed (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structCargo}{Cargo}}.
+
+\Hypertarget{structMilitaryTransport_af2b01146863c8426d2e5dc4b58c4d1ea}\label{structMilitaryTransport_af2b01146863c8426d2e5dc4b58c4d1ea} 
+\index{MilitaryTransport@{MilitaryTransport}!clone@{clone}}
+\index{clone@{clone}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{clone()}{clone()}}
+{\footnotesize\ttfamily std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{structShip}{Ship}} $>$ Military\+Transport\+::clone (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Clones the ship. 
+
+\begin{DoxyReturn}{Returns}
+A shared pointer to the cloned ship. 
+\end{DoxyReturn}
+
+
+Reimplemented from \mbox{\hyperlink{structShip_ab708c613eb62259e49025384e5ed500b}{Ship}}.
+
+\Hypertarget{structMilitaryTransport_ae73748e9d56cf61765ad854170462cd3}\label{structMilitaryTransport_ae73748e9d56cf61765ad854170462cd3} 
+\index{MilitaryTransport@{MilitaryTransport}!current\_load@{current\_load}}
+\index{current\_load@{current\_load}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{current\_load()}{current\_load()}}
+{\footnotesize\ttfamily double Military\+Transport\+::current\+\_\+load (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structCargo}{Cargo}}.
+
+\Hypertarget{structMilitaryTransport_a57815e4748125a796f8696ebbab1093b}\label{structMilitaryTransport_a57815e4748125a796f8696ebbab1093b} 
+\index{MilitaryTransport@{MilitaryTransport}!load\_stuff@{load\_stuff}}
+\index{load\_stuff@{load\_stuff}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{load\_stuff()}{load\_stuff()}}
+{\footnotesize\ttfamily void Military\+Transport\+::load\+\_\+stuff (\begin{DoxyParamCaption}\item[{const double \&}]{amount }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structCargo}{Cargo}}.
+
+\Hypertarget{structMilitaryTransport_a66510e1c7f5cfe4e92f377c6d875117c}\label{structMilitaryTransport_a66510e1c7f5cfe4e92f377c6d875117c} 
+\index{MilitaryTransport@{MilitaryTransport}!max\_load@{max\_load}}
+\index{max\_load@{max\_load}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{max\_load()}{max\_load()}}
+{\footnotesize\ttfamily double Military\+Transport\+::max\+\_\+load (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structCargo}{Cargo}}.
+
+\Hypertarget{structMilitaryTransport_a80b21238f000690a3f39f100db468cba}\label{structMilitaryTransport_a80b21238f000690a3f39f100db468cba} 
+\index{MilitaryTransport@{MilitaryTransport}!max\_weapons\_amount@{max\_weapons\_amount}}
+\index{max\_weapons\_amount@{max\_weapons\_amount}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{max\_weapons\_amount()}{max\_weapons\_amount()}}
+{\footnotesize\ttfamily unsigned Military\+Transport\+::max\+\_\+weapons\+\_\+amount (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structMilitary}{Military}}.
+
+\Hypertarget{structMilitaryTransport_a355f314043446b89bda84a8e269e25ab}\label{structMilitaryTransport_a355f314043446b89bda84a8e269e25ab} 
+\index{MilitaryTransport@{MilitaryTransport}!mission\_output@{mission\_output}}
+\index{mission\_output@{mission\_output}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{mission\_output()}{mission\_output()}}
+{\footnotesize\ttfamily void Military\+Transport\+::mission\+\_\+output (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{os }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Outputs the ship details for a mission context. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em os} & The output stream. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented from \mbox{\hyperlink{structShip_a48c769da1cb16133fe43037c399652e0}{Ship}}.
+
+\Hypertarget{structMilitaryTransport_afcc8571b0d98a29caa18da648d300492}\label{structMilitaryTransport_afcc8571b0d98a29caa18da648d300492} 
+\index{MilitaryTransport@{MilitaryTransport}!output@{output}}
+\index{output@{output}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{output()}{output()}}
+{\footnotesize\ttfamily void Military\+Transport\+::output (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{os }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Outputs the ship details to a stream. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em os} & The output stream. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented from \mbox{\hyperlink{structShip_a1f613d77da3f0cbaa52ffaafe5b339f9}{Ship}}.
+
+\Hypertarget{structMilitaryTransport_a8cbbcdb446e21a416a88931f6b0896f7}\label{structMilitaryTransport_a8cbbcdb446e21a416a88931f6b0896f7} 
+\index{MilitaryTransport@{MilitaryTransport}!shop\_output@{shop\_output}}
+\index{shop\_output@{shop\_output}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{shop\_output()}{shop\_output()}}
+{\footnotesize\ttfamily void Military\+Transport\+::shop\+\_\+output (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{os }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Outputs the ship details for a shop context. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em os} & The output stream. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented from \mbox{\hyperlink{structShip_a7861eefecadc1e8e4ecb90baa826f3fc}{Ship}}.
+
+\Hypertarget{structMilitaryTransport_a50575e640da4616aedd362962bf92f0e}\label{structMilitaryTransport_a50575e640da4616aedd362962bf92f0e} 
+\index{MilitaryTransport@{MilitaryTransport}!take\_damage@{take\_damage}}
+\index{take\_damage@{take\_damage}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{take\_damage()}{take\_damage()}}
+{\footnotesize\ttfamily void Military\+Transport\+::take\+\_\+damage (\begin{DoxyParamCaption}\item[{const double \&}]{amount }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Applies damage to the ship. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em amount} & The amount of damage. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented from \mbox{\hyperlink{structShip_a7982169cdc7b0a1c29a79060efc7c321}{Ship}}.
+
+\Hypertarget{structMilitaryTransport_a9f8932e7e23ec4b517c6cfc312b7e266}\label{structMilitaryTransport_a9f8932e7e23ec4b517c6cfc312b7e266} 
+\index{MilitaryTransport@{MilitaryTransport}!try\_shoot@{try\_shoot}}
+\index{try\_shoot@{try\_shoot}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{try\_shoot()}{try\_shoot()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily double Military\+Transport\+::try\+\_\+shoot (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structPoint}{Point}} \&}]{target }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structMilitary}{Military}}.
+
+\Hypertarget{structMilitaryTransport_a17a557449d65d462e3e91729064a10d9}\label{structMilitaryTransport_a17a557449d65d462e3e91729064a10d9} 
+\index{MilitaryTransport@{MilitaryTransport}!try\_shoot@{try\_shoot}}
+\index{try\_shoot@{try\_shoot}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{try\_shoot()}{try\_shoot()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily void Military\+Transport\+::try\+\_\+shoot (\begin{DoxyParamCaption}\item[{std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{structShip}{Ship}} $>$}]{ship }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structMilitary}{Military}}.
+
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{structMilitaryTransport_aafb62597eaee773acabe5bbcee056dd4}\label{structMilitaryTransport_aafb62597eaee773acabe5bbcee056dd4} 
+\index{MilitaryTransport@{MilitaryTransport}!places\_occupied@{places\_occupied}}
+\index{places\_occupied@{places\_occupied}!MilitaryTransport@{MilitaryTransport}}
+\doxysubsubsection{\texorpdfstring{places\_occupied}{places\_occupied}}
+{\footnotesize\ttfamily std\+::array$<$bool, places\+\_\+amount\+\_\+$>$ Military\+Transport\+::places\+\_\+occupied}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=\ \{\textcolor{keyword}{false},\ \textcolor{keyword}{false},\ \textcolor{keyword}{false},}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{false}\}}
+
+\end{DoxyCode}
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Ships/military\+\_\+transport.\+hpp\end{DoxyCompactItemize}

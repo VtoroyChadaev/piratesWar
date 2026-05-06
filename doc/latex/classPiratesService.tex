@@ -1,0 +1,77 @@
+\doxysection{Pirates\+Service Class Reference}
+\hypertarget{classPiratesService}{}\label{classPiratesService}\index{PiratesService@{PiratesService}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classPiratesService_a139db3b1d2dfd86c611048d43303dbdb}\label{classPiratesService_a139db3b1d2dfd86c611048d43303dbdb} 
+size\+\_\+t {\bfseries size} () const
+\item 
+\Hypertarget{classPiratesService_a408d6d0f2499c3e6274666361953c841}\label{classPiratesService_a408d6d0f2499c3e6274666361953c841} 
+std\+::string {\bfseries current\+\_\+ship\+\_\+model} () const
+\item 
+\Hypertarget{classPiratesService_a43731780694a517d192ee4dd39c9405f}\label{classPiratesService_a43731780694a517d192ee4dd39c9405f} 
+std\+::string {\bfseries current\+\_\+weapon\+\_\+model} () const
+\item 
+\Hypertarget{classPiratesService_aad2a1ab554d67e28ee3d1e40ffb0a7eb}\label{classPiratesService_aad2a1ab554d67e28ee3d1e40ffb0a7eb} 
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ std\+::string, \mbox{\hyperlink{structShip}{Ship}} $>$ {\bfseries begin} ()
+\item 
+\Hypertarget{classPiratesService_add219f057b04264e77b5e5a54056d700}\label{classPiratesService_add219f057b04264e77b5e5a54056d700} 
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ std\+::string, \mbox{\hyperlink{structShip}{Ship}} $>$ {\bfseries end} ()
+\item 
+\Hypertarget{classPiratesService_a5ba003d4ac6748e097270ce32d33d05f}\label{classPiratesService_a5ba003d4ac6748e097270ce32d33d05f} 
+std\+::reverse\+\_\+iterator$<$ \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ std\+::string, \mbox{\hyperlink{structShip}{Ship}} $>$ $>$ {\bfseries rbegin} ()
+\item 
+\Hypertarget{classPiratesService_a9d08a81121ee139343afdf85555747e0}\label{classPiratesService_a9d08a81121ee139343afdf85555747e0} 
+std\+::reverse\+\_\+iterator$<$ \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ std\+::string, \mbox{\hyperlink{structShip}{Ship}} $>$ $>$ {\bfseries rend} ()
+\item 
+\Hypertarget{classPiratesService_a11875192ac714d6b1ee9af91ffe16725}\label{classPiratesService_a11875192ac714d6b1ee9af91ffe16725} 
+{\bfseries Pirates\+Service} (\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ \mbox{\hyperlink{classPiratesBase}{Pirates\+Base}} $>$ \&pirates\+\_\+bases, \mbox{\hyperlink{classShop}{Shop}} \&shop)
+\item 
+\Hypertarget{classPiratesService_ac8e19b7e8985a16872ac162c81abe8ab}\label{classPiratesService_ac8e19b7e8985a16872ac162c81abe8ab} 
+void {\bfseries set\+\_\+ship\+\_\+model} (const std\+::string \&ship\+\_\+model)
+\item 
+\Hypertarget{classPiratesService_abf6fcf3dbc7336e2d6d4267c6fcd5920}\label{classPiratesService_abf6fcf3dbc7336e2d6d4267c6fcd5920} 
+void {\bfseries set\+\_\+weapon\+\_\+model} (const std\+::string \&weapon\+\_\+model)
+\item 
+\Hypertarget{classPiratesService_a19389e27b47283a180db8f228072b786}\label{classPiratesService_a19389e27b47283a180db8f228072b786} 
+void {\bfseries set\+\_\+bases} (\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ \mbox{\hyperlink{classPiratesBase}{Pirates\+Base}} $>$ \&pirates\+\_\+bases)
+\item 
+\Hypertarget{classPiratesService_ae4aaf4d7bea8305b1b8777746dc28ce0}\label{classPiratesService_ae4aaf4d7bea8305b1b8777746dc28ce0} 
+\mbox{\hyperlink{structShip}{Ship}} \& {\bfseries get\+\_\+ship} (const std\+::string \&name)
+\item 
+\Hypertarget{classPiratesService_a33e00761177fbed5216c6402cc5cb35e}\label{classPiratesService_a33e00761177fbed5216c6402cc5cb35e} 
+\mbox{\hyperlink{structShip}{Ship}} \& {\bfseries get\+\_\+ship} (const \mbox{\hyperlink{structPoint}{Point}} \&point)
+\item 
+\Hypertarget{classPiratesService_a3000213543b9efa42d9f9535008257e0}\label{classPiratesService_a3000213543b9efa42d9f9535008257e0} 
+const \mbox{\hyperlink{structShip}{Ship}} \& {\bfseries find\+\_\+ship} (const std\+::string \&name) const
+\item 
+\Hypertarget{classPiratesService_afd14ad69c80279e685b9eefe74ad2734}\label{classPiratesService_afd14ad69c80279e685b9eefe74ad2734} 
+const \mbox{\hyperlink{structShip}{Ship}} \& {\bfseries find\+\_\+ship} (const \mbox{\hyperlink{structPoint}{Point}} \&point) const
+\item 
+\Hypertarget{classPiratesService_ad450a6477ce848506bbcee03febe003a}\label{classPiratesService_ad450a6477ce848506bbcee03febe003a} 
+bool {\bfseries update\+\_\+battle\+\_\+status} (const \mbox{\hyperlink{structPoint}{Point}} \&ship\+\_\+coords)
+\item 
+\Hypertarget{classPiratesService_a9520ce0c8ec3255e008ec4d670df1631}\label{classPiratesService_a9520ce0c8ec3255e008ec4d670df1631} 
+void {\bfseries move\+\_\+ships} (const double \&time, const \mbox{\hyperlink{structPoint}{Point}} \&radius\+\_\+vector, const \mbox{\hyperlink{structPoint}{Point}} \&target\+\_\+coords)
+\item 
+\Hypertarget{classPiratesService_aff766cfd67d467a4f2e272498874a869}\label{classPiratesService_aff766cfd67d467a4f2e272498874a869} 
+void {\bfseries spawn\+\_\+ships} (const double \&speed, const \mbox{\hyperlink{structPoint}{Point}} \&coords)
+\item 
+\Hypertarget{classPiratesService_ac82340dabfea7497f4ce3f36ad5f9a55}\label{classPiratesService_ac82340dabfea7497f4ce3f36ad5f9a55} 
+void {\bfseries remove\+\_\+ship} (const std\+::string \&name)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Friends}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classPiratesService_a9cf84347a192a0fdb807acaaf2b5a110}\label{classPiratesService_a9cf84347a192a0fdb807acaaf2b5a110} 
+std\+::ostream \& {\bfseries operator$<$$<$} (std\+::ostream \&os, const \mbox{\hyperlink{classPiratesService}{Pirates\+Service}} \&) noexcept
+\item 
+\Hypertarget{classPiratesService_a25bb0c8f38751e0950067ecf486aee8f}\label{classPiratesService_a25bb0c8f38751e0950067ecf486aee8f} 
+std\+::ostream \& {\bfseries operator$<$$<$} (std\+::ostream \&os, const \mbox{\hyperlink{classPiratesService}{Pirates\+Service}} \&escort) noexcept
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Mission/pirates\+\_\+service.\+hpp\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Mission/pirates\+\_\+service.\+cpp\end{DoxyCompactItemize}

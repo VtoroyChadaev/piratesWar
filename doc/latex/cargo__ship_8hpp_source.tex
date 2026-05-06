@@ -1,0 +1,125 @@
+\doxysection{cargo\+\_\+ship.\+hpp}
+\hypertarget{cargo__ship_8hpp_source}{}\label{cargo__ship_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Ships/cargo\_ship.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Ships/cargo\_ship.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ CARGO\_SHIP\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ CARGO\_SHIP\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}cargo.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{ship_8hpp}{ship.hpp}}"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <stdexcept>}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structCargoShip}{CargoShip}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{structShip}{Ship}},\ \mbox{\hyperlink{structCargo}{Cargo}}\ \{}
+\DoxyCodeLine{00009\ \ \ \textcolor{keywordtype}{double}\ max\_load\_\ =\ 0.0;\ \textcolor{comment}{//\ ton}}
+\DoxyCodeLine{00010\ \ \ \textcolor{keywordtype}{double}\ current\_load\_\ =\ 0.0;}
+\DoxyCodeLine{00011\ \ \ \textcolor{keywordtype}{double}\ speed\_decrease\_rate\_\ =\ 0.001;\ \textcolor{comment}{//\ m/s\ per\ ton}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \ \ std::shared\_ptr<Ship>\ \mbox{\hyperlink{structCargoShip_a475392ab2e64508c48fc1e4094bd969b}{clone}}()\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordflow}{return}\ std::make\_shared<CargoShip>(*\textcolor{keyword}{this});}
+\DoxyCodeLine{00015\ \ \ \}}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \ \ \mbox{\hyperlink{structCargoShip}{CargoShip}}(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keyword}{const}\ std::string\ \&ship\_model,}
+\DoxyCodeLine{00018\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structCaptain}{Captain}}\ \&captain,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_speed,}
+\DoxyCodeLine{00019\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_health,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&cost,}
+\DoxyCodeLine{00020\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_load,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&speed\_decrease\_rate)}
+\DoxyCodeLine{00021\ \ \ \ \ \ \ :\ \mbox{\hyperlink{structShip}{Ship}}(name,\ ship\_model,\ captain,\ max\_speed,\ max\_health,\ cost),}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ max\_load\_(max\_load),\ speed\_decrease\_rate\_(speed\_decrease\_rate)\ \{\};}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \ \ \mbox{\hyperlink{structCargoShip}{CargoShip}}(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keyword}{const}\ std::string\ \&ship\_model,}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structCaptain}{Captain}}\ \&captain,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_speed,}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_health,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&cost,}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_load)}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ :\ \mbox{\hyperlink{structShip}{Ship}}(name,\ ship\_model,\ captain,\ max\_speed,\ max\_health,\ cost),}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ max\_load\_(max\_load)\ \{\};}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \ \ \mbox{\hyperlink{structCargoShip}{CargoShip}}(\textcolor{keyword}{const}\ std::string\ \&ship\_model,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_speed,}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_health,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&cost,}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_load)}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ :\ \mbox{\hyperlink{structShip}{Ship}}(ship\_model,\ max\_speed,\ max\_health,\ cost),\ max\_load\_(max\_load)\ \{\};}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00036\ \ \ \mbox{\hyperlink{structCargoShip}{CargoShip}}(\textcolor{keyword}{const}\ std::string\ \&ship\_model,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_speed,}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_health,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&cost,}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_load,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&speed\_decrease\_rate)}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ :\ \mbox{\hyperlink{structShip}{Ship}}(ship\_model,\ max\_speed,\ max\_health,\ cost),\ max\_load\_(max\_load),}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ speed\_decrease\_rate\_(speed\_decrease\_rate)\ \{\};}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ \ \ \mbox{\hyperlink{structCargoShip}{CargoShip}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{structCargoShip}{CargoShip}}\ \&ship)\ \{}
+\DoxyCodeLine{00043\ \ \ \ \ \mbox{\hyperlink{structShip_a68f9cc97aaf2aea397e9f5a1ae8c7f0b}{name\_}}\ =\ ship.\mbox{\hyperlink{structShip_a68f9cc97aaf2aea397e9f5a1ae8c7f0b}{name\_}};}
+\DoxyCodeLine{00044\ \ \ \ \ \mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\_model\_}}\ =\ ship.\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\_model\_}};}
+\DoxyCodeLine{00045\ \ \ \ \ \mbox{\hyperlink{structShip_a48cbafc69653feedf58919bbe6814ac9}{captain\_}}\ =\ ship.\mbox{\hyperlink{structShip_a48cbafc69653feedf58919bbe6814ac9}{captain\_}};}
+\DoxyCodeLine{00046\ \ \ \ \ \mbox{\hyperlink{structShip_a080959e7b7de3abb5f24b5c32bb6f406}{max\_speed\_}}\ =\ ship.\mbox{\hyperlink{structShip_a080959e7b7de3abb5f24b5c32bb6f406}{max\_speed\_}};\ \textcolor{comment}{//\ speed\ in\ m/s}}
+\DoxyCodeLine{00047\ \ \ \ \ \mbox{\hyperlink{structShip_aca0d797bff7879ca0130cbe02d79c185}{current\_speed\_}}\ =\ ship.\mbox{\hyperlink{structShip_aca0d797bff7879ca0130cbe02d79c185}{current\_speed\_}};}
+\DoxyCodeLine{00048\ \ \ \ \ \mbox{\hyperlink{structShip_a0bb2f0df299cd5db2264633ab5e14594}{max\_health\_}}\ =\ ship.\mbox{\hyperlink{structShip_a0bb2f0df299cd5db2264633ab5e14594}{max\_health\_}};}
+\DoxyCodeLine{00049\ \ \ \ \ \mbox{\hyperlink{structShip_acb553f891f1e62ef0b823e77485cf3ee}{current\_health\_}}\ =\ ship.\mbox{\hyperlink{structShip_acb553f891f1e62ef0b823e77485cf3ee}{current\_health\_}};}
+\DoxyCodeLine{00050\ \ \ \ \ \mbox{\hyperlink{structShip_adb464d512dd463939efc2744c4ea1515}{cost\_}}\ =\ ship.\mbox{\hyperlink{structShip_adb464d512dd463939efc2744c4ea1515}{cost\_}};}
+\DoxyCodeLine{00051\ \ \ \ \ \mbox{\hyperlink{structShip_af2307213d4b133334b9002fe20ce4768}{coords\_}}\ =\ ship.\mbox{\hyperlink{structShip_af2307213d4b133334b9002fe20ce4768}{coords\_}};\ \textcolor{comment}{//\ coords\ in\ m}}
+\DoxyCodeLine{00052\ \ \ \ \ max\_load\_\ =\ ship.max\_load\_;}
+\DoxyCodeLine{00053\ \ \ \ \ speed\_decrease\_rate\_\ =\ ship.speed\_decrease\_rate\_;}
+\DoxyCodeLine{00054\ \ \ \}}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00056\ \ \ \textcolor{comment}{//\ UPGRADE:\ hadle\ hardcode}}
+\DoxyCodeLine{00057\ \ \ \textcolor{keywordtype}{void}\ calc\_max\_speed()\textcolor{keyword}{\ override\ }\{}
+\DoxyCodeLine{00058\ \ \ \ \ \textcolor{keywordtype}{double}\ decrease\_amount\ =\ current\_load\_\ *\ speed\_decrease\_rate\_;}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00060\ \ \ \ \ \textcolor{keywordflow}{if}\ (decrease\_amount\ >=\ \mbox{\hyperlink{structShip_a080959e7b7de3abb5f24b5c32bb6f406}{max\_speed\_}})\ \{}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \mbox{\hyperlink{structShip_aca0d797bff7879ca0130cbe02d79c185}{current\_speed\_}}\ =\ 1.0;}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00063\ \ \ \ \ \}}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00065\ \ \ \ \ \mbox{\hyperlink{structShip_a080959e7b7de3abb5f24b5c32bb6f406}{max\_speed\_}}\ -\/=\ decrease\_amount;}
+\DoxyCodeLine{00066\ \ \ \};}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00068\ \ \ \textcolor{keywordtype}{void}\ load\_stuff(\textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&amount)\textcolor{keyword}{\ override\ }\{}
+\DoxyCodeLine{00069\ \ \ \ \ \textcolor{keywordflow}{if}\ (current\_load\_\ +\ amount\ >\ max\_load\_)\ \{}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}CAN'T\ LOAD\ SUCH\ AMOUNT\ OF\ CARGO"{}});}
+\DoxyCodeLine{00071\ \ \ \ \ \}}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00073\ \ \ \ \ current\_load\_\ +=\ amount;}
+\DoxyCodeLine{00074\ \ \ \ \ calc\_max\_speed();}
+\DoxyCodeLine{00075\ \ \ \}}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00077\ \ \ \textcolor{keywordtype}{double}\ current\_load()\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00078\ \ \ \ \ \textcolor{keywordflow}{return}\ current\_load\_;}
+\DoxyCodeLine{00079\ \ \ \}}
+\DoxyCodeLine{00080\ }
+\DoxyCodeLine{00081\ \ \ \textcolor{keywordtype}{double}\ max\_load()\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00082\ \ \ \ \ \textcolor{keywordflow}{return}\ max\_load\_;}
+\DoxyCodeLine{00083\ \ \ \}}
+\DoxyCodeLine{00084\ }
+\DoxyCodeLine{00085\ \ \ \textcolor{comment}{//\ UPGRADE:\ unload\_stuff\ (later)}}
+\DoxyCodeLine{00086\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structCargoShip_a7e76f54f1abc375db73b1259c9045427}{output}}(std::ostream\ \&os)\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00087\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Name:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a68f9cc97aaf2aea397e9f5a1ae8c7f0b}{name\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00088\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Model:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\_model\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00089\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Captain:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a48cbafc69653feedf58919bbe6814ac9}{captain\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00090\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Max\ speed:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a080959e7b7de3abb5f24b5c32bb6f406}{max\_speed\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00091\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Current\ speed:\ "{}}\ <<\ \mbox{\hyperlink{structShip_aca0d797bff7879ca0130cbe02d79c185}{current\_speed\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00092\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Max\ health:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a0bb2f0df299cd5db2264633ab5e14594}{max\_health\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00093\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Current\ health:\ "{}}\ <<\ \mbox{\hyperlink{structShip_acb553f891f1e62ef0b823e77485cf3ee}{current\_health\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00094\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Cost:\ "{}}\ <<\ \mbox{\hyperlink{structShip_adb464d512dd463939efc2744c4ea1515}{cost\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00095\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Coords:\ "{}}\ <<\ \mbox{\hyperlink{structShip_af2307213d4b133334b9002fe20ce4768}{coords\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00096\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Max\ load:\ "{}}\ <<\ max\_load\_\ <<\ std::endl;}
+\DoxyCodeLine{00097\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Current\ load:\ "{}}\ <<\ current\_load\_;}
+\DoxyCodeLine{00098\ \ \ \}}
+\DoxyCodeLine{00099\ }
+\DoxyCodeLine{00100\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structCargoShip_a362e953dfa47d54cc0ed3e71273cd26b}{shop\_output}}(std::ostream\ \&os)\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00101\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Model:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\_model\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00102\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Max\ speed:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a080959e7b7de3abb5f24b5c32bb6f406}{max\_speed\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00103\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Max\ health:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a0bb2f0df299cd5db2264633ab5e14594}{max\_health\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00104\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Cost:\ "{}}\ <<\ \mbox{\hyperlink{structShip_adb464d512dd463939efc2744c4ea1515}{cost\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00105\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Max\ load:\ "{}}\ <<\ max\_load\_;}
+\DoxyCodeLine{00106\ \ \ \}}
+\DoxyCodeLine{00107\ }
+\DoxyCodeLine{00108\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structCargoShip_a3036ae114788358de7c02d8f0021c347}{mission\_output}}(std::ostream\ \&os)\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00109\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Name:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a68f9cc97aaf2aea397e9f5a1ae8c7f0b}{name\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00110\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Captain:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a48cbafc69653feedf58919bbe6814ac9}{captain\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00111\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Speed:\ "{}}\ <<\ \mbox{\hyperlink{structShip_aca0d797bff7879ca0130cbe02d79c185}{current\_speed\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00112\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Health:\ "{}}\ <<\ \mbox{\hyperlink{structShip_acb553f891f1e62ef0b823e77485cf3ee}{current\_health\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00113\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Location:\ "{}}\ <<\ \mbox{\hyperlink{structShip_af2307213d4b133334b9002fe20ce4768}{coords\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00114\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Cargo\ load:\ "{}}\ <<\ current\_load\_;}
+\DoxyCodeLine{00115\ \ \ \}}
+\DoxyCodeLine{00116\ }
+\DoxyCodeLine{00117\ \};}
+\DoxyCodeLine{00118\ }
+\DoxyCodeLine{00119\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ CARGO\_SHIP\_HPP}}
+
+\end{DoxyCode}

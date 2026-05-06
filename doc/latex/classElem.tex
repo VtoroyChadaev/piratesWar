@@ -1,0 +1,117 @@
+\doxysection{Elem\texorpdfstring{$<$}{<} K, PtrD \texorpdfstring{$>$}{>} Class Template Reference}
+\hypertarget{classElem}{}\label{classElem}\index{Elem$<$ K, PtrD $>$@{Elem$<$ K, PtrD $>$}}
+
+
+Represents an element in the table with a key-\/value pair.  
+
+
+
+
+{\ttfamily \#include $<$table.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classElem_aaa2b44eab839dffb9fadfd0ba0d488e7}\label{classElem_aaa2b44eab839dffb9fadfd0ba0d488e7} 
+{\bfseries Elem} ()
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classElem_a8a195d7713ff99619adfa592f811f7fe}{Elem}} (const K \&key, const PtrD \&data)
+\begin{DoxyCompactList}\small\item\em Constructs an element with key and data. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classElem_a0a6bb25a1b968cb70e8f67667425140d}{Elem}} (const K \&key, const PtrD \&data, const bool flag)
+\begin{DoxyCompactList}\small\item\em Constructs an element with key, data, and usage flag. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classElem}{Elem}} \& \mbox{\hyperlink{classElem_a976234bd80532474b44e9a38ca9ad392}{operator=}} (const \mbox{\hyperlink{classElem}{Elem}} \&other)
+\begin{DoxyCompactList}\small\item\em Assignment operator. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classElem_a29b8f8f52f8d5a58c70b3b8412438f43}\label{classElem_a29b8f8f52f8d5a58c70b3b8412438f43} 
+K {\bfseries key\+\_\+}
+\begin{DoxyCompactList}\small\item\em Key of the element. \end{DoxyCompactList}\item 
+\Hypertarget{classElem_a08433a6d9afcb864b33a959a0299e45a}\label{classElem_a08433a6d9afcb864b33a959a0299e45a} 
+PtrD {\bfseries data\+\_\+}
+\begin{DoxyCompactList}\small\item\em Shared pointer to the data of the element. \end{DoxyCompactList}\item 
+\Hypertarget{classElem_abda37220c9397e696b6df0e3144e179b}\label{classElem_abda37220c9397e696b6df0e3144e179b} 
+bool {\bfseries busy\+\_\+} = false
+\begin{DoxyCompactList}\small\item\em Indicates if the element is in use. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$class K, class PtrD$>$\newline
+class Elem$<$ K, Ptr\+D $>$}
+Represents an element in the table with a key-\/value pair. 
+
+
+\begin{DoxyTemplParams}{Template Parameters}
+{\em K} & Type of the key. \\
+\hline
+{\em PtrD} & Type of the shared pointer to the data. \\
+\hline
+\end{DoxyTemplParams}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classElem_a8a195d7713ff99619adfa592f811f7fe}\label{classElem_a8a195d7713ff99619adfa592f811f7fe} 
+\index{Elem$<$ K, PtrD $>$@{Elem$<$ K, PtrD $>$}!Elem@{Elem}}
+\index{Elem@{Elem}!Elem$<$ K, PtrD $>$@{Elem$<$ K, PtrD $>$}}
+\doxysubsubsection{\texorpdfstring{Elem()}{Elem()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily template$<$class K , class PtrD $>$ \\
+\mbox{\hyperlink{classElem}{Elem}}$<$ K, PtrD $>$\mbox{\hyperlink{classElem}{\+::\+Elem}} (\begin{DoxyParamCaption}\item[{const K \&}]{key,  }\item[{const PtrD \&}]{data }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructs an element with key and data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & Key of the element. \\
+\hline
+{\em data} & Shared pointer to the data of the element. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classElem_a0a6bb25a1b968cb70e8f67667425140d}\label{classElem_a0a6bb25a1b968cb70e8f67667425140d} 
+\index{Elem$<$ K, PtrD $>$@{Elem$<$ K, PtrD $>$}!Elem@{Elem}}
+\index{Elem@{Elem}!Elem$<$ K, PtrD $>$@{Elem$<$ K, PtrD $>$}}
+\doxysubsubsection{\texorpdfstring{Elem()}{Elem()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily template$<$class K , class PtrD $>$ \\
+\mbox{\hyperlink{classElem}{Elem}}$<$ K, PtrD $>$\mbox{\hyperlink{classElem}{\+::\+Elem}} (\begin{DoxyParamCaption}\item[{const K \&}]{key,  }\item[{const PtrD \&}]{data,  }\item[{const bool}]{flag }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructs an element with key, data, and usage flag. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & Key of the element. \\
+\hline
+{\em data} & Shared pointer to the data of the element. \\
+\hline
+{\em flag} & Usage flag. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classElem_a976234bd80532474b44e9a38ca9ad392}\label{classElem_a976234bd80532474b44e9a38ca9ad392} 
+\index{Elem$<$ K, PtrD $>$@{Elem$<$ K, PtrD $>$}!operator=@{operator=}}
+\index{operator=@{operator=}!Elem$<$ K, PtrD $>$@{Elem$<$ K, PtrD $>$}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily template$<$class K , class PtrD $>$ \\
+\mbox{\hyperlink{classElem}{Elem}} \& \mbox{\hyperlink{classElem}{Elem}}$<$ K, PtrD $>$\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classElem}{Elem}}$<$ K, PtrD $>$ \&}]{other }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Assignment operator. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & Another \doxylink{classElem}{Elem} object. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Reference to the current object. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Table/table.\+hpp\end{DoxyCompactItemize}

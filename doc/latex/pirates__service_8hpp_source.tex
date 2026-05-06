@@ -1,0 +1,87 @@
+\doxysection{pirates\+\_\+service.\+hpp}
+\hypertarget{pirates__service_8hpp_source}{}\label{pirates__service_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Mission/pirates\_service.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Mission/pirates\_service.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ PIRATES\_SERVICE\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ PIRATES\_SERVICE\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}../Base/pirates\_base.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}../Ships/ship.hpp"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}../Table/table.hpp"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}shop.hpp"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <random>}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classPiratesService}{PiratesService}}\ \{}
+\DoxyCodeLine{00011\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00012\ \ \ std::random\_device\ rd\_;}
+\DoxyCodeLine{00013\ \ \ std::mt19937\ generator\_;}
+\DoxyCodeLine{00014\ \ \ std::uniform\_real\_distribution<double>\ offset\_range\_;}
+\DoxyCodeLine{00015\ \ \ \mbox{\hyperlink{classTable}{Table<std::string,\ Ship>}}\ ships\_;}
+\DoxyCodeLine{00016\ \ \ \mbox{\hyperlink{classvector_1_1Vector}{vector::Vector<PiratesBase>}}\ \&pirates\_bases\_;}
+\DoxyCodeLine{00017\ \ \ \mbox{\hyperlink{classShop}{Shop}}\ \&shop\_;}
+\DoxyCodeLine{00018\ \ \ \textcolor{keywordtype}{size\_t}\ current\_base\_index\_\ =\ 0;}
+\DoxyCodeLine{00019\ \ \ \textcolor{keywordtype}{double}\ current\_base\_range\_\ =\ 0;}
+\DoxyCodeLine{00020\ \ \ std::string\ current\_ship\_model\_;}
+\DoxyCodeLine{00021\ \ \ std::string\ current\_weapon\_model\_;}
+\DoxyCodeLine{00022\ \ \ \textcolor{keywordtype}{size\_t}\ size\_\ =\ 0;}
+\DoxyCodeLine{00023\ \ \ \textcolor{keywordtype}{double}\ speed\_\ =\ 0.0;}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00026\ \ \ \textcolor{keywordtype}{size\_t}\ size()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ size\_;\ \}}
+\DoxyCodeLine{00027\ \ \ std::string\ current\_ship\_model()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ current\_ship\_model\_;\ \}}
+\DoxyCodeLine{00028\ \ \ std::string\ current\_weapon\_model()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ current\_weapon\_model\_;\ \}}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \ \ \textcolor{keyword}{friend}\ std::ostream\ \&operator<<(std::ostream\ \&os,}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classPiratesService}{PiratesService}}\ \&)\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \ \ \mbox{\hyperlink{structTableIterator}{TableIterator<std::string,\ Ship>}}\ begin()\ \{\ \textcolor{keywordflow}{return}\ ships\_.begin();\ \}}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \ \ \mbox{\hyperlink{structTableIterator}{TableIterator<std::string,\ Ship>}}\ end()\ \{\ \textcolor{keywordflow}{return}\ ships\_.end();\ \}}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00037\ \ \ std::reverse\_iterator<TableIterator<std::string,\ Ship>>\ rbegin()\ \{}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordflow}{return}\ ships\_.rbegin();}
+\DoxyCodeLine{00039\ \ \ \}}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00041\ \ \ std::reverse\_iterator<TableIterator<std::string,\ Ship>>\ rend()\ \{}
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordflow}{return}\ ships\_.rend();}
+\DoxyCodeLine{00043\ \ \ \}}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \ \ \mbox{\hyperlink{classPiratesService}{PiratesService}}(\mbox{\hyperlink{classvector_1_1Vector}{vector::Vector<PiratesBase>}}\ \&pirates\_bases,\ \mbox{\hyperlink{classShop}{Shop}}\ \&shop)}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ :\ generator\_(rd\_()),\ offset\_range\_(1.0,\ 10.0),}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ pirates\_bases\_(pirates\_bases),\ shop\_(shop)\ \{\};}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00049\ \ \ \textcolor{keywordtype}{void}\ set\_ship\_model(\textcolor{keyword}{const}\ std::string\ \&ship\_model)\ \{}
+\DoxyCodeLine{00050\ \ \ \ \ current\_ship\_model\_\ =\ ship\_model;}
+\DoxyCodeLine{00051\ \ \ \}}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00053\ \ \ \textcolor{keywordtype}{void}\ set\_weapon\_model(\textcolor{keyword}{const}\ std::string\ \&weapon\_model)\ \{}
+\DoxyCodeLine{00054\ \ \ \ \ current\_weapon\_model\_\ =\ weapon\_model;}
+\DoxyCodeLine{00055\ \ \ \}}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ \ \ \textcolor{keywordtype}{void}\ set\_bases(\mbox{\hyperlink{classvector_1_1Vector}{vector::Vector<PiratesBase>}}\ \&pirates\_bases)\ \{}
+\DoxyCodeLine{00058\ \ \ \ \ pirates\_bases\_\ =\ pirates\_bases;}
+\DoxyCodeLine{00059\ \ \ \}}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00061\ \ \ \mbox{\hyperlink{structShip}{Ship}}\ \&get\_ship(\textcolor{keyword}{const}\ std::string\ \&name);}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00063\ \ \ \mbox{\hyperlink{structShip}{Ship}}\ \&get\_ship(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&point);}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00065\ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structShip}{Ship}}\ \&find\_ship(\textcolor{keyword}{const}\ std::string\ \&name)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00067\ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structShip}{Ship}}\ \&find\_ship(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&point)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00069\ \ \ \textcolor{keywordtype}{bool}\ update\_battle\_status(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&ship\_coords);}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00071\ \ \ \textcolor{keywordtype}{void}\ move\_ships(\textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&time,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&radius\_vector,}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&target\_coords);}
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00074\ \ \ \textcolor{keywordtype}{void}\ spawn\_ships(\textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&speed,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&coords);}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00076\ \ \ \textcolor{keywordtype}{void}\ remove\_ship(\textcolor{keyword}{const}\ std::string\ \&name);}
+\DoxyCodeLine{00077\ \ \ \textcolor{keyword}{friend}\ std::ostream\ \&operator<<(std::ostream\ \&os,}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classPiratesService}{PiratesService}}\ \&escort)\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00079\ \};}
+\DoxyCodeLine{00080\ }
+\DoxyCodeLine{00081\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ PIRATES\_SERVICE\_HPP}}
+
+\end{DoxyCode}

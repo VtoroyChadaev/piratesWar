@@ -1,0 +1,218 @@
+\doxysection{Cargo\+Ship Struct Reference}
+\hypertarget{structCargoShip}{}\label{structCargoShip}\index{CargoShip@{CargoShip}}
+Inheritance diagram for Cargo\+Ship\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{structCargoShip}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{structShip}{Ship}} $>$ \mbox{\hyperlink{structCargoShip_a475392ab2e64508c48fc1e4094bd969b}{clone}} () const override
+\begin{DoxyCompactList}\small\item\em Clones the ship. \end{DoxyCompactList}\item 
+\Hypertarget{structCargoShip_a65f43ba28433e00e65ed6e484062ade0}\label{structCargoShip_a65f43ba28433e00e65ed6e484062ade0} 
+{\bfseries Cargo\+Ship} (const std\+::string \&name, const std\+::string \&ship\+\_\+model, const \mbox{\hyperlink{structCaptain}{Captain}} \&captain, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost, const double \&max\+\_\+load, const double \&speed\+\_\+decrease\+\_\+rate)
+\item 
+\Hypertarget{structCargoShip_a4900cedd45e1ed51f30b817ddc81583f}\label{structCargoShip_a4900cedd45e1ed51f30b817ddc81583f} 
+{\bfseries Cargo\+Ship} (const std\+::string \&name, const std\+::string \&ship\+\_\+model, const \mbox{\hyperlink{structCaptain}{Captain}} \&captain, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost, const double \&max\+\_\+load)
+\item 
+\Hypertarget{structCargoShip_a90e150b49847948b8b6f04bb66b37ef1}\label{structCargoShip_a90e150b49847948b8b6f04bb66b37ef1} 
+{\bfseries Cargo\+Ship} (const std\+::string \&ship\+\_\+model, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost, const double \&max\+\_\+load)
+\item 
+\Hypertarget{structCargoShip_a073bde2234bd93cb5afcacea09376a16}\label{structCargoShip_a073bde2234bd93cb5afcacea09376a16} 
+{\bfseries Cargo\+Ship} (const std\+::string \&ship\+\_\+model, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost, const double \&max\+\_\+load, const double \&speed\+\_\+decrease\+\_\+rate)
+\item 
+\Hypertarget{structCargoShip_af9273adfabf6534bb686b3240c487fe6}\label{structCargoShip_af9273adfabf6534bb686b3240c487fe6} 
+{\bfseries Cargo\+Ship} (const \mbox{\hyperlink{structCargoShip}{Cargo\+Ship}} \&ship)
+\item 
+void \mbox{\hyperlink{structCargoShip_aa0d22acac679238bf0719ccbb762351c}{calc\+\_\+max\+\_\+speed}} () override
+\item 
+void \mbox{\hyperlink{structCargoShip_aef99554e0b5ab37d523ceb60f0f7bf36}{load\+\_\+stuff}} (const double \&amount) override
+\item 
+double \mbox{\hyperlink{structCargoShip_a8ff2133a4c44d75cc0fb4f16b89c54c9}{current\+\_\+load}} () const override
+\item 
+double \mbox{\hyperlink{structCargoShip_acd8f806c8dc786eb91324db75e650596}{max\+\_\+load}} () const override
+\item 
+void \mbox{\hyperlink{structCargoShip_a7e76f54f1abc375db73b1259c9045427}{output}} (std\+::ostream \&os) const override
+\begin{DoxyCompactList}\small\item\em Outputs the ship details to a stream. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{structCargoShip_a362e953dfa47d54cc0ed3e71273cd26b}{shop\+\_\+output}} (std\+::ostream \&os) const override
+\begin{DoxyCompactList}\small\item\em Outputs the ship details for a shop context. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{structCargoShip_a3036ae114788358de7c02d8f0021c347}{mission\+\_\+output}} (std\+::ostream \&os) const override
+\begin{DoxyCompactList}\small\item\em Outputs the ship details for a mission context. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{structShip}{Ship}}}
+\begin{DoxyCompactItemize}
+\item 
+{\bfseries Ship} ()
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structShip_a37336ec7265ee971b95315b9c80d68d8}{Ship}} (const std\+::string \&name, const std\+::string \&\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\+\_\+model\+\_\+}}, const \mbox{\hyperlink{structCaptain}{Captain}} \&captain, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost)
+\begin{DoxyCompactList}\small\item\em Parameterized constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structShip_a3851bf0c40c5491baa9356ef825bec92}{Ship}} (const std\+::string \&\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\+\_\+model\+\_\+}}, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost)
+\begin{DoxyCompactList}\small\item\em Constructor without a captain. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structShip_a2279b0efb7870a09addb4c9e6bd054da}{Ship}} (const \mbox{\hyperlink{structShip}{Ship}} \&ship)
+\begin{DoxyCompactList}\small\item\em Copy constructor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{structShip_a4bf0e998f9e06b956b21e13a88294165}{set\+\_\+speed}} (const double \&speed)
+\begin{DoxyCompactList}\small\item\em Sets the current speed of the ship. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{structShip_a7982169cdc7b0a1c29a79060efc7c321}{take\+\_\+damage}} (const double \&amount)
+\begin{DoxyCompactList}\small\item\em Applies damage to the ship. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{structShip_a943721fad979fef5c07893f88cae6b7c}{move}} (const double \&time, const \mbox{\hyperlink{structPoint}{Point}} \&radius\+\_\+vector)
+\begin{DoxyCompactList}\small\item\em Moves the ship. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{structShip_a37ce4cdeba51c04adabd9bedd4319dde}{is\+\_\+destroyed}} () const
+\begin{DoxyCompactList}\small\item\em Checks if the ship is destroyed. \end{DoxyCompactList}\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Ship} ()=default
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{structCargoShip_a37fbde95b41c91f99d7658b1b0cf9141}\label{structCargoShip_a37fbde95b41c91f99d7658b1b0cf9141} 
+double {\bfseries max\+\_\+load\+\_\+} = 0.\+0
+\item 
+\Hypertarget{structCargoShip_a404bb5fbe29d558cbcf0949a10a9fa78}\label{structCargoShip_a404bb5fbe29d558cbcf0949a10a9fa78} 
+double {\bfseries current\+\_\+load\+\_\+} = 0.\+0
+\item 
+\Hypertarget{structCargoShip_ac68d493b0aff592b515ca940ed6e5169}\label{structCargoShip_ac68d493b0aff592b515ca940ed6e5169} 
+double {\bfseries speed\+\_\+decrease\+\_\+rate\+\_\+} = 0.\+001
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes inherited from \mbox{\hyperlink{structShip}{Ship}}}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string {\bfseries name\+\_\+} = "{}"{}
+\begin{DoxyCompactList}\small\item\em The name of the ship. \end{DoxyCompactList}\item 
+std\+::string {\bfseries ship\+\_\+model\+\_\+} = "{}"{}
+\begin{DoxyCompactList}\small\item\em The model of the ship. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structCaptain}{Captain}} {\bfseries captain\+\_\+}
+\begin{DoxyCompactList}\small\item\em The captain of the ship. \end{DoxyCompactList}\item 
+double {\bfseries max\+\_\+speed\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Maximum speed of the ship (in m/s). \end{DoxyCompactList}\item 
+double {\bfseries current\+\_\+speed\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Current speed of the ship (in m/s). \end{DoxyCompactList}\item 
+double {\bfseries max\+\_\+health\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Maximum health of the ship. \end{DoxyCompactList}\item 
+double {\bfseries current\+\_\+health\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Current health of the ship. \end{DoxyCompactList}\item 
+double {\bfseries cost\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Cost of the ship. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structPoint}{Point}} {\bfseries coords\+\_\+}
+\begin{DoxyCompactList}\small\item\em Current coordinates of the ship. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{structCargoShip_aa0d22acac679238bf0719ccbb762351c}\label{structCargoShip_aa0d22acac679238bf0719ccbb762351c} 
+\index{CargoShip@{CargoShip}!calc\_max\_speed@{calc\_max\_speed}}
+\index{calc\_max\_speed@{calc\_max\_speed}!CargoShip@{CargoShip}}
+\doxysubsubsection{\texorpdfstring{calc\_max\_speed()}{calc\_max\_speed()}}
+{\footnotesize\ttfamily void Cargo\+Ship\+::calc\+\_\+max\+\_\+speed (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structCargo}{Cargo}}.
+
+\Hypertarget{structCargoShip_a475392ab2e64508c48fc1e4094bd969b}\label{structCargoShip_a475392ab2e64508c48fc1e4094bd969b} 
+\index{CargoShip@{CargoShip}!clone@{clone}}
+\index{clone@{clone}!CargoShip@{CargoShip}}
+\doxysubsubsection{\texorpdfstring{clone()}{clone()}}
+{\footnotesize\ttfamily std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{structShip}{Ship}} $>$ Cargo\+Ship\+::clone (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Clones the ship. 
+
+\begin{DoxyReturn}{Returns}
+A shared pointer to the cloned ship. 
+\end{DoxyReturn}
+
+
+Reimplemented from \mbox{\hyperlink{structShip_ab708c613eb62259e49025384e5ed500b}{Ship}}.
+
+\Hypertarget{structCargoShip_a8ff2133a4c44d75cc0fb4f16b89c54c9}\label{structCargoShip_a8ff2133a4c44d75cc0fb4f16b89c54c9} 
+\index{CargoShip@{CargoShip}!current\_load@{current\_load}}
+\index{current\_load@{current\_load}!CargoShip@{CargoShip}}
+\doxysubsubsection{\texorpdfstring{current\_load()}{current\_load()}}
+{\footnotesize\ttfamily double Cargo\+Ship\+::current\+\_\+load (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structCargo}{Cargo}}.
+
+\Hypertarget{structCargoShip_aef99554e0b5ab37d523ceb60f0f7bf36}\label{structCargoShip_aef99554e0b5ab37d523ceb60f0f7bf36} 
+\index{CargoShip@{CargoShip}!load\_stuff@{load\_stuff}}
+\index{load\_stuff@{load\_stuff}!CargoShip@{CargoShip}}
+\doxysubsubsection{\texorpdfstring{load\_stuff()}{load\_stuff()}}
+{\footnotesize\ttfamily void Cargo\+Ship\+::load\+\_\+stuff (\begin{DoxyParamCaption}\item[{const double \&}]{amount }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structCargo}{Cargo}}.
+
+\Hypertarget{structCargoShip_acd8f806c8dc786eb91324db75e650596}\label{structCargoShip_acd8f806c8dc786eb91324db75e650596} 
+\index{CargoShip@{CargoShip}!max\_load@{max\_load}}
+\index{max\_load@{max\_load}!CargoShip@{CargoShip}}
+\doxysubsubsection{\texorpdfstring{max\_load()}{max\_load()}}
+{\footnotesize\ttfamily double Cargo\+Ship\+::max\+\_\+load (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{structCargo}{Cargo}}.
+
+\Hypertarget{structCargoShip_a3036ae114788358de7c02d8f0021c347}\label{structCargoShip_a3036ae114788358de7c02d8f0021c347} 
+\index{CargoShip@{CargoShip}!mission\_output@{mission\_output}}
+\index{mission\_output@{mission\_output}!CargoShip@{CargoShip}}
+\doxysubsubsection{\texorpdfstring{mission\_output()}{mission\_output()}}
+{\footnotesize\ttfamily void Cargo\+Ship\+::mission\+\_\+output (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{os }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Outputs the ship details for a mission context. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em os} & The output stream. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented from \mbox{\hyperlink{structShip_a48c769da1cb16133fe43037c399652e0}{Ship}}.
+
+\Hypertarget{structCargoShip_a7e76f54f1abc375db73b1259c9045427}\label{structCargoShip_a7e76f54f1abc375db73b1259c9045427} 
+\index{CargoShip@{CargoShip}!output@{output}}
+\index{output@{output}!CargoShip@{CargoShip}}
+\doxysubsubsection{\texorpdfstring{output()}{output()}}
+{\footnotesize\ttfamily void Cargo\+Ship\+::output (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{os }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Outputs the ship details to a stream. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em os} & The output stream. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented from \mbox{\hyperlink{structShip_a1f613d77da3f0cbaa52ffaafe5b339f9}{Ship}}.
+
+\Hypertarget{structCargoShip_a362e953dfa47d54cc0ed3e71273cd26b}\label{structCargoShip_a362e953dfa47d54cc0ed3e71273cd26b} 
+\index{CargoShip@{CargoShip}!shop\_output@{shop\_output}}
+\index{shop\_output@{shop\_output}!CargoShip@{CargoShip}}
+\doxysubsubsection{\texorpdfstring{shop\_output()}{shop\_output()}}
+{\footnotesize\ttfamily void Cargo\+Ship\+::shop\+\_\+output (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{os }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Outputs the ship details for a shop context. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em os} & The output stream. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented from \mbox{\hyperlink{structShip_a7861eefecadc1e8e4ecb90baa826f3fc}{Ship}}.
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Ships/cargo\+\_\+ship.\+hpp\end{DoxyCompactItemize}

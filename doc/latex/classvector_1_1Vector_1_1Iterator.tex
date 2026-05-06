@@ -1,0 +1,123 @@
+\doxysection{vector\+::Vector\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>}\+::Iterator Class Reference}
+\hypertarget{classvector_1_1Vector_1_1Iterator}{}\label{classvector_1_1Vector_1_1Iterator}\index{vector::Vector$<$ T $>$::Iterator@{vector::Vector$<$ T $>$::Iterator}}
+
+
+\doxylink{classvector_1_1Vector_1_1Iterator}{Iterator} class for the \doxylink{classvector_1_1Vector}{Vector}.  
+
+
+
+
+{\ttfamily \#include $<$vector.\+hpp$>$}
+
+\doxysubsubsection*{Public Types}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a2863d393d9aa7dbb6da03f5236439151}\label{classvector_1_1Vector_1_1Iterator_a2863d393d9aa7dbb6da03f5236439151} 
+using {\bfseries iterator\+\_\+category} = std\+::random\+\_\+access\+\_\+iterator\+\_\+tag
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a8a1c959c975d01b08b326f8dd845a823}\label{classvector_1_1Vector_1_1Iterator_a8a1c959c975d01b08b326f8dd845a823} 
+using {\bfseries value\+\_\+type} = T
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a9ebbba2f5b9427cb3f3ae39ae71fc948}\label{classvector_1_1Vector_1_1Iterator_a9ebbba2f5b9427cb3f3ae39ae71fc948} 
+using {\bfseries difference\+\_\+type} = std\+::ptrdiff\+\_\+t
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a1bf8efaea5129aa8d0ff744c98ed9b91}\label{classvector_1_1Vector_1_1Iterator_a1bf8efaea5129aa8d0ff744c98ed9b91} 
+using {\bfseries pointer} = T \texorpdfstring{$\ast$}{*}
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a96ff59cdc392774e01a7ae85c30dc5bb}\label{classvector_1_1Vector_1_1Iterator_a96ff59cdc392774e01a7ae85c30dc5bb} 
+using {\bfseries reference} = T \&
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}{Iterator}} (pointer ptr)
+\begin{DoxyCompactList}\small\item\em Constructs an iterator at the specified pointer. \end{DoxyCompactList}\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a90098278a29f7bfe173b6c271c0bdb28}\label{classvector_1_1Vector_1_1Iterator_a90098278a29f7bfe173b6c271c0bdb28} 
+reference {\bfseries operator\texorpdfstring{$\ast$}{*}} () const
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a21694092a3675da9bb48aa3c181e423b}\label{classvector_1_1Vector_1_1Iterator_a21694092a3675da9bb48aa3c181e423b} 
+pointer {\bfseries operator-\/$>$} () const
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_adb9132b640bccbdb8f58c08fe0b56e24}\label{classvector_1_1Vector_1_1Iterator_adb9132b640bccbdb8f58c08fe0b56e24} 
+\mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} \& {\bfseries operator++} ()
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a564d2b64a7981f5ecd59a7404e01ac97}\label{classvector_1_1Vector_1_1Iterator_a564d2b64a7981f5ecd59a7404e01ac97} 
+\mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} {\bfseries operator++} (int)
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a01e3863b3c0b906720d5406b4fc7f300}\label{classvector_1_1Vector_1_1Iterator_a01e3863b3c0b906720d5406b4fc7f300} 
+\mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} \& {\bfseries operator-\/-\/} ()
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_ac6355e58d7b984a103993ab34452c793}\label{classvector_1_1Vector_1_1Iterator_ac6355e58d7b984a103993ab34452c793} 
+\mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} {\bfseries operator-\/-\/} (int)
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a946a4ff9c8b6badcc9d2616fc5ec2b0d}\label{classvector_1_1Vector_1_1Iterator_a946a4ff9c8b6badcc9d2616fc5ec2b0d} 
+\mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} \& {\bfseries operator+=} (difference\+\_\+type n)
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a1fee1af71b3709abe32fa6421383c200}\label{classvector_1_1Vector_1_1Iterator_a1fee1af71b3709abe32fa6421383c200} 
+\mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} {\bfseries operator+} (difference\+\_\+type n) const
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a6d31c5371a50d8aea1f54f87db692947}\label{classvector_1_1Vector_1_1Iterator_a6d31c5371a50d8aea1f54f87db692947} 
+\mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} \& {\bfseries operator-\/=} (difference\+\_\+type n)
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a3925328bdf1d5a76ec4e7c13d9bfe804}\label{classvector_1_1Vector_1_1Iterator_a3925328bdf1d5a76ec4e7c13d9bfe804} 
+\mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} {\bfseries operator-\/} (difference\+\_\+type n) const
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a29d9462e90c00f3902a6d5bd4236de85}\label{classvector_1_1Vector_1_1Iterator_a29d9462e90c00f3902a6d5bd4236de85} 
+difference\+\_\+type {\bfseries operator-\/} (const \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} \&other) const
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a99b7568e31850af470e367e2b90b2274}\label{classvector_1_1Vector_1_1Iterator_a99b7568e31850af470e367e2b90b2274} 
+bool {\bfseries operator==} (const \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} \&other) const
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a9706bd98c0b9d69a4c4eb96a356957dd}\label{classvector_1_1Vector_1_1Iterator_a9706bd98c0b9d69a4c4eb96a356957dd} 
+bool {\bfseries operator!=} (const \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} \&other) const
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_aee52b76e524a77a049cdd6db398d3568}\label{classvector_1_1Vector_1_1Iterator_aee52b76e524a77a049cdd6db398d3568} 
+bool {\bfseries operator$<$} (const \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} \&other) const
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_aa2ad6ace679d2cdecb5017e8211b0cf3}\label{classvector_1_1Vector_1_1Iterator_aa2ad6ace679d2cdecb5017e8211b0cf3} 
+bool {\bfseries operator$<$=} (const \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} \&other) const
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a6afbc27ef2d261faccfbef07323f7954}\label{classvector_1_1Vector_1_1Iterator_a6afbc27ef2d261faccfbef07323f7954} 
+bool {\bfseries operator$>$} (const \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} \&other) const
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_ab2d22f0898199e9cebe34c5f21263f99}\label{classvector_1_1Vector_1_1Iterator_ab2d22f0898199e9cebe34c5f21263f99} 
+bool {\bfseries operator$>$=} (const \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} \&other) const
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_acd8ada8933c2434aa7418e20793d6dad}\label{classvector_1_1Vector_1_1Iterator_acd8ada8933c2434aa7418e20793d6dad} 
+std\+::strong\+\_\+ordering {\bfseries operator$<$=$>$} (const \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} \&other) const
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Friends}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a9ecca4c94e51c535a675cd32d543981e}\label{classvector_1_1Vector_1_1Iterator_a9ecca4c94e51c535a675cd32d543981e} 
+\mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} {\bfseries operator+} (difference\+\_\+type n, const \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} \&it)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$class T$>$\newline
+class vector\+::\+Vector$<$ T $>$\+::\+Iterator}
+\doxylink{classvector_1_1Vector_1_1Iterator}{Iterator} class for the \doxylink{classvector_1_1Vector}{Vector}. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9}\label{classvector_1_1Vector_1_1Iterator_a04af074e8553277cb503c0b2a5a5c1b9} 
+\index{vector::Vector$<$ T $>$::Iterator@{vector::Vector$<$ T $>$::Iterator}!Iterator@{Iterator}}
+\index{Iterator@{Iterator}!vector::Vector$<$ T $>$::Iterator@{vector::Vector$<$ T $>$::Iterator}}
+\doxysubsubsection{\texorpdfstring{Iterator()}{Iterator()}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::\+Iterator\+::\+Iterator (\begin{DoxyParamCaption}\item[{pointer}]{ptr }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructs an iterator at the specified pointer. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ptr} & Pointer to set the iterator. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Table/vector.\+hpp\end{DoxyCompactItemize}

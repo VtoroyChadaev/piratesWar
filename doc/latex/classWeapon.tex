@@ -1,0 +1,37 @@
+\doxysection{Weapon Class Reference}
+\hypertarget{classWeapon}{}\label{classWeapon}\index{Weapon@{Weapon}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classWeapon_ad76fb8e4f4fd1aef856ea217805b8272}\label{classWeapon_ad76fb8e4f4fd1aef856ea217805b8272} 
+std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{classWeapon}{Weapon}} $>$ {\bfseries clone} () const
+\item 
+\Hypertarget{classWeapon_a8fa8f1f8d0acc3651a4c1caa461cedbb}\label{classWeapon_a8fa8f1f8d0acc3651a4c1caa461cedbb} 
+const std\+::string \& {\bfseries model} () const
+\item 
+\Hypertarget{classWeapon_a4e8d59c0304de076952247e53519722c}\label{classWeapon_a4e8d59c0304de076952247e53519722c} 
+{\bfseries Weapon} (const std\+::string \&model, const double \&damage, const unsigned \&firing\+\_\+rate, const double \&shooting\+\_\+range, const unsigned \&max\+\_\+ammo, const double \&cost)
+\item 
+\Hypertarget{classWeapon_ac0c75166822c7694cb0410b80a58d475}\label{classWeapon_ac0c75166822c7694cb0410b80a58d475} 
+{\bfseries Weapon} (const \mbox{\hyperlink{classWeapon}{Weapon}} \&other)
+\item 
+\Hypertarget{classWeapon_ac020ff9431f9b00df8ffc0d49a7c98fb}\label{classWeapon_ac020ff9431f9b00df8ffc0d49a7c98fb} 
+double {\bfseries single\+\_\+shoot} (const \mbox{\hyperlink{structPoint}{Point}} \&self\+\_\+coords, const \mbox{\hyperlink{structPoint}{Point}} \&target)
+\item 
+\Hypertarget{classWeapon_a56dd5b992165003472a586340b2beda3}\label{classWeapon_a56dd5b992165003472a586340b2beda3} 
+double {\bfseries cost} () const
+\item 
+\Hypertarget{classWeapon_ac5730d668e083bcdbd49acb46c634565}\label{classWeapon_ac5730d668e083bcdbd49acb46c634565} 
+void {\bfseries output} (std\+::ostream \&os) const
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Friends}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classWeapon_a2b8557e0cdeae680cf977bda2c74ffa3}\label{classWeapon_a2b8557e0cdeae680cf977bda2c74ffa3} 
+std\+::ostream \& {\bfseries operator$<$$<$} (std\+::ostream \&os, const \mbox{\hyperlink{classWeapon}{Weapon}} \&weapon) noexcept
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Weapon/weapon.\+hpp\end{DoxyCompactItemize}

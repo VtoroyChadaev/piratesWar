@@ -1,0 +1,21 @@
+\doxysection{cargo.\+hpp}
+\hypertarget{cargo_8hpp_source}{}\label{cargo_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Ships/cargo.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Ships/cargo.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ CARGO\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ CARGO\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structCargo}{Cargo}}\ \{}
+\DoxyCodeLine{00005\ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ calc\_max\_speed()\ =\ 0;}
+\DoxyCodeLine{00006\ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ load\_stuff(\textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&amount)\ =\ 0;}
+\DoxyCodeLine{00007\ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{double}\ current\_load()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00008\ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{double}\ max\_load()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00009\ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{structCargo}{\string~Cargo}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00010\ \ \ \textcolor{comment}{//UPGRADE:\ virtual\ void\ unload\_stuff(const\ double\ \&amount)\ =\ 0;}}
+\DoxyCodeLine{00011\ \};}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ CARGO\_HPP}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#define\ CARGO\_HPP}}
+\DoxyCodeLine{00015\ }
+
+\end{DoxyCode}

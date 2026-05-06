@@ -1,0 +1,98 @@
+\doxysection{shop.\+hpp}
+\hypertarget{shop_8hpp_source}{}\label{shop_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Mission/shop.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Mission/shop.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ SHOP\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ SHOP\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}../Mission/resources\_service.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}../Ships/ship.hpp"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}../Table/table.hpp"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}../Weapon/weapon.hpp"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classShop}{Shop}}\ \{}
+\DoxyCodeLine{00011\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00012\ \ \ \mbox{\hyperlink{classTable}{Table<std::string,\ Ship>}}\ ships\_;\ \ \ \ \ \textcolor{comment}{//\ Ship\ model\ is\ key}}
+\DoxyCodeLine{00013\ \ \ \mbox{\hyperlink{classTable}{Table<std::string,\ Weapon>}}\ weapons\_;\ \textcolor{comment}{//\ Weapon\ model\ is\ key}}
+\DoxyCodeLine{00014\ \ \ \mbox{\hyperlink{classResourcesService}{ResourcesService}}\ \&budget\_service\_;}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00017\ \ \ \mbox{\hyperlink{classShop}{Shop}}(\mbox{\hyperlink{classvector_1_1Vector}{vector::Vector}}<\mbox{\hyperlink{classElem}{Elem}}<std::string,\ std::shared\_ptr<Ship>>>\ \&\&ships,}
+\DoxyCodeLine{00018\ \ \ \ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector}{vector::Vector}}<\mbox{\hyperlink{classElem}{Elem}}<std::string,\ std::shared\_ptr<Weapon>>>\ \&\&weapons,}
+\DoxyCodeLine{00019\ \ \ \ \ \ \ \ \mbox{\hyperlink{classResourcesService}{ResourcesService}}\ \&budget\_service)}
+\DoxyCodeLine{00020\ \ \ \ \ \ \ :\ ships\_(std::move(ships)),\ weapons\_(std::move(weapons)),}
+\DoxyCodeLine{00021\ \ \ \ \ \ \ \ \ budget\_service\_(budget\_service)\ \{\};}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \ \ \textcolor{keyword}{friend}\ std::ostream\ \&operator\ <<\ (std::ostream\ \&os,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classShop}{Shop}}\ \&shop);}
+\DoxyCodeLine{00024\ \ \ \textcolor{keywordtype}{void}\ \textcolor{keyword}{friend}\ display\_ships(\textcolor{keyword}{const}\ \mbox{\hyperlink{classShop}{Shop}}\ \&shop);}
+\DoxyCodeLine{00025\ \ \ \textcolor{keywordtype}{void}\ \textcolor{keyword}{friend}\ display\_weapons(\textcolor{keyword}{const}\ \mbox{\hyperlink{classShop}{Shop}}\ \&shop);}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \ \ \textcolor{keywordtype}{void}}
+\DoxyCodeLine{00029\ \ \ set\_ships(\mbox{\hyperlink{classvector_1_1Vector}{vector::Vector}}<\mbox{\hyperlink{classElem}{Elem}}<std::string,\ std::shared\_ptr<Ship>>>\ \&\&ships)\ \{}
+\DoxyCodeLine{00030\ \ \ \ \ ships\_\ =\ std::move(ships);}
+\DoxyCodeLine{00031\ \ \ \}}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \ \ \textcolor{keywordtype}{void}\ set\_weapons(}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector}{vector::Vector}}<\mbox{\hyperlink{classElem}{Elem}}<std::string,\ std::shared\_ptr<Weapon>>>\ \&\&weapons)\ \{}
+\DoxyCodeLine{00035\ \ \ \ \ weapons\_\ =\ std::move(weapons);}
+\DoxyCodeLine{00036\ \ \ \}}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ \ \ \textcolor{keywordtype}{void}\ set\_budget(\mbox{\hyperlink{classResourcesService}{ResourcesService}}\ \&budget)\ \{\ budget\_service\_\ =\ budget;\ \}}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \ \ \textcolor{keyword}{const}\ std::shared\_ptr<Ship>\ \&buy\_ship(\textcolor{keyword}{const}\ std::string\ \&model)\ \{}
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordflow}{try}\ \{}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \textcolor{keyword}{auto}\ \&elem\ =\ ships\_.\mbox{\hyperlink{classTable_a8df243d0109e219563a242fd57b0b828}{find}}(model);}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ budget\_service\_.take\_costs(elem.data\_-\/>cost\_);}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ elem.data\_;}
+\DoxyCodeLine{00045\ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (std::invalid\_argument\ \&ia)\ \{}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}NO\ SUCH\ SHIP\ IN\ SHOP"{}});}
+\DoxyCodeLine{00047\ \ \ \ \ \}}
+\DoxyCodeLine{00048\ \ \ \}}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ \ \ \textcolor{keyword}{const}\ std::shared\_ptr<Weapon>\ \&buy\_weapon(\textcolor{keyword}{const}\ std::string\ \&model)\ \{}
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{keywordflow}{try}\ \{}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \textcolor{keyword}{auto}\ \&elem\ =\ weapons\_.\mbox{\hyperlink{classTable_a8df243d0109e219563a242fd57b0b828}{find}}(model);}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ budget\_service\_.take\_costs(elem.data\_-\/>cost());}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ elem.data\_;}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00056\ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (std::invalid\_argument\ \&ia)\ \{}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}NO\ SUCH\ WEAPON\ IN\ SHOP"{}});}
+\DoxyCodeLine{00058\ \ \ \ \ \}}
+\DoxyCodeLine{00059\ \ \ \}}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00061\ \ \ \textcolor{keyword}{const}\ std::shared\_ptr<Weapon>\ \&get\_weapon(\textcolor{keyword}{const}\ std::string\ \&model)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00062\ \ \ \ \ \textcolor{keywordflow}{try}\ \{}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \textcolor{keyword}{auto}\ \&elem\ =\ weapons\_.\mbox{\hyperlink{classTable_a8df243d0109e219563a242fd57b0b828}{find}}(model);}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ elem.\mbox{\hyperlink{classElem_a08433a6d9afcb864b33a959a0299e45a}{data\_}};}
+\DoxyCodeLine{00065\ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (std::invalid\_argument\ \&ia)\ \{}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}NO\ SUCH\ WEAPON\ AVAILABLE"{}});}
+\DoxyCodeLine{00067\ \ \ \ \ \}}
+\DoxyCodeLine{00068\ \ \ \}}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00070\ \ \ \textcolor{keyword}{const}\ std::shared\_ptr<Ship>\ \&get\_ship(\textcolor{keyword}{const}\ std::string\ \&model)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keywordflow}{try}\ \{}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \textcolor{keyword}{auto}\ \&elem\ =\ ships\_.\mbox{\hyperlink{classTable_a8df243d0109e219563a242fd57b0b828}{find}}(model);}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ elem.\mbox{\hyperlink{classElem_a08433a6d9afcb864b33a959a0299e45a}{data\_}};}
+\DoxyCodeLine{00074\ }
+\DoxyCodeLine{00075\ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (std::invalid\_argument\ \&ia)\ \{}
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}NO\ SUCH\ SHIP\ AVAILABLE"{}});}
+\DoxyCodeLine{00077\ \ \ \ \ \}}
+\DoxyCodeLine{00078\ \ \ \}}
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00080\ \ \ \textcolor{keywordtype}{void}\ refund\_ship(\textcolor{keyword}{const}\ std::string\ \&model)\ \{}
+\DoxyCodeLine{00081\ \ \ \ \ \textcolor{keyword}{auto}\ \&elem\ =\ ships\_.\mbox{\hyperlink{classTable_a8df243d0109e219563a242fd57b0b828}{find}}(model);}
+\DoxyCodeLine{00082\ \ \ \ \ budget\_service\_.return\_costs(elem.data\_-\/>cost\_);}
+\DoxyCodeLine{00083\ \ \ \}}
+\DoxyCodeLine{00084\ }
+\DoxyCodeLine{00085\ \ \ \textcolor{comment}{/*}}
+\DoxyCodeLine{00086\ \textcolor{comment}{\ \ void\ refund\_weapon(const\ std::string\ \&model)\ \{}}
+\DoxyCodeLine{00087\ \textcolor{comment}{\ \ \ \ auto\ \&elem\ =\ weapons\_.find(model);}}
+\DoxyCodeLine{00088\ \textcolor{comment}{\ \ \ \ budget\_service\_.return\_costs(elem.data\_-\/>cost());}}
+\DoxyCodeLine{00089\ \textcolor{comment}{\ \ \}}}
+\DoxyCodeLine{00090\ \textcolor{comment}{\ \ */}}
+\DoxyCodeLine{00091\ \};}
+\DoxyCodeLine{00092\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ SHOP\_HPP}}
+
+\end{DoxyCode}

@@ -1,0 +1,129 @@
+\doxysection{mission.\+hpp}
+\hypertarget{mission_8hpp_source}{}\label{mission_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Mission/mission.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Mission/mission.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MISSION\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MISSION\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}../Base/cargo\_base.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}../Base/pirates\_base.hpp"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}../Table/table.hpp"{}}}
+\DoxyCodeLine{00007\ \textcolor{comment}{//\ \#include\ "{}battle.hpp"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}clock.hpp"{}}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}escort\_service.hpp"{}}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}pirates\_service.hpp"{}}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}resources\_service.hpp"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}shop.hpp"{}}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{comment}{//\ GameService}}
+\DoxyCodeLine{00015\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMission}{Mission}}\ \{}
+\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00017\ \ \ \mbox{\hyperlink{classvector_1_1Vector}{vector::Vector<PiratesBase>}}\ pirates\_bases\_;}
+\DoxyCodeLine{00018\ \ \ \mbox{\hyperlink{classResourcesService}{ResourcesService}}\ budget\_;}
+\DoxyCodeLine{00019\ \ \ \mbox{\hyperlink{classShop}{Shop}}\ shop\_;}
+\DoxyCodeLine{00020\ \ \ \mbox{\hyperlink{classPiratesService}{PiratesService}}\ pirates\_;}
+\DoxyCodeLine{00021\ \ \ \textcolor{comment}{//\ \ Battle\ battle\_;\ realize\ later\ for\ auto\_atack}}
+\DoxyCodeLine{00022\ \ \ \mbox{\hyperlink{classvector_1_1Vector}{vector::Vector<CargoBase>}}\ cargo\_bases\_;}
+\DoxyCodeLine{00023\ \ \ \mbox{\hyperlink{classResourcesService}{ResourcesService}}\ cargo\_;}
+\DoxyCodeLine{00024\ \ \ \mbox{\hyperlink{classEscortService}{EscortService}}\ escort\_;}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \ \ \mbox{\hyperlink{classMission}{Mission}}(}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector}{vector::Vector<CargoBase>}}\ \&\&bases\_coords,}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector}{vector::Vector<PiratesBase>}}\ \&\&pirates\_coords,}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_budget\_amount,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_cargo\_amount,}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector}{vector::Vector}}<\mbox{\hyperlink{classElem}{Elem}}<std::string,\ std::shared\_ptr<Ship>>>\ \&\&ships\_models,}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector}{vector::Vector}}<\mbox{\hyperlink{classElem}{Elem}}<std::string,\ std::shared\_ptr<Weapon>>>}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \ \ \&\&weapons\_models\_,}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&secs\_per\_tick);}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \ \ \textcolor{keywordtype}{void}\ tick();}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00037\ \ \ \textcolor{keywordtype}{void}\ buy\_escort\_ship(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keyword}{const}\ std::string\ \&model,}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\ \&cap\_name,}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\ \&cap\_rank);}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00041\ \ \ \textcolor{keywordtype}{void}\ refund\_escort\_ship(\textcolor{keyword}{const}\ std::string\ \&name);}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ \ \ \textcolor{keywordtype}{void}\ set\_current\_pirates\_ship\_model(\textcolor{keyword}{const}\ std::string\ \&ship\_model);}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \ \ \textcolor{keywordtype}{void}\ set\_current\_pirates\_weapon\_model(\textcolor{keyword}{const}\ std::string\ \&weapon\_model);}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00047\ \ \ \mbox{\hyperlink{structShip}{Ship}}\ \&get\_escort\_ship(\textcolor{keyword}{const}\ std::string\ \&name);}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00049\ \ \ \mbox{\hyperlink{structShip}{Ship}}\ \&get\_pirates\_ship(\textcolor{keyword}{const}\ std::string\ \&name);}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \ \ \textcolor{keywordtype}{void}\ manual\_attack\_pirates(\textcolor{keyword}{const}\ std::string\ \&atacker\_name,}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\ \&target\_name);}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00054\ \ \ \textcolor{keywordtype}{void}\ manual\_attack\_escort(\textcolor{keyword}{const}\ std::string\ \&atacker\_name,}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\ \&target\_name);}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ \ \ \textcolor{keywordtype}{void}\ manual\_pirates\_shoot\_point(\textcolor{keyword}{const}\ std::string\ \&atacker\_name,}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&target);}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00060\ \ \ \textcolor{keywordtype}{void}\ manual\_escort\_shoot\_point(\textcolor{keyword}{const}\ std::string\ \&atacker\_name,}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&target);}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00063\ \ \ \textcolor{keywordtype}{void}\ add\_weapon\_to\_ship(\textcolor{keyword}{const}\ std::string\ \&weapon\_model,}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\ \&ship\_name);}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00066\ \ \ \textcolor{keywordtype}{void}\ load\_stuff\_to\_ship(\textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&amount,}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\ \&name);}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00069\ \ \ \textcolor{comment}{/*\ TODO}}
+\DoxyCodeLine{00070\ \textcolor{comment}{\ \ \ *\ std::atomic\ ?}}
+\DoxyCodeLine{00071\ \textcolor{comment}{\ \ \ *\ fetch\_add}}
+\DoxyCodeLine{00072\ \textcolor{comment}{\ \ \ *\ fetch\_sub}}
+\DoxyCodeLine{00073\ \textcolor{comment}{\ \ \ *\ >\ 1\ operation\ ==>\ data\ race!}}
+\DoxyCodeLine{00074\ \textcolor{comment}{\ \ \ *\ compare\_exchange\_weak(T\ \&expected,\ T\ desired)}}
+\DoxyCodeLine{00075\ \textcolor{comment}{\ \ \ *\ compare\_exchange\_strong(T\ \&expected,\ T\ desired)}}
+\DoxyCodeLine{00076\ \textcolor{comment}{\ \ \ *\ race\ condition\ -\/\ logic\ error}}
+\DoxyCodeLine{00077\ \textcolor{comment}{\ \ \ *\ data\ race\ -\/\ low\ level\ (memory)\ error,\ can\ be\ handled\ with\ atomic}}
+\DoxyCodeLine{00078\ \textcolor{comment}{\ \ \ *\ thread\ sanitizer:\ data\ race,\ ...}}
+\DoxyCodeLine{00079\ \textcolor{comment}{\ \ \ *\ thread\ sanitizer:\ can't\ handle\ race\ condition}}
+\DoxyCodeLine{00080\ \textcolor{comment}{\ \ \ */}}
+\DoxyCodeLine{00081\ \ \ \textcolor{keywordtype}{void}\ auto\_atack\_by\_pirates();}
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00083\ }
+\DoxyCodeLine{00084\ \ \ \textcolor{keywordtype}{void}\ auto\_load\_stuff();}
+\DoxyCodeLine{00085\ }
+\DoxyCodeLine{00086\ \ \ \textcolor{keywordtype}{bool}\ battle\_is\_going()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ battle\_is\_going\_;\ \}}
+\DoxyCodeLine{00087\ }
+\DoxyCodeLine{00088\ \ \ \textcolor{keywordtype}{bool}\ is\_going()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ mission\_is\_going\_;\ \}}
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00090\ \ \ \textcolor{keyword}{friend}\ std::ostream\ \&operator<<(std::ostream\ \&os,}
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classMission}{Mission}}\ \&mission)\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00093\ \ \ \textcolor{keywordtype}{void}\ display\_battle\_status()\ \textcolor{keyword}{const}\ ;\ \textcolor{comment}{//\ TODO:\ realize}}
+\DoxyCodeLine{00094\ }
+\DoxyCodeLine{00095\ }
+\DoxyCodeLine{00096\ \ \ \textcolor{keywordtype}{void}\ \textcolor{keyword}{friend}\ display\_ships\_available\_to\_atack(}
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\ \&atacking\_ship\_name);\ \textcolor{comment}{//\ Here?}}
+\DoxyCodeLine{00098\ }
+\DoxyCodeLine{00099\ \ \ \textcolor{keywordtype}{void}\ remove\_escort\_ship(\textcolor{keyword}{const}\ std::string\ \&name);}
+\DoxyCodeLine{00100\ }
+\DoxyCodeLine{00101\ \ \ \textcolor{keywordtype}{void}\ remove\_pirates\_ship(\textcolor{keyword}{const}\ std::string\ \&name);}
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00103\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00104\ \ \ \textcolor{keywordtype}{void}\ update\_battle\_status();}
+\DoxyCodeLine{00105\ }
+\DoxyCodeLine{00106\ \ \ \textcolor{keywordtype}{bool}\ check\_for\_arrival()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00107\ }
+\DoxyCodeLine{00108\ \ \ \textcolor{keywordtype}{void}\ move\_ships(\textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&time,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&radius\_vector);}
+\DoxyCodeLine{00109\ }
+\DoxyCodeLine{00110\ \ \ \mbox{\hyperlink{structPoint}{Point}}\ current\_start\_point\_;}
+\DoxyCodeLine{00111\ }
+\DoxyCodeLine{00112\ \ \ \mbox{\hyperlink{structPoint}{Point}}\ current\_end\_point\_;}
+\DoxyCodeLine{00113\ }
+\DoxyCodeLine{00114\ \ \ \textcolor{keywordtype}{size\_t}\ start\_point\_index\_\ =\ 0;}
+\DoxyCodeLine{00115\ }
+\DoxyCodeLine{00116\ \ \ \textcolor{keywordtype}{double}\ secs\_per\_tick\_\ =\ 1;\ \textcolor{comment}{//\ 1\ sec}}
+\DoxyCodeLine{00117\ }
+\DoxyCodeLine{00118\ \ \ \textcolor{keywordtype}{bool}\ battle\_is\_going\_\ =\ 0;}
+\DoxyCodeLine{00119\ \ \ \textcolor{keywordtype}{bool}\ mission\_is\_going\_\ =\ 0;}
+\DoxyCodeLine{00120\ \ \ \mbox{\hyperlink{classClock}{Clock}}\ time\_;}
+\DoxyCodeLine{00121\ \};}
+\DoxyCodeLine{00122\ }
+\DoxyCodeLine{00123\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ MISSION\_HPP}}
+
+\end{DoxyCode}

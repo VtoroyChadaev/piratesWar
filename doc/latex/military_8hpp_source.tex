@@ -1,0 +1,22 @@
+\doxysection{military.\+hpp}
+\hypertarget{military_8hpp_source}{}\label{military_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Ships/military.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Ships/military.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MILITARY\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MILITARY\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}../Point/point.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}../Weapon/weapon.hpp"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}../Ships/ship.hpp"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structMilitary}{Military}}\ \{}
+\DoxyCodeLine{00009\ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ add\_weapon(\textcolor{keyword}{const}\ \mbox{\hyperlink{classWeapon}{Weapon}}\ \&weapon)\ =\ 0;}
+\DoxyCodeLine{00010\ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{unsigned}\ max\_weapons\_amount()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00011\ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{double}\ try\_shoot(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&target)\ =\ 0;}
+\DoxyCodeLine{00012\ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ try\_shoot(std::shared\_ptr<Ship>\ ship)\ =\ 0;}
+\DoxyCodeLine{00013\ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{structMilitary}{\string~Military}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00014\ \};}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ !DEBUG}}
+
+\end{DoxyCode}

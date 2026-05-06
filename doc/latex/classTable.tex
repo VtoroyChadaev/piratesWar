@@ -1,0 +1,212 @@
+\doxysection{Table\texorpdfstring{$<$}{<} K, D \texorpdfstring{$>$}{>} Class Template Reference}
+\hypertarget{classTable}{}\label{classTable}\index{Table$<$ K, D $>$@{Table$<$ K, D $>$}}
+
+
+Represents a table containing elements with keys and data.  
+
+
+
+
+{\ttfamily \#include $<$table.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classTable_ac4bba52901d53cbc297e9e204377b00e}\label{classTable_ac4bba52901d53cbc297e9e204377b00e} 
+{\bfseries Table} ()
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classTable_af7e318754b57229e59e85ceb0cfcf340}{Table}} (\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ \mbox{\hyperlink{classElem}{Elem}}$<$ K, std\+::shared\+\_\+ptr$<$ D $>$ $>$ $>$ \&\&elems) noexcept
+\begin{DoxyCompactList}\small\item\em Constructor from a vector of elements. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classTable}{Table}} \& \mbox{\hyperlink{classTable_a742f84e9a4003abbaa79048e29ba6cb8}{operator=}} (\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ \mbox{\hyperlink{classElem}{Elem}}$<$ K, std\+::shared\+\_\+ptr$<$ D $>$ $>$ $>$ \&\&elems)
+\begin{DoxyCompactList}\small\item\em Assignment operator for a vector of elements. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classElem}{Elem}}$<$ K, std\+::shared\+\_\+ptr$<$ D $>$ $>$ \& \mbox{\hyperlink{classTable_a8df243d0109e219563a242fd57b0b828}{find}} (const K \&key) const
+\begin{DoxyCompactList}\small\item\em Finds an element by its key. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classTable_abc4036287a716e78b4b454ae89f415cf}{add}} (const K \&key, const std\+::shared\+\_\+ptr$<$ D $>$ \&data)
+\begin{DoxyCompactList}\small\item\em Adds a new element to the table. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classTable_aa3ae9004bbdd17473c423888864ce917}{remove}} (const K \&key)
+\begin{DoxyCompactList}\small\item\em Removes an element by its key. \end{DoxyCompactList}\item 
+\Hypertarget{classTable_a5d4290354acc8e625ee65f05aec31f56}\label{classTable_a5d4290354acc8e625ee65f05aec31f56} 
+void {\bfseries clear} ()
+\begin{DoxyCompactList}\small\item\em Clears all elements from the table. \end{DoxyCompactList}\item 
+const size\+\_\+t \mbox{\hyperlink{classTable_aa1503f49e3ecf04a8dead6bc633a790c}{current\+\_\+size}} () const
+\begin{DoxyCompactList}\small\item\em Gets the current size of the table. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classTable_a62262b2810dac9b934f90fb8ef9144b2}{output}} (std\+::ostream \&os) const noexcept
+\begin{DoxyCompactList}\small\item\em Outputs the table content to a stream. \end{DoxyCompactList}\item 
+\Hypertarget{classTable_ac0626a638025d3fe5100e39e5c63cc5c}\label{classTable_ac0626a638025d3fe5100e39e5c63cc5c} 
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$ {\bfseries begin} () const
+\item 
+\Hypertarget{classTable_aacb528f46700b901c6777c82fbc5e8d6}\label{classTable_aacb528f46700b901c6777c82fbc5e8d6} 
+\mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$ {\bfseries end} () const
+\item 
+\Hypertarget{classTable_a8afb06ff87d0b73cb69b0e7239e86aac}\label{classTable_a8afb06ff87d0b73cb69b0e7239e86aac} 
+std\+::reverse\+\_\+iterator$<$ \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$ $>$ {\bfseries rbegin} () const
+\item 
+\Hypertarget{classTable_a5cbce5dc50cdc3539c97a6055d024845}\label{classTable_a5cbce5dc50cdc3539c97a6055d024845} 
+std\+::reverse\+\_\+iterator$<$ \mbox{\hyperlink{structTableIterator}{Table\+Iterator}}$<$ K, D $>$ $>$ {\bfseries rend} () const
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Friends}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classTable_a79f2ade313c63f5bfcb2e24f083336d9}\label{classTable_a79f2ade313c63f5bfcb2e24f083336d9} 
+{\footnotesize template$<$class A , class B $>$ }\\std\+::ostream \& {\bfseries operator$<$$<$} (std\+::ostream \&os, const \mbox{\hyperlink{classTable}{Table}}$<$ A, B $>$ \&table) noexcept
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$class K, class D$>$\newline
+class Table$<$ K, D $>$}
+Represents a table containing elements with keys and data. 
+
+
+\begin{DoxyTemplParams}{Template Parameters}
+{\em K} & Type of the key. \\
+\hline
+{\em D} & Type of the data. \\
+\hline
+\end{DoxyTemplParams}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classTable_af7e318754b57229e59e85ceb0cfcf340}\label{classTable_af7e318754b57229e59e85ceb0cfcf340} 
+\index{Table$<$ K, D $>$@{Table$<$ K, D $>$}!Table@{Table}}
+\index{Table@{Table}!Table$<$ K, D $>$@{Table$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{Table()}{Table()}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+\mbox{\hyperlink{classTable}{Table}}$<$ K, D $>$\mbox{\hyperlink{classTable}{\+::\+Table}} (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ \mbox{\hyperlink{classElem}{Elem}}$<$ K, std\+::shared\+\_\+ptr$<$ D $>$ $>$ $>$ \&\&}]{elems }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [noexcept]}}
+
+
+
+Constructor from a vector of elements. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em elems} & Vector of elements to initialize the table. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classTable_abc4036287a716e78b4b454ae89f415cf}\label{classTable_abc4036287a716e78b4b454ae89f415cf} 
+\index{Table$<$ K, D $>$@{Table$<$ K, D $>$}!add@{add}}
+\index{add@{add}!Table$<$ K, D $>$@{Table$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{add()}{add()}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+void \mbox{\hyperlink{classTable}{Table}}$<$ K, D $>$\+::add (\begin{DoxyParamCaption}\item[{const K \&}]{key,  }\item[{const std\+::shared\+\_\+ptr$<$ D $>$ \&}]{data }\end{DoxyParamCaption})}
+
+
+
+Adds a new element to the table. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & Key of the element. \\
+\hline
+{\em data} & Shared pointer to the data of the element. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & if key already exists in table. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classTable_aa1503f49e3ecf04a8dead6bc633a790c}\label{classTable_aa1503f49e3ecf04a8dead6bc633a790c} 
+\index{Table$<$ K, D $>$@{Table$<$ K, D $>$}!current\_size@{current\_size}}
+\index{current\_size@{current\_size}!Table$<$ K, D $>$@{Table$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{current\_size()}{current\_size()}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+const size\+\_\+t \mbox{\hyperlink{classTable}{Table}}$<$ K, D $>$\+::current\+\_\+size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Gets the current size of the table. 
+
+\begin{DoxyReturn}{Returns}
+Number of elements in the table. 
+\end{DoxyReturn}
+\Hypertarget{classTable_a8df243d0109e219563a242fd57b0b828}\label{classTable_a8df243d0109e219563a242fd57b0b828} 
+\index{Table$<$ K, D $>$@{Table$<$ K, D $>$}!find@{find}}
+\index{find@{find}!Table$<$ K, D $>$@{Table$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{find()}{find()}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+const \mbox{\hyperlink{classElem}{Elem}}$<$ K, std\+::shared\+\_\+ptr$<$ D $>$ $>$ \& \mbox{\hyperlink{classTable}{Table}}$<$ K, D $>$\+::find (\begin{DoxyParamCaption}\item[{const K \&}]{key }\end{DoxyParamCaption}) const}
+
+
+
+Finds an element by its key. 
+
+IMPLEMENTATION.
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & Key of the element. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Reference to the found element. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & if key not found. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classTable_a742f84e9a4003abbaa79048e29ba6cb8}\label{classTable_a742f84e9a4003abbaa79048e29ba6cb8} 
+\index{Table$<$ K, D $>$@{Table$<$ K, D $>$}!operator=@{operator=}}
+\index{operator=@{operator=}!Table$<$ K, D $>$@{Table$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+\mbox{\hyperlink{classTable}{Table}} \& \mbox{\hyperlink{classTable}{Table}}$<$ K, D $>$\+::operator= (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ \mbox{\hyperlink{classElem}{Elem}}$<$ K, std\+::shared\+\_\+ptr$<$ D $>$ $>$ $>$ \&\&}]{elems }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Assignment operator for a vector of elements. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em elems} & Vector of elements to assign. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Reference to the current object. 
+\end{DoxyReturn}
+\Hypertarget{classTable_a62262b2810dac9b934f90fb8ef9144b2}\label{classTable_a62262b2810dac9b934f90fb8ef9144b2} 
+\index{Table$<$ K, D $>$@{Table$<$ K, D $>$}!output@{output}}
+\index{output@{output}!Table$<$ K, D $>$@{Table$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{output()}{output()}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+void \mbox{\hyperlink{classTable}{Table}}$<$ K, D $>$\+::output (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{os }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+Outputs the table content to a stream. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em os} & Output stream. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classTable_aa3ae9004bbdd17473c423888864ce917}\label{classTable_aa3ae9004bbdd17473c423888864ce917} 
+\index{Table$<$ K, D $>$@{Table$<$ K, D $>$}!remove@{remove}}
+\index{remove@{remove}!Table$<$ K, D $>$@{Table$<$ K, D $>$}}
+\doxysubsubsection{\texorpdfstring{remove()}{remove()}}
+{\footnotesize\ttfamily template$<$class K , class D $>$ \\
+void \mbox{\hyperlink{classTable}{Table}}$<$ K, D $>$\+::remove (\begin{DoxyParamCaption}\item[{const K \&}]{key }\end{DoxyParamCaption})}
+
+
+
+Removes an element by its key. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & Key of the element to remove. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & if key not found. \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Table/table.\+hpp\end{DoxyCompactItemize}

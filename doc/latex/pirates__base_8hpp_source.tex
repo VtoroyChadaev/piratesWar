@@ -1,0 +1,62 @@
+\doxysection{pirates\+\_\+base.\+hpp}
+\hypertarget{pirates__base_8hpp_source}{}\label{pirates__base_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Base/pirates\_base.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Base/pirates\_base.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ PIRATES\_BASE\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ PIRATES\_BASE\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}base.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <cstddef>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <stdexcept>}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classPiratesBase}{PiratesBase}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{structBase}{Base}}\ \{}
+\DoxyCodeLine{00009\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00010\ \ \ \textcolor{keywordtype}{size\_t}\ max\_ships\_capacity\_\ =\ 0;}
+\DoxyCodeLine{00011\ \ \ \textcolor{keywordtype}{size\_t}\ ships\_existing\_\ =\ 0;}
+\DoxyCodeLine{00012\ \ \ \textcolor{keywordtype}{double}\ range\_\ =\ 0.0;}
+\DoxyCodeLine{00013\ \ \ std::string\ ships\_model\_\ =\ \textcolor{stringliteral}{"{}RubberBoat"{}};}
+\DoxyCodeLine{00014\ \ \ std::string\ weapon\_model\_\ =\ \textcolor{stringliteral}{"{}AK-\/47"{}};}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00017\ \ \ \textcolor{keywordtype}{double}\ range()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ range\_;\ \}}
+\DoxyCodeLine{00018\ \ \ std::string\ ships\_model()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ ships\_model\_;\ \}}
+\DoxyCodeLine{00019\ \ \ std::string\ weapon\_model()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ weapon\_model\_;\ \}}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \ \ \mbox{\hyperlink{classPiratesBase}{PiratesBase}}()\ \{\};}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \ \ \mbox{\hyperlink{classPiratesBase}{PiratesBase}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&p,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ \&max\_capacity,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&range)}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ :\ \mbox{\hyperlink{structBase}{Base}}(p),\ max\_ships\_capacity\_(max\_capacity),\ range\_(range)\ \{\};}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \ \ \mbox{\hyperlink{classPiratesBase}{PiratesBase}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&p,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ \&max\_capacity,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&range,}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\ \&ships\_model,\ \textcolor{keyword}{const}\ std::string\ \&weapon\_model)}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ :\ \mbox{\hyperlink{structBase}{Base}}(p),\ max\_ships\_capacity\_(max\_capacity),\ range\_(range),}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ ships\_model\_(ships\_model),\ weapon\_model\_(weapon\_model)\ \{\};}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \ \ \textcolor{keywordtype}{void}\ spawn\_pirate\_ships(\textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ \&amount)\ \{}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordflow}{if}\ (amount\ >\ max\_ships\_capacity\_)\ \{}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}TOO\ MUCH\ PIRATES\ FOR\ THIS\ BASE"{}});}
+\DoxyCodeLine{00034\ \ \ \ \ \}}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00036\ \ \ \ \ ships\_existing\_\ +=\ amount;}
+\DoxyCodeLine{00037\ \ \ \}}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \ \ \textcolor{keywordtype}{void}\ remove\_ship()\ \{}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordflow}{if}\ (ships\_existing\_\ >\ 0)\ \{}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ -\/-\/ships\_existing\_;}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00043\ \ \ \ \ \}}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}ALL\ PIRATES\ SHIPS\ WERE\ DESTROYED"{}});}
+\DoxyCodeLine{00046\ \ \ \};}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00048\ \ \ \textcolor{keywordtype}{size\_t}\ max\_ships\_capacity()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ max\_ships\_capacity\_;\ \}}
+\DoxyCodeLine{00049\ \ \ \textcolor{keywordtype}{size\_t}\ ships\_existing()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ ships\_existing\_;\ \}}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \ \ \textcolor{keywordtype}{bool}\ check\_arrival(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&point)\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keywordflow}{return}\ coords\_.calc\_dist(point)\ <=\ range\_;}
+\DoxyCodeLine{00053\ \ \ \}}
+\DoxyCodeLine{00054\ \};}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00056\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ PIRATES\_BASE\_HPP}}
+
+\end{DoxyCode}

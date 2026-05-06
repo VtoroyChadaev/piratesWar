@@ -1,0 +1,108 @@
+\doxysection{Mission Class Reference}
+\hypertarget{classMission}{}\label{classMission}\index{Mission@{Mission}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classMission_a4c3ec416398f0592cd24f7616f70e725}\label{classMission_a4c3ec416398f0592cd24f7616f70e725} 
+{\bfseries Mission} (\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ \mbox{\hyperlink{classCargoBase}{Cargo\+Base}} $>$ \&\&bases\+\_\+coords, \mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ \mbox{\hyperlink{classPiratesBase}{Pirates\+Base}} $>$ \&\&pirates\+\_\+coords, const double \&max\+\_\+budget\+\_\+amount, const double \&max\+\_\+cargo\+\_\+amount, \mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ \mbox{\hyperlink{classElem}{Elem}}$<$ std\+::string, std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{structShip}{Ship}} $>$ $>$ $>$ \&\&ships\+\_\+models, \mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ \mbox{\hyperlink{classElem}{Elem}}$<$ std\+::string, std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{classWeapon}{Weapon}} $>$ $>$ $>$ \&\&weapons\+\_\+models\+\_\+, const double \&secs\+\_\+per\+\_\+tick)
+\item 
+\Hypertarget{classMission_afe7a82b064b6dc0e0dc12a6339f9fc34}\label{classMission_afe7a82b064b6dc0e0dc12a6339f9fc34} 
+void {\bfseries tick} ()
+\item 
+\Hypertarget{classMission_af7b24818a906d6c14d9da0b3b1ed4bb1}\label{classMission_af7b24818a906d6c14d9da0b3b1ed4bb1} 
+void {\bfseries buy\+\_\+escort\+\_\+ship} (const std\+::string \&name, const std\+::string \&model, const std\+::string \&cap\+\_\+name, const std\+::string \&cap\+\_\+rank)
+\item 
+\Hypertarget{classMission_ae32b787c9243668553aaf70e8a7cbc6a}\label{classMission_ae32b787c9243668553aaf70e8a7cbc6a} 
+void {\bfseries refund\+\_\+escort\+\_\+ship} (const std\+::string \&name)
+\item 
+\Hypertarget{classMission_a4869a8fba660f1f05e17829e23af156d}\label{classMission_a4869a8fba660f1f05e17829e23af156d} 
+void {\bfseries set\+\_\+current\+\_\+pirates\+\_\+ship\+\_\+model} (const std\+::string \&ship\+\_\+model)
+\item 
+\Hypertarget{classMission_a0f83ee11f02293cae710d06186393cd2}\label{classMission_a0f83ee11f02293cae710d06186393cd2} 
+void {\bfseries set\+\_\+current\+\_\+pirates\+\_\+weapon\+\_\+model} (const std\+::string \&weapon\+\_\+model)
+\item 
+\Hypertarget{classMission_a3bc0019f582a474002337e6cfdf56728}\label{classMission_a3bc0019f582a474002337e6cfdf56728} 
+\mbox{\hyperlink{structShip}{Ship}} \& {\bfseries get\+\_\+escort\+\_\+ship} (const std\+::string \&name)
+\item 
+\Hypertarget{classMission_ad7c385a762e53a5cd11407a8f40cbd0a}\label{classMission_ad7c385a762e53a5cd11407a8f40cbd0a} 
+\mbox{\hyperlink{structShip}{Ship}} \& {\bfseries get\+\_\+pirates\+\_\+ship} (const std\+::string \&name)
+\item 
+\Hypertarget{classMission_a44b8c36ed52549e00a53a0872ced8c21}\label{classMission_a44b8c36ed52549e00a53a0872ced8c21} 
+void {\bfseries manual\+\_\+attack\+\_\+pirates} (const std\+::string \&atacker\+\_\+name, const std\+::string \&target\+\_\+name)
+\item 
+\Hypertarget{classMission_a9d261c42addf08c321b625bdc179c729}\label{classMission_a9d261c42addf08c321b625bdc179c729} 
+void {\bfseries manual\+\_\+attack\+\_\+escort} (const std\+::string \&atacker\+\_\+name, const std\+::string \&target\+\_\+name)
+\item 
+\Hypertarget{classMission_af3ac4668c73aee5ea4aeede54cbf2067}\label{classMission_af3ac4668c73aee5ea4aeede54cbf2067} 
+void {\bfseries manual\+\_\+pirates\+\_\+shoot\+\_\+point} (const std\+::string \&atacker\+\_\+name, const \mbox{\hyperlink{structPoint}{Point}} \&target)
+\item 
+\Hypertarget{classMission_aa737149b9953ce131e04647041d7b4de}\label{classMission_aa737149b9953ce131e04647041d7b4de} 
+void {\bfseries manual\+\_\+escort\+\_\+shoot\+\_\+point} (const std\+::string \&atacker\+\_\+name, const \mbox{\hyperlink{structPoint}{Point}} \&target)
+\item 
+\Hypertarget{classMission_a6999fbd6ee88a21175b977912e0e5326}\label{classMission_a6999fbd6ee88a21175b977912e0e5326} 
+void {\bfseries add\+\_\+weapon\+\_\+to\+\_\+ship} (const std\+::string \&weapon\+\_\+model, const std\+::string \&ship\+\_\+name)
+\item 
+\Hypertarget{classMission_aae6c1e06b86710347fa510b46d95c69d}\label{classMission_aae6c1e06b86710347fa510b46d95c69d} 
+void {\bfseries load\+\_\+stuff\+\_\+to\+\_\+ship} (const double \&amount, const std\+::string \&name)
+\item 
+\Hypertarget{classMission_acbfbaa6e9421e157909f72b68fe10b19}\label{classMission_acbfbaa6e9421e157909f72b68fe10b19} 
+void {\bfseries auto\+\_\+atack\+\_\+by\+\_\+pirates} ()
+\item 
+\Hypertarget{classMission_a74bf1cac0fe3adfe5d9059a5e1d10cc8}\label{classMission_a74bf1cac0fe3adfe5d9059a5e1d10cc8} 
+void {\bfseries auto\+\_\+load\+\_\+stuff} ()
+\item 
+\Hypertarget{classMission_a21db8c1e51b6a2fe0069f4799380499d}\label{classMission_a21db8c1e51b6a2fe0069f4799380499d} 
+bool {\bfseries battle\+\_\+is\+\_\+going} () const
+\item 
+\Hypertarget{classMission_a2505904562d9851cbadc512c69b4e9e8}\label{classMission_a2505904562d9851cbadc512c69b4e9e8} 
+bool {\bfseries is\+\_\+going} () const
+\item 
+\Hypertarget{classMission_a80a45c611cf0e6c4ed4a1686dd7312e8}\label{classMission_a80a45c611cf0e6c4ed4a1686dd7312e8} 
+void {\bfseries display\+\_\+battle\+\_\+status} () const
+\item 
+\Hypertarget{classMission_aa49f8db3a62dd01899bdd63d2c8456e6}\label{classMission_aa49f8db3a62dd01899bdd63d2c8456e6} 
+void friend {\bfseries display\+\_\+ships\+\_\+available\+\_\+to\+\_\+atack} (const std\+::string \&atacking\+\_\+ship\+\_\+name)
+\item 
+\Hypertarget{classMission_a14f26b6191d5854ac9b1883a60b84531}\label{classMission_a14f26b6191d5854ac9b1883a60b84531} 
+void {\bfseries remove\+\_\+escort\+\_\+ship} (const std\+::string \&name)
+\item 
+\Hypertarget{classMission_af09db421a47ca176414013eccb6328ab}\label{classMission_af09db421a47ca176414013eccb6328ab} 
+void {\bfseries remove\+\_\+pirates\+\_\+ship} (const std\+::string \&name)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classMission_a87e57f52ed0f45ff3dbe6cc80577505e}\label{classMission_a87e57f52ed0f45ff3dbe6cc80577505e} 
+\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ \mbox{\hyperlink{classPiratesBase}{Pirates\+Base}} $>$ {\bfseries pirates\+\_\+bases\+\_\+}
+\item 
+\Hypertarget{classMission_aee15e13c11f832d612f251d1e0361c99}\label{classMission_aee15e13c11f832d612f251d1e0361c99} 
+\mbox{\hyperlink{classResourcesService}{Resources\+Service}} {\bfseries budget\+\_\+}
+\item 
+\Hypertarget{classMission_a3c5c3b3605ae5241f867382c525a0f96}\label{classMission_a3c5c3b3605ae5241f867382c525a0f96} 
+\mbox{\hyperlink{classShop}{Shop}} {\bfseries shop\+\_\+}
+\item 
+\Hypertarget{classMission_a1bed4d47e03341f3fa7474f91a8e1d28}\label{classMission_a1bed4d47e03341f3fa7474f91a8e1d28} 
+\mbox{\hyperlink{classPiratesService}{Pirates\+Service}} {\bfseries pirates\+\_\+}
+\item 
+\Hypertarget{classMission_a46c4225c128d5bdd33e220127116d417}\label{classMission_a46c4225c128d5bdd33e220127116d417} 
+\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ \mbox{\hyperlink{classCargoBase}{Cargo\+Base}} $>$ {\bfseries cargo\+\_\+bases\+\_\+}
+\item 
+\Hypertarget{classMission_aa532e15f0367e23946c08803b5e9fc3e}\label{classMission_aa532e15f0367e23946c08803b5e9fc3e} 
+\mbox{\hyperlink{classResourcesService}{Resources\+Service}} {\bfseries cargo\+\_\+}
+\item 
+\Hypertarget{classMission_acd8a209cc7b5a98cc39fd600fb70bd16}\label{classMission_acd8a209cc7b5a98cc39fd600fb70bd16} 
+\mbox{\hyperlink{classEscortService}{Escort\+Service}} {\bfseries escort\+\_\+}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Friends}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classMission_a4a2767cd2e6b4003e2b7cf43009ff815}\label{classMission_a4a2767cd2e6b4003e2b7cf43009ff815} 
+std\+::ostream \& {\bfseries operator$<$$<$} (std\+::ostream \&os, const \mbox{\hyperlink{classMission}{Mission}} \&mission) noexcept
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Mission/mission.\+hpp\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/main.\+cpp\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Mission/mission.\+cpp\end{DoxyCompactItemize}

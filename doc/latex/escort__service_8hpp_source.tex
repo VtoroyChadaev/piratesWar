@@ -1,0 +1,93 @@
+\doxysection{escort\+\_\+service.\+hpp}
+\hypertarget{escort__service_8hpp_source}{}\label{escort__service_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Mission/escort\_service.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Mission/escort\_service.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ ESCORT\_SERVICE\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ ESCORT\_SERVICE\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}../Point/point.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}../Ships/captain.hpp"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}../Ships/ship.hpp"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}../Table/table.hpp"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classEscortService}{EscortService}}\ \{}
+\DoxyCodeLine{00010\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00011\ \ \ \textcolor{keywordtype}{double}\ speed\_\ =\ 0.0;}
+\DoxyCodeLine{00012\ \ \ \textcolor{keywordtype}{double}\ max\_speed\_\ =\ 0.0;}
+\DoxyCodeLine{00013\ \ \ \textcolor{keywordtype}{size\_t}\ escort\_size\_\ =\ 0;}
+\DoxyCodeLine{00014\ \ \ \mbox{\hyperlink{classTable}{Table<std::string,\ Ship>}}\ ships\_;}
+\DoxyCodeLine{00015\ \ \ \mbox{\hyperlink{structCaptain}{Captain}}\ commander\_;}
+\DoxyCodeLine{00016\ \ \ \textcolor{keywordtype}{double}\ distance\_covered\_\ =\ 0.0;}
+\DoxyCodeLine{00017\ \ \ \textcolor{keywordtype}{double}\ lost\_cargo\_weight\_\ =\ 0.0;}
+\DoxyCodeLine{00018\ \ \ \mbox{\hyperlink{structPoint}{Point}}\ commander\_ship\_coords\_;}
+\DoxyCodeLine{00019\ \ \ std::shared\_ptr<Ship>\ commander\_ship\_;}
+\DoxyCodeLine{00020\ \ \ \textcolor{keywordtype}{double}\ time\_interval\ =\ 0.1;}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00023\ \ \ \mbox{\hyperlink{structTableIterator}{TableIterator<std::string,\ Ship>}}\ begin()\ \{\ \textcolor{keywordflow}{return}\ ships\_.begin();\ \}}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \ \ \mbox{\hyperlink{structTableIterator}{TableIterator<std::string,\ Ship>}}\ end()\ \{\ \textcolor{keywordflow}{return}\ ships\_.end();\ \}}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \ \ std::reverse\_iterator<TableIterator<std::string,\ Ship>>\ rbegin()\ \{}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordflow}{return}\ ships\_.rbegin();}
+\DoxyCodeLine{00029\ \ \ \}}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \ \ std::reverse\_iterator<TableIterator<std::string,\ Ship>>\ rend()\ \{}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordflow}{return}\ ships\_.rend();}
+\DoxyCodeLine{00033\ \ \ \}}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \ \ \mbox{\hyperlink{classEscortService}{EscortService}}()\ \{\};}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00037\ \ \ \mbox{\hyperlink{classEscortService}{EscortService}}(}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \mbox{\hyperlink{classvector_1_1Vector}{vector::Vector}}<\mbox{\hyperlink{classElem}{Elem}}<std::string,\ std::shared\_ptr<Ship>>>\ \&\&ships);}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \ \ \textcolor{keyword}{friend}\ std::ostream\ \&operator<<(std::ostream\ \&os,}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classEscortService}{EscortService}}\ \&)\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ \ \ \textcolor{keywordtype}{void}\ \textcolor{keyword}{friend}\ display\_bought\_ships(\textcolor{keyword}{const}\ \mbox{\hyperlink{classEscortService}{EscortService}}\ \&escort);}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&speed()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ speed\_;\ \}}
+\DoxyCodeLine{00046\ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structCaptain}{Captain}}\ \&commander()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ commander\_;\ \}}
+\DoxyCodeLine{00047\ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&commander\_ship\_coords()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ commander\_ship\_coords\_;\ \}}
+\DoxyCodeLine{00048\ \ \ \textcolor{keywordtype}{double}\ lost\_cargo\_weight()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ lost\_cargo\_weight\_;\ \}}
+\DoxyCodeLine{00049\ \ \ \textcolor{keywordtype}{double}\ distance\_covered()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ distance\_covered\_;\ \}}
+\DoxyCodeLine{00050\ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ size()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ escort\_size\_;\ \}}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00052\ \ \ std::shared\_ptr<Ship>\ commander\_ship()\ \{}
+\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keywordflow}{return}\ commander\_ship\_;}
+\DoxyCodeLine{00054\ \ \ \}}
+\DoxyCodeLine{00055\ \ \ }
+\DoxyCodeLine{00056\ \ \ \textcolor{keyword}{const}\ std::shared\_ptr<Ship>\ commander\_ship()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00057\ \ \ \ \ \textcolor{keywordflow}{return}\ commander\_ship\_;}
+\DoxyCodeLine{00058\ \ \ \}}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00060\ \ \ \textcolor{keywordtype}{void}\ set\_commander(\textcolor{keyword}{const}\ std::string\ \&full\_name);}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00062\ \ \ \textcolor{keywordtype}{void}\ set\_coords(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&coords);}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00064\ \ \ \textcolor{keywordtype}{void}\ recalc\_max\_speed();}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00066\ \ \ \textcolor{keywordtype}{void}\ depart();}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00068\ \ \ \textcolor{keywordtype}{void}\ add\_ship(}
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::shared\_ptr<Ship>\ \&ship);\ \textcolor{comment}{//\ consider\ speed,\ total\ weight,\ etc!}}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00071\ \ \ \textcolor{keywordtype}{void}\ remove\_ship(\textcolor{keyword}{const}\ std::string\ \&name);}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00073\ \ \ \mbox{\hyperlink{structShip}{Ship}}\ \&get\_ship(\textcolor{keyword}{const}\ std::string\ \&name);}
+\DoxyCodeLine{00074\ }
+\DoxyCodeLine{00075\ \ \ \mbox{\hyperlink{structShip}{Ship}}\ \&get\_ship(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&point);}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00077\ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structShip}{Ship}}\ \&find\_ship(\textcolor{keyword}{const}\ std::string\ \&name)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00078\ }
+\DoxyCodeLine{00079\ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structShip}{Ship}}\ \&find\_ship(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&point)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00080\ }
+\DoxyCodeLine{00081\ \ \ \textcolor{keywordtype}{void}\ move\_ships(\textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&time,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&radius\_vector);}
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00083\ \ \ \textcolor{keyword}{friend}\ std::ostream\ \&operator<<(std::ostream\ \&os,}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classEscortService}{EscortService}}\ \&escort)\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00085\ \};}
+\DoxyCodeLine{00086\ }
+\DoxyCodeLine{00087\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ ESCORT\_SERVICE\_HPP}}
+
+\end{DoxyCode}

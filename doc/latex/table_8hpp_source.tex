@@ -1,0 +1,323 @@
+\doxysection{table.\+hpp}
+\hypertarget{table_8hpp_source}{}\label{table_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Table/table.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Table/table.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ TABLE\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ TABLE\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}vector.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ K,\ \textcolor{keyword}{class}\ PtrD>\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classElem}{Elem}}\ \{}
+\DoxyCodeLine{00015\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00016\ \ \ K\ \mbox{\hyperlink{classElem_a29b8f8f52f8d5a58c70b3b8412438f43}{key\_}};\ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00017\ \ \ PtrD\ \mbox{\hyperlink{classElem_a08433a6d9afcb864b33a959a0299e45a}{data\_}};\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00018\ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classElem_abda37220c9397e696b6df0e3144e179b}{busy\_}}\ =\ \textcolor{keyword}{false};\ }
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00023\ \ \ \mbox{\hyperlink{classElem_aaa2b44eab839dffb9fadfd0ba0d488e7}{Elem}}()\ \{\};}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00030\ \ \ \mbox{\hyperlink{classElem_a8a195d7713ff99619adfa592f811f7fe}{Elem}}(\textcolor{keyword}{const}\ K\ \&key,\ \textcolor{keyword}{const}\ PtrD\ \&data)\ :\ \mbox{\hyperlink{classElem_a29b8f8f52f8d5a58c70b3b8412438f43}{key\_}}(key),\ \mbox{\hyperlink{classElem_a08433a6d9afcb864b33a959a0299e45a}{data\_}}(data),\ \mbox{\hyperlink{classElem_abda37220c9397e696b6df0e3144e179b}{busy\_}}(false)\ \{\}}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00038\ \ \ \mbox{\hyperlink{classElem_a0a6bb25a1b968cb70e8f67667425140d}{Elem}}(\textcolor{keyword}{const}\ K\ \&key,\ \textcolor{keyword}{const}\ PtrD\ \&data,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ flag)}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ :\ \mbox{\hyperlink{classElem_a29b8f8f52f8d5a58c70b3b8412438f43}{key\_}}(key),\ \mbox{\hyperlink{classElem_a08433a6d9afcb864b33a959a0299e45a}{data\_}}(data),\ \mbox{\hyperlink{classElem_abda37220c9397e696b6df0e3144e179b}{busy\_}}(flag)\ \{\}}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00046\ \ \ \mbox{\hyperlink{classElem}{Elem}}\ \&\mbox{\hyperlink{classElem_a976234bd80532474b44e9a38ca9ad392}{operator=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classElem}{Elem}}\ \&other)\ \{}
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keywordflow}{if}\ (\textcolor{keyword}{this}\ ==\ \&other)\ \{}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00049\ \ \ \ \ \}}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \ \ \ \ \mbox{\hyperlink{classElem_a29b8f8f52f8d5a58c70b3b8412438f43}{key\_}}\ =\ other.\mbox{\hyperlink{classElem_a29b8f8f52f8d5a58c70b3b8412438f43}{key\_}};}
+\DoxyCodeLine{00052\ \ \ \ \ \mbox{\hyperlink{classElem_abda37220c9397e696b6df0e3144e179b}{busy\_}}\ =\ other.\mbox{\hyperlink{classElem_abda37220c9397e696b6df0e3144e179b}{busy\_}};}
+\DoxyCodeLine{00053\ \ \ \ \ \mbox{\hyperlink{classElem_a08433a6d9afcb864b33a959a0299e45a}{data\_}}\ =\ other.\mbox{\hyperlink{classElem_a08433a6d9afcb864b33a959a0299e45a}{data\_}};}
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00055\ \ \ \}}
+\DoxyCodeLine{00056\ \};}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00064\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ K,\ \textcolor{keyword}{class}\ D>\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structTableIterator}{TableIterator}}\ \{}
+\DoxyCodeLine{00065\ \ \ \textcolor{keyword}{using\ }iterator\_category\ =\ std::bidirectional\_iterator\_tag;}
+\DoxyCodeLine{00066\ \ \ \textcolor{keyword}{using\ }difference\_type\ =\ std::ptrdiff\_t;}
+\DoxyCodeLine{00067\ \ \ \textcolor{keyword}{using\ }\mbox{\hyperlink{classElem}{value\_type}}\ =\ \mbox{\hyperlink{classElem}{Elem<K,\ std::shared\_ptr<D>}}>;}
+\DoxyCodeLine{00068\ \ \ \textcolor{keyword}{using\ }\mbox{\hyperlink{classElem}{pointer}}\ =\ \mbox{\hyperlink{classElem}{value\_type}}\ *;}
+\DoxyCodeLine{00069\ \ \ \textcolor{keyword}{using\ }\mbox{\hyperlink{classElem}{reference}}\ =\ \mbox{\hyperlink{classElem}{value\_type}}\ \&;}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00074\ \ \ \mbox{\hyperlink{structTableIterator_ae920a24c3854ebc45ea024ff188df799}{TableIterator}}()\ :\ start\_ptr\_(nullptr),\ end\_ptr\_(nullptr),\ ptr\_(nullptr)\ \{\}}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00082\ \ \ \mbox{\hyperlink{structTableIterator_ab09b242748dcf7d73f7279929efa96cf}{TableIterator}}(\mbox{\hyperlink{classElem}{pointer}}\ start,\ \mbox{\hyperlink{classElem}{pointer}}\ end,\ \mbox{\hyperlink{classElem}{pointer}}\ current)}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ :\ start\_ptr\_(start),\ end\_ptr\_(end),\ ptr\_(current)\ \{}
+\DoxyCodeLine{00084\ \ \ \ \ \textcolor{keywordflow}{if}\ (ptr\_\ !=\ end\_ptr\_)\ \{}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ advance\_to\_next();}
+\DoxyCodeLine{00086\ \ \ \ \ \}}
+\DoxyCodeLine{00087\ \ \ \}}
+\DoxyCodeLine{00088\ }
+\DoxyCodeLine{00093\ \ \ \mbox{\hyperlink{classElem}{reference}}\ \mbox{\hyperlink{structTableIterator_af8517f4d1e8cb557d847971428ba0a78}{operator*}}()\ const\ noexcept\ \{\ \textcolor{keywordflow}{return}\ *ptr\_;\ \}}
+\DoxyCodeLine{00094\ }
+\DoxyCodeLine{00099\ \ \ \mbox{\hyperlink{classElem}{pointer}}\ \mbox{\hyperlink{structTableIterator_a52e8895f0d81f0b3049ac415de48e52a}{operator-\/>}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ ptr\_;\ \}}
+\DoxyCodeLine{00100\ }
+\DoxyCodeLine{00105\ \ \ \mbox{\hyperlink{structTableIterator}{TableIterator}}\ \&\mbox{\hyperlink{structTableIterator_ae92caba6014c1a4e2f2c5cda0785b65c}{operator++}}()\ \{}
+\DoxyCodeLine{00106\ \ \ \ \ ++ptr\_;}
+\DoxyCodeLine{00107\ \ \ \ \ advance\_to\_next();}
+\DoxyCodeLine{00108\ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00109\ \ \ \}}
+\DoxyCodeLine{00110\ }
+\DoxyCodeLine{00115\ \ \ \mbox{\hyperlink{structTableIterator}{TableIterator}}\ \mbox{\hyperlink{structTableIterator_a28f66dedc01cee928ecef09608431758}{operator++}}(\textcolor{keywordtype}{int})\ \{}
+\DoxyCodeLine{00116\ \ \ \ \ \mbox{\hyperlink{structTableIterator}{TableIterator}}\ temp\ =\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00117\ \ \ \ \ ++(*this);}
+\DoxyCodeLine{00118\ \ \ \ \ \textcolor{keywordflow}{return}\ temp;}
+\DoxyCodeLine{00119\ \ \ \}}
+\DoxyCodeLine{00120\ }
+\DoxyCodeLine{00125\ \ \ \mbox{\hyperlink{structTableIterator}{TableIterator}}\ \&\mbox{\hyperlink{structTableIterator_a21bd404d2fea57225724dfc4f7c67bfc}{operator-\/-\/}}()\ \{}
+\DoxyCodeLine{00126\ \ \ \ \ -\/-\/ptr\_;}
+\DoxyCodeLine{00127\ \ \ \ \ retreat\_to\_prev();}
+\DoxyCodeLine{00128\ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00129\ \ \ \}}
+\DoxyCodeLine{00130\ }
+\DoxyCodeLine{00135\ \ \ \mbox{\hyperlink{structTableIterator}{TableIterator}}\ \mbox{\hyperlink{structTableIterator_a926db352a661b7e9aeb6b78579fc9318}{operator-\/-\/}}(\textcolor{keywordtype}{int})\ \{}
+\DoxyCodeLine{00136\ \ \ \ \ \textcolor{keyword}{auto}\ temp\ =\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00137\ \ \ \ \ -\/-\/(*this);}
+\DoxyCodeLine{00138\ \ \ \ \ \textcolor{keywordflow}{return}\ temp;}
+\DoxyCodeLine{00139\ \ \ \}}
+\DoxyCodeLine{00140\ }
+\DoxyCodeLine{00146\ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{structTableIterator_aeafc65b4188f32cc1b46368c75e77658}{operator==}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{structTableIterator}{TableIterator}}\ \&other)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00147\ \ \ \ \ \textcolor{keywordflow}{return}\ ptr\_\ ==\ other.ptr\_;}
+\DoxyCodeLine{00148\ \ \ \}}
+\DoxyCodeLine{00149\ }
+\DoxyCodeLine{00155\ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{structTableIterator_ad7227c6e06c29415f9dcbab37be9f49a}{operator!=}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{structTableIterator}{TableIterator}}\ \&other)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00156\ \ \ \ \ \textcolor{keywordflow}{return}\ !(*\textcolor{keyword}{this}\ ==\ other);}
+\DoxyCodeLine{00157\ \ \ \}}
+\DoxyCodeLine{00158\ }
+\DoxyCodeLine{00159\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00160\ \ \ pointer\ ptr\_;\ \ \ \ \ \ \ }
+\DoxyCodeLine{00161\ \ \ pointer\ end\_ptr\_;\ \ \ }
+\DoxyCodeLine{00162\ \ \ pointer\ start\_ptr\_;\ }
+\DoxyCodeLine{00163\ }
+\DoxyCodeLine{00164\ \ \ \textcolor{keywordtype}{void}\ advance\_to\_next()\ \{}
+\DoxyCodeLine{00165\ \ \ \ \ \textcolor{keywordflow}{while}\ (ptr\_\ !=\ end\_ptr\_\ \&\&\ ptr\_-\/>busy\_\ ==\ 0)\ \{}
+\DoxyCodeLine{00166\ \ \ \ \ \ \ ++ptr\_;}
+\DoxyCodeLine{00167\ \ \ \ \ \}}
+\DoxyCodeLine{00168\ \ \ \}}
+\DoxyCodeLine{00169\ }
+\DoxyCodeLine{00170\ \ \ \textcolor{keywordtype}{void}\ retreat\_to\_prev()\ \{}
+\DoxyCodeLine{00171\ \ \ \ \ \textcolor{keywordflow}{while}\ (ptr\_\ !=\ start\_ptr\_\ \&\&\ ptr\_-\/>busy\_\ ==\ 0)\ \{}
+\DoxyCodeLine{00172\ \ \ \ \ \ \ -\/-\/ptr\_;}
+\DoxyCodeLine{00173\ \ \ \ \ \}}
+\DoxyCodeLine{00174\ }
+\DoxyCodeLine{00175\ \ \ \ \ \textcolor{keywordflow}{if}\ (ptr\_\ ==\ start\_ptr\_\ \&\&\ ptr\_-\/>busy\_\ ==\ 0)\ \{}
+\DoxyCodeLine{00176\ \ \ \ \ \ \ ptr\_\ =\ end\_ptr\_;}
+\DoxyCodeLine{00177\ \ \ \ \ \}}
+\DoxyCodeLine{00178\ \ \ \}}
+\DoxyCodeLine{00179\ \};}
+\DoxyCodeLine{00180\ }
+\DoxyCodeLine{00187\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ K,\ \textcolor{keyword}{class}\ D>\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classTable}{Table}}\ \{}
+\DoxyCodeLine{00188\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00189\ \ \ \textcolor{keywordtype}{void}\ collect\_garbage();}
+\DoxyCodeLine{00190\ \ \ \textcolor{keywordtype}{size\_t}\ find\_index(\textcolor{keyword}{const}\ K\ \&key)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00191\ \ \ \textcolor{keywordtype}{size\_t}\ max\_size\_\ =\ 0;}
+\DoxyCodeLine{00192\ \ \ \textcolor{keywordtype}{size\_t}\ current\_size\_\ =\ 0;}
+\DoxyCodeLine{00193\ \ \ \mbox{\hyperlink{classvector_1_1Vector}{vector::Vector<Elem<K,\ std::shared\_ptr<D>}}>>\ table\_elems\_;}
+\DoxyCodeLine{00194\ }
+\DoxyCodeLine{00195\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00199\ \ \ \mbox{\hyperlink{classTable_ac4bba52901d53cbc297e9e204377b00e}{Table}}()\ \{\};}
+\DoxyCodeLine{00200\ }
+\DoxyCodeLine{00205\ \ \ \mbox{\hyperlink{classTable_af7e318754b57229e59e85ceb0cfcf340}{Table}}(\mbox{\hyperlink{classvector_1_1Vector}{vector::Vector}}<\mbox{\hyperlink{classElem}{Elem}}<K,\ std::shared\_ptr<D>>>\ \&\&elems)\ \textcolor{keyword}{noexcept}\ \{}
+\DoxyCodeLine{00206\ \ \ \ \ table\_elems\_\ =\ std::move(elems);}
+\DoxyCodeLine{00207\ \ \ \ \ current\_size\_\ =\ table\_elems\_.\mbox{\hyperlink{classvector_1_1Vector_a0c7d26966f32b668ce502f6bd48d3a63}{size}}();}
+\DoxyCodeLine{00208\ \ \ \ \ max\_size\_\ =\ table\_elems\_.\mbox{\hyperlink{classvector_1_1Vector_aff3a9eae2265d9e66e36b4331f09cfb8}{capacity}}();}
+\DoxyCodeLine{00209\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{auto}\ \&elem\ :\ table\_elems\_)\ \{}
+\DoxyCodeLine{00210\ \ \ \ \ \ \ elem.busy\_\ =\ 1;}
+\DoxyCodeLine{00211\ \ \ \ \ \}}
+\DoxyCodeLine{00212\ \ \ \}}
+\DoxyCodeLine{00213\ }
+\DoxyCodeLine{00219\ \ \ \mbox{\hyperlink{classTable}{Table}}\ \&\mbox{\hyperlink{classTable_a742f84e9a4003abbaa79048e29ba6cb8}{operator=}}(\mbox{\hyperlink{classvector_1_1Vector}{vector::Vector}}<\mbox{\hyperlink{classElem}{Elem}}<K,\ std::shared\_ptr<D>>>\ \&\&elems)\ \{}
+\DoxyCodeLine{00220\ \ \ \ \ table\_elems\_\ =\ std::move(elems);}
+\DoxyCodeLine{00221\ \ \ \ \ current\_size\_\ =\ table\_elems\_.\mbox{\hyperlink{classvector_1_1Vector_a0c7d26966f32b668ce502f6bd48d3a63}{size}}();}
+\DoxyCodeLine{00222\ \ \ \ \ max\_size\_\ =\ table\_elems\_.\mbox{\hyperlink{classvector_1_1Vector_aff3a9eae2265d9e66e36b4331f09cfb8}{capacity}}();}
+\DoxyCodeLine{00223\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{auto}\ \&elem\ :\ table\_elems\_)\ \{}
+\DoxyCodeLine{00224\ \ \ \ \ \ \ elem.busy\_\ =\ 1;}
+\DoxyCodeLine{00225\ \ \ \ \ \}}
+\DoxyCodeLine{00226\ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00227\ \ \ \}}
+\DoxyCodeLine{00228\ }
+\DoxyCodeLine{00235\ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classElem}{Elem<K,\ std::shared\_ptr<D>}}>\ \&\mbox{\hyperlink{classTable_a8df243d0109e219563a242fd57b0b828}{find}}(\textcolor{keyword}{const}\ K\ \&key)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00236\ }
+\DoxyCodeLine{00243\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classTable_abc4036287a716e78b4b454ae89f415cf}{add}}(\textcolor{keyword}{const}\ K\ \&key,\ \textcolor{keyword}{const}\ std::shared\_ptr<D>\ \&data);}
+\DoxyCodeLine{00244\ }
+\DoxyCodeLine{00250\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classTable_aa3ae9004bbdd17473c423888864ce917}{remove}}(\textcolor{keyword}{const}\ K\ \&key);}
+\DoxyCodeLine{00251\ }
+\DoxyCodeLine{00255\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classTable_a5d4290354acc8e625ee65f05aec31f56}{clear}}()\ \{}
+\DoxyCodeLine{00256\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{size\_t}\ i\ =\ 0;\ i\ <\ current\_size\_;\ ++i)\ \{}
+\DoxyCodeLine{00257\ \ \ \ \ \ \ table\_elems\_[i].busy\_\ =\ 0;}
+\DoxyCodeLine{00258\ \ \ \ \ \}}
+\DoxyCodeLine{00259\ }
+\DoxyCodeLine{00260\ \ \ \ \ current\_size\_\ =\ 0;}
+\DoxyCodeLine{00261\ \ \ \}}
+\DoxyCodeLine{00262\ }
+\DoxyCodeLine{00263\ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ A,\ \textcolor{keyword}{class}\ B>}
+\DoxyCodeLine{00264\ \ \ \textcolor{keyword}{friend}\ std::ostream\ \&operator<<(std::ostream\ \&os,}
+\DoxyCodeLine{00265\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classTable}{Table<A,\ B>}}\ \&table)\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00266\ }
+\DoxyCodeLine{00271\ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{classTable_aa1503f49e3ecf04a8dead6bc633a790c}{current\_size}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ current\_size\_;\ \}}
+\DoxyCodeLine{00272\ }
+\DoxyCodeLine{00277\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classTable_a62262b2810dac9b934f90fb8ef9144b2}{output}}(std::ostream\ \&os)\ \textcolor{keyword}{const}\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00278\ }
+\DoxyCodeLine{00279\ \ \ \mbox{\hyperlink{structTableIterator}{TableIterator<K,\ D>}}\ begin()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00280\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{structTableIterator}{TableIterator}}(table\_elems\_.\mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}},}
+\DoxyCodeLine{00281\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ table\_elems\_.\mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}}\ +\ table\_elems\_.\mbox{\hyperlink{classvector_1_1Vector_a0c7d26966f32b668ce502f6bd48d3a63}{size}}(),}
+\DoxyCodeLine{00282\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ table\_elems\_.\mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}});}
+\DoxyCodeLine{00283\ \ \ \}}
+\DoxyCodeLine{00284\ }
+\DoxyCodeLine{00285\ \ \ \mbox{\hyperlink{structTableIterator}{TableIterator<K,\ D>}}\ end()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00286\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{structTableIterator}{TableIterator}}(table\_elems\_.\mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}},}
+\DoxyCodeLine{00287\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ table\_elems\_.\mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}}\ +\ table\_elems\_.\mbox{\hyperlink{classvector_1_1Vector_a0c7d26966f32b668ce502f6bd48d3a63}{size}}(),}
+\DoxyCodeLine{00288\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ table\_elems\_.\mbox{\hyperlink{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}{elems\_}}\ +\ table\_elems\_.\mbox{\hyperlink{classvector_1_1Vector_a0c7d26966f32b668ce502f6bd48d3a63}{size}}());}
+\DoxyCodeLine{00289\ \ \ \}}
+\DoxyCodeLine{00290\ }
+\DoxyCodeLine{00291\ \ \ std::reverse\_iterator<TableIterator<K,\ D>>\ rbegin()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00292\ \ \ \ \ \textcolor{keywordflow}{return}\ std::reverse\_iterator<TableIterator<K,\ D>>(end());}
+\DoxyCodeLine{00293\ \ \ \}}
+\DoxyCodeLine{00294\ }
+\DoxyCodeLine{00295\ \ \ std::reverse\_iterator<TableIterator<K,\ D>>\ rend()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00296\ \ \ \ \ \textcolor{keywordflow}{return}\ std::reverse\_iterator<TableIterator<K,\ D>>(begin());}
+\DoxyCodeLine{00297\ \ \ \}}
+\DoxyCodeLine{00298\ \};}
+\DoxyCodeLine{00299\ }
+\DoxyCodeLine{00302\ }
+\DoxyCodeLine{00303\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ K,\ \textcolor{keyword}{class}\ D>}
+\DoxyCodeLine{00304\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classElem}{Elem<K,\ std::shared\_ptr<D>}}>\ \&\mbox{\hyperlink{classTable_a8df243d0109e219563a242fd57b0b828}{Table<K,\ D>::find}}(\textcolor{keyword}{const}\ K\ \&key)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00305\ \ \ \textcolor{keywordflow}{if}\ (!current\_size\_)\ \{}
+\DoxyCodeLine{00306\ \ \ \ \ \textcolor{keywordflow}{throw}(std::invalid\_argument(\textcolor{stringliteral}{"{}TABLE\ IS\ EMPTY"{}}));}
+\DoxyCodeLine{00307\ \ \ \}}
+\DoxyCodeLine{00308\ }
+\DoxyCodeLine{00309\ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{auto}\ \&elem\ :\ *\textcolor{keyword}{this})\ \{}
+\DoxyCodeLine{00310\ \ \ \ \ \textcolor{keywordflow}{if}\ (elem.key\_\ ==\ key)\ \{}
+\DoxyCodeLine{00311\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ elem;}
+\DoxyCodeLine{00312\ \ \ \ \ \}}
+\DoxyCodeLine{00313\ \ \ \}}
+\DoxyCodeLine{00314\ }
+\DoxyCodeLine{00315\ \ \ \textcolor{keywordflow}{throw}(std::invalid\_argument(\textcolor{stringliteral}{"{}NO\ ELEMS\ FOUND"{}}));}
+\DoxyCodeLine{00316\ \}}
+\DoxyCodeLine{00317\ }
+\DoxyCodeLine{00318\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ K,\ \textcolor{keyword}{class}\ D>\ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{classTable}{Table<K,\ D>::find\_index}}(\textcolor{keyword}{const}\ K\ \&key)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00319\ \ \ \textcolor{keywordflow}{if}\ (!current\_size\_)\ \{}
+\DoxyCodeLine{00320\ \ \ \ \ \textcolor{keywordflow}{throw}(std::invalid\_argument(\textcolor{stringliteral}{"{}TABLE\ IS\ EMPTY"{}}));}
+\DoxyCodeLine{00321\ \ \ \}}
+\DoxyCodeLine{00322\ }
+\DoxyCodeLine{00323\ \ \ \textcolor{keywordtype}{size\_t}\ index\ =\ 0;}
+\DoxyCodeLine{00324\ }
+\DoxyCodeLine{00325\ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{auto}\ \&elem\ :\ table\_elems\_)\ \{}
+\DoxyCodeLine{00326\ \ \ \ \ \textcolor{keywordflow}{if}\ (!elem.busy\_)\ \{}
+\DoxyCodeLine{00327\ \ \ \ \ \ \ index++;}
+\DoxyCodeLine{00328\ \ \ \ \ \ \ \textcolor{keywordflow}{continue};}
+\DoxyCodeLine{00329\ \ \ \ \ \}}
+\DoxyCodeLine{00330\ }
+\DoxyCodeLine{00331\ \ \ \ \ \textcolor{keywordflow}{if}\ (elem.key\_\ ==\ key)\ \{}
+\DoxyCodeLine{00332\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ index;}
+\DoxyCodeLine{00333\ \ \ \ \ \}}
+\DoxyCodeLine{00334\ }
+\DoxyCodeLine{00335\ \ \ \ \ index++;}
+\DoxyCodeLine{00336\ \ \ \}}
+\DoxyCodeLine{00337\ }
+\DoxyCodeLine{00338\ \ \ \textcolor{keywordflow}{throw}(std::invalid\_argument(\textcolor{stringliteral}{"{}NO\ ELEMS\ FOUND"{}}));}
+\DoxyCodeLine{00339\ \}}
+\DoxyCodeLine{00340\ }
+\DoxyCodeLine{00341\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ K,\ \textcolor{keyword}{class}\ D>}
+\DoxyCodeLine{00342\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classTable_abc4036287a716e78b4b454ae89f415cf}{Table<K,\ D>::add}}(\textcolor{keyword}{const}\ K\ \&key,\ \textcolor{keyword}{const}\ std::shared\_ptr<D>\ \&data)\ \{}
+\DoxyCodeLine{00343\ }
+\DoxyCodeLine{00344\ \ \ \textcolor{keywordtype}{bool}\ elem\_was\_found\ =\ 1;}
+\DoxyCodeLine{00345\ }
+\DoxyCodeLine{00346\ \ \ \textcolor{keywordflow}{try}\ \{}
+\DoxyCodeLine{00347\ \ \ \ \ find\_index(key);}
+\DoxyCodeLine{00348\ \ \ \}\ \textcolor{keywordflow}{catch}\ (std::invalid\_argument\ \&ia)\ \{}
+\DoxyCodeLine{00349\ \ \ \ \ elem\_was\_found\ =\ 0;}
+\DoxyCodeLine{00350\ \ \ \}}
+\DoxyCodeLine{00351\ }
+\DoxyCodeLine{00352\ \ \ \textcolor{keywordflow}{if}\ (elem\_was\_found)\ \{}
+\DoxyCodeLine{00353\ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}DUPLICATE\ KEY"{}});}
+\DoxyCodeLine{00354\ \ \ \}}
+\DoxyCodeLine{00355\ }
+\DoxyCodeLine{00356\ \ \ \textcolor{keywordflow}{if}\ (current\_size\_\ ==\ max\_size\_)\ \{}
+\DoxyCodeLine{00357\ \ \ \ \ collect\_garbage();}
+\DoxyCodeLine{00358\ \ \ \}}
+\DoxyCodeLine{00359\ }
+\DoxyCodeLine{00360\ \ \ \textcolor{keywordflow}{if}\ (current\_size\_\ ==\ max\_size\_)\ \{}
+\DoxyCodeLine{00361\ \ \ \ \ \mbox{\hyperlink{classElem}{Elem<K,\ std::shared\_ptr<D>}}>\ elem\_to\_add(key,\ data,\ 1);}
+\DoxyCodeLine{00362\ \ \ \ \ table\_elems\_.append(elem\_to\_add);}
+\DoxyCodeLine{00363\ \ \ \ \ ++max\_size\_;}
+\DoxyCodeLine{00364\ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00365\ \ \ \ \ table\_elems\_[current\_size\_].busy\_\ =\ 1;}
+\DoxyCodeLine{00366\ \ \ \ \ table\_elems\_[current\_size\_].key\_\ =\ key;}
+\DoxyCodeLine{00367\ \ \ \ \ table\_elems\_[current\_size\_].data\_\ =\ data;}
+\DoxyCodeLine{00368\ \ \ \}}
+\DoxyCodeLine{00369\ }
+\DoxyCodeLine{00370\ \ \ ++current\_size\_;}
+\DoxyCodeLine{00371\ \}}
+\DoxyCodeLine{00372\ }
+\DoxyCodeLine{00373\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ K,\ \textcolor{keyword}{class}\ D>\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classTable_aa3ae9004bbdd17473c423888864ce917}{Table<K,\ D>::remove}}(\textcolor{keyword}{const}\ K\ \&key)\ \{}
+\DoxyCodeLine{00374\ \ \ \textcolor{keywordtype}{size\_t}\ elem\_index\ =\ find\_index(key);}
+\DoxyCodeLine{00375\ }
+\DoxyCodeLine{00376\ \ \ table\_elems\_[elem\_index].busy\_\ =\ 0;}
+\DoxyCodeLine{00377\ }
+\DoxyCodeLine{00378\ \ \ \textcolor{keywordflow}{if}\ (elem\_index\ ==\ current\_size\_\ -\/\ 1)\ \{}
+\DoxyCodeLine{00379\ \ \ \ \ -\/-\/current\_size\_;}
+\DoxyCodeLine{00380\ \ \ \}}
+\DoxyCodeLine{00381\ \}}
+\DoxyCodeLine{00382\ }
+\DoxyCodeLine{00383\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ K,\ \textcolor{keyword}{class}\ D>\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classTable}{Table<K,\ D>::collect\_garbage}}()\ \{}
+\DoxyCodeLine{00384\ \ \ \textcolor{keywordflow}{if}\ (!current\_size\_)\ \{}
+\DoxyCodeLine{00385\ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00386\ \ \ \}}
+\DoxyCodeLine{00387\ }
+\DoxyCodeLine{00388\ \ \ \textcolor{keywordtype}{size\_t}\ i\ =\ 0;}
+\DoxyCodeLine{00389\ \ \ \textcolor{keywordtype}{size\_t}\ j\ =\ max\_size\_\ -\/\ 1;}
+\DoxyCodeLine{00390\ }
+\DoxyCodeLine{00391\ \ \ \textcolor{keywordflow}{while}\ (\textcolor{keyword}{true})\ \{}
+\DoxyCodeLine{00392\ \ \ \ \ \textcolor{keywordflow}{while}\ (table\_elems\_[i].busy\_)\ \{}
+\DoxyCodeLine{00393\ \ \ \ \ \ \ ++i;}
+\DoxyCodeLine{00394\ }
+\DoxyCodeLine{00395\ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (i\ ==\ max\_size\_)\ \{}
+\DoxyCodeLine{00396\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00397\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00398\ \ \ \ \ \}}
+\DoxyCodeLine{00399\ }
+\DoxyCodeLine{00400\ \ \ \ \ \textcolor{keywordflow}{while}\ (!table\_elems\_[j].busy\_)\ \{}
+\DoxyCodeLine{00401\ \ \ \ \ \ \ -\/-\/j;}
+\DoxyCodeLine{00402\ }
+\DoxyCodeLine{00403\ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (j\ ==\ 0)\ \{}
+\DoxyCodeLine{00404\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00405\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00406\ \ \ \ \ \}}
+\DoxyCodeLine{00407\ }
+\DoxyCodeLine{00408\ \ \ \ \ \textcolor{keywordflow}{if}\ (i\ >=\ j)\ \{}
+\DoxyCodeLine{00409\ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00410\ \ \ \ \ \}}
+\DoxyCodeLine{00411\ }
+\DoxyCodeLine{00412\ \ \ \ \ table\_elems\_[i].key\_\ =\ table\_elems\_[j].key\_;}
+\DoxyCodeLine{00413\ \ \ \ \ table\_elems\_[i].data\_\ =\ table\_elems\_[j].data\_;}
+\DoxyCodeLine{00414\ \ \ \ \ table\_elems\_[i].busy\_\ =\ 1;}
+\DoxyCodeLine{00415\ \ \ \ \ table\_elems\_[j].busy\_\ =\ 0;}
+\DoxyCodeLine{00416\ \ \ \}}
+\DoxyCodeLine{00417\ }
+\DoxyCodeLine{00418\ \ \ \textcolor{keywordflow}{if}\ (j)\ \{}
+\DoxyCodeLine{00419\ \ \ \ \ current\_size\_\ =\ j\ +\ 1;\ \textcolor{comment}{//\ TODO:}}
+\DoxyCodeLine{00420\ \ \ \}}
+\DoxyCodeLine{00421\ \}}
+\DoxyCodeLine{00422\ }
+\DoxyCodeLine{00423\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ K,\ \textcolor{keyword}{class}\ D>}
+\DoxyCodeLine{00424\ std::ostream\ \&operator<<(std::ostream\ \&os,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classTable}{Table<K,\ D>}}\ \&table)\ \textcolor{keyword}{noexcept}\ \{}
+\DoxyCodeLine{00425\ \ \ table.output(os);}
+\DoxyCodeLine{00426\ \ \ \textcolor{keywordflow}{return}\ os;}
+\DoxyCodeLine{00427\ \}}
+\DoxyCodeLine{00428\ }
+\DoxyCodeLine{00429\ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ K,\ \textcolor{keyword}{class}\ D>}
+\DoxyCodeLine{00430\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classTable_a62262b2810dac9b934f90fb8ef9144b2}{Table<K,\ D>::output}}(std::ostream\ \&os)\ \textcolor{keyword}{const}\ \textcolor{keyword}{noexcept}\ \{}
+\DoxyCodeLine{00431\ }
+\DoxyCodeLine{00432\ \ \ std::string\ sep\ =\ \textcolor{stringliteral}{"{}\ "{}};}
+\DoxyCodeLine{00433\ }
+\DoxyCodeLine{00434\ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{auto}\ \&elem\ :\ *\textcolor{keyword}{this})\ \{}
+\DoxyCodeLine{00435\ \ \ \ \ os\ <<\ elem.key\_\ <<\ sep\ <<\ *elem.data\_\ <<\ std::endl;}
+\DoxyCodeLine{00436\ \ \ \}}
+\DoxyCodeLine{00437\ \}}
+\DoxyCodeLine{00438\ }
+\DoxyCodeLine{00439\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

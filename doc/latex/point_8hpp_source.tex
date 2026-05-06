@@ -1,0 +1,86 @@
+\doxysection{point.\+hpp}
+\hypertarget{point_8hpp_source}{}\label{point_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Point/point.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Point/point.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ POINT\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ POINT\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <cmath>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <istream>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structPoint}{Point}}\ \{}
+\DoxyCodeLine{00008\ \ \ \textcolor{keywordtype}{double}\ x\_\ =\ 0.0;}
+\DoxyCodeLine{00009\ \ \ \textcolor{keywordtype}{double}\ y\_\ =\ 0.0;}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \ \ \mbox{\hyperlink{structPoint}{Point}}\ \&operator=(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&other)\ \{}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keywordflow}{if}\ (\textcolor{keyword}{this}\ ==\ \&other)\ \{}
+\DoxyCodeLine{00013\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00014\ \ \ \ \ \}}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \ \ \ \ x\_\ =\ other.x\_;}
+\DoxyCodeLine{00017\ \ \ \ \ y\_\ =\ other.y\_;}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00020\ \ \ \}}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \ \ \textcolor{comment}{//\ TODO:\ handle\ with\ hardcode?}}
+\DoxyCodeLine{00023\ \ \ \textcolor{keywordtype}{bool}\ operator==(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&other)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordtype}{bool}\ flag\ =\ 1;}
+\DoxyCodeLine{00025\ \ \ \ \ flag\ =\ flag\ \&\&\ x\_\ <=\ other.x\_\ +\ 1.0\ \&\&\ x\_\ >=\ other.x\_\ -\/\ 1.0;}
+\DoxyCodeLine{00026\ \ \ \ \ flag\ =\ flag\ \&\&\ y\_\ <=\ other.y\_\ +\ 1.0\ \&\&\ y\_\ >=\ other.x\_\ -\/\ 1.0;}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordflow}{return}\ flag;}
+\DoxyCodeLine{00029\ \ \ \}}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \ \ \textcolor{keyword}{friend}\ \mbox{\hyperlink{structPoint}{Point}}\ operator-\/(\mbox{\hyperlink{structPoint}{Point}}\ p1,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&p2)\ \{}
+\DoxyCodeLine{00032\ \ \ \ \ p1.x\_\ -\/=\ p2.x\_;}
+\DoxyCodeLine{00033\ \ \ \ \ p1.y\_\ -\/=\ p2.y\_;}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordflow}{return}\ p1;}
+\DoxyCodeLine{00036\ \ \ \}}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ \ \ \textcolor{keyword}{friend}\ \mbox{\hyperlink{structPoint}{Point}}\ operator*(\mbox{\hyperlink{structPoint}{Point}}\ p1,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&p2)\ \{}
+\DoxyCodeLine{00039\ \ \ \ \ p1.x\_\ *=\ p2.x\_;}
+\DoxyCodeLine{00040\ \ \ \ \ p1.y\_\ *=\ p2.y\_;}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordflow}{return}\ p1;}
+\DoxyCodeLine{00043\ \ \ \}}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \ \ \mbox{\hyperlink{structPoint}{Point}}\ \&operator*=(\textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&value)\ \{}
+\DoxyCodeLine{00046\ \ \ \ \ x\_\ *=\ value;}
+\DoxyCodeLine{00047\ \ \ \ \ y\_\ *=\ value;}
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00049\ \ \ \}}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \ \ \mbox{\hyperlink{structPoint}{Point}}\ \&operator+=(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&point)\ \{}
+\DoxyCodeLine{00052\ \ \ \ \ x\_\ +=\ point.x\_;}
+\DoxyCodeLine{00053\ \ \ \ \ y\_\ +=\ point.y\_;}
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00055\ \ \ \}}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ \ \ \textcolor{keywordtype}{double}\ calc\_norm()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ std::sqrt(pow(x\_,\ 2)\ +\ pow(y\_,\ 2));\ \}}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00059\ \ \ \textcolor{keywordtype}{double}\ calc\_dist(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&other)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00060\ \ \ \ \ \mbox{\hyperlink{structPoint}{Point}}\ radius\_vector(x\_\ -\/\ other.x\_,\ y\_\ -\/\ other.y\_);}
+\DoxyCodeLine{00061\ \ \ \ \ \textcolor{keywordflow}{return}\ radius\_vector.calc\_norm();}
+\DoxyCodeLine{00062\ \ \ \}}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00064\ \ \ \textcolor{keyword}{friend}\ std::istream\ \&operator>>(std::istream\ \&is,\ \mbox{\hyperlink{structPoint}{Point}}\ \&point)\ \{}
+\DoxyCodeLine{00065\ \ \ \ \ is\ >>\ point.x\_\ >>\ point.y\_;}
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordflow}{return}\ is;}
+\DoxyCodeLine{00067\ \ \ \}}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00069\ \ \ \textcolor{keyword}{friend}\ std::ostream\ \&operator<<(std::ostream\ \&os,}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&point)\ \textcolor{keyword}{noexcept}\ \{}
+\DoxyCodeLine{00071\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}("{}}\ +\ std::to\_string(point.x\_)\ +\ \textcolor{stringliteral}{"{},\ "{}}\ +\ std::to\_string(point.y\_)\ +}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{})"{}};}
+\DoxyCodeLine{00073\ \ \ \ \ \textcolor{keywordflow}{return}\ os;}
+\DoxyCodeLine{00074\ \ \ \}}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00076\ \ \ \mbox{\hyperlink{structPoint}{Point}}()\ \{\};}
+\DoxyCodeLine{00077\ \ \ \mbox{\hyperlink{structPoint}{Point}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&x,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&y)\ :\ x\_(x),\ y\_(y)\ \{\};}
+\DoxyCodeLine{00078\ \};}
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00080\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ POINT\_HPP}}
+
+\end{DoxyCode}

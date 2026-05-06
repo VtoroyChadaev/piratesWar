@@ -1,0 +1,333 @@
+\doxysection{vector\+::Vector\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} Class Template Reference}
+\hypertarget{classvector_1_1Vector}{}\label{classvector_1_1Vector}\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+
+
+A custom vector class to manage dynamic arrays.  
+
+
+
+
+{\ttfamily \#include $<$vector.\+hpp$>$}
+
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}}
+\begin{DoxyCompactList}\small\item\em \doxylink{classvector_1_1Vector_1_1Iterator}{Iterator} class for the \doxylink{classvector_1_1Vector}{Vector}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classvector_1_1Vector_a2fd659051e2790ec74cb0d640752f450}\label{classvector_1_1Vector_a2fd659051e2790ec74cb0d640752f450} 
+{\bfseries Vector} ()
+\begin{DoxyCompactList}\small\item\em Default constructor for an empty vector. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classvector_1_1Vector_a56d54129185faccbba190ad962c238b6}{Vector}} (const std\+::vector$<$ T $>$ \&elems)
+\begin{DoxyCompactList}\small\item\em Constructs a vector from a standard vector. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classvector_1_1Vector_a6a59e748584997cf16ab6102438180ee}{Vector}} (const T \&elem)
+\begin{DoxyCompactList}\small\item\em Constructs a vector with a single element. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classvector_1_1Vector_a4034b0e9b6acc20953aedf49740ac5e4}{Vector}} (const \mbox{\hyperlink{classvector_1_1Vector}{Vector}} \&vec)
+\begin{DoxyCompactList}\small\item\em Copy constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classvector_1_1Vector_a97f4deabad7688f5ed4c0b077062c2db}{Vector}} (\mbox{\hyperlink{classvector_1_1Vector}{Vector}} \&\&vec) noexcept
+\begin{DoxyCompactList}\small\item\em Move constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classvector_1_1Vector}{Vector}} \& \mbox{\hyperlink{classvector_1_1Vector_ab03b6025d156e1cd2dc388c2aabceb5d}{operator=}} (const \mbox{\hyperlink{classvector_1_1Vector}{Vector}} \&vec)
+\begin{DoxyCompactList}\small\item\em Copy assignment operator. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classvector_1_1Vector}{Vector}} \& \mbox{\hyperlink{classvector_1_1Vector_a4719404246d60377ad5c23af656941ec}{operator=}} (\mbox{\hyperlink{classvector_1_1Vector}{Vector}} \&\&vec) noexcept
+\begin{DoxyCompactList}\small\item\em Move assignment operator. \end{DoxyCompactList}\item 
+size\+\_\+t \mbox{\hyperlink{classvector_1_1Vector_a0c7d26966f32b668ce502f6bd48d3a63}{size}} () const
+\begin{DoxyCompactList}\small\item\em Returns the number of elements in the vector. \end{DoxyCompactList}\item 
+size\+\_\+t \mbox{\hyperlink{classvector_1_1Vector_aff3a9eae2265d9e66e36b4331f09cfb8}{capacity}} () const
+\begin{DoxyCompactList}\small\item\em Returns the vector\textquotesingle{}s capacity. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classvector_1_1Vector_a799449fa1b63fddc29d696cebed38f79}{reserve}} (const size\+\_\+t new\+\_\+capacity)
+\begin{DoxyCompactList}\small\item\em Reserves memory for vector. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classvector_1_1Vector_a5f17ab8baf361ff4285e2d46ecea7c90}{append}} (const T \&elem)
+\begin{DoxyCompactList}\small\item\em Appends an element to the vector. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classvector_1_1Vector}{Vector}} \& \mbox{\hyperlink{classvector_1_1Vector_a487c494735697acf64a34194f94afce3}{operator+=}} (const T \&elem)
+\begin{DoxyCompactList}\small\item\em Adds an element using the += operator. \end{DoxyCompactList}\item 
+T \& \mbox{\hyperlink{classvector_1_1Vector_aeef141d800eb5fef69f542f0b1dfcae2}{operator\mbox{[}$\,$\mbox{]}}} (const size\+\_\+t elem\+\_\+index)
+\begin{DoxyCompactList}\small\item\em Accesses an element by index. \end{DoxyCompactList}\item 
+const T \& \mbox{\hyperlink{classvector_1_1Vector_ab0a4712eea60f1718a29771762eef0b7}{operator\mbox{[}$\,$\mbox{]}}} (const size\+\_\+t elem\+\_\+index) const
+\begin{DoxyCompactList}\small\item\em Accesses an element by index (const). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classvector_1_1Vector_ad7567275163cd795445a7deb14e85b78}{remove}} (const size\+\_\+t elem\+\_\+index)
+\begin{DoxyCompactList}\small\item\em Removes an element by index. \end{DoxyCompactList}\item 
+\Hypertarget{classvector_1_1Vector_a31b17b83330bea33d7e56afa9f842b77}\label{classvector_1_1Vector_a31b17b83330bea33d7e56afa9f842b77} 
+\mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} {\bfseries begin} () const
+\item 
+\Hypertarget{classvector_1_1Vector_a3637d8c111a5f7a3a07c7ca383226490}\label{classvector_1_1Vector_a3637d8c111a5f7a3a07c7ca383226490} 
+\mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} {\bfseries end} () const
+\item 
+\Hypertarget{classvector_1_1Vector_ab009f2afe301ef0c47221375efd6a39c}\label{classvector_1_1Vector_ab009f2afe301ef0c47221375efd6a39c} 
+std\+::reverse\+\_\+iterator$<$ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} $>$ {\bfseries rbegin} () const
+\item 
+\Hypertarget{classvector_1_1Vector_a2fdbc0ec756f8ba17514be7a7c26bc6e}\label{classvector_1_1Vector_a2fdbc0ec756f8ba17514be7a7c26bc6e} 
+std\+::reverse\+\_\+iterator$<$ \mbox{\hyperlink{classvector_1_1Vector_1_1Iterator}{Iterator}} $>$ {\bfseries rend} () const
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classvector_1_1Vector_a734bcb454143101015407e7266ed209a}\label{classvector_1_1Vector_a734bcb454143101015407e7266ed209a} 
+T \texorpdfstring{$\ast$}{*} {\bfseries elems\+\_\+}
+\begin{DoxyCompactList}\small\item\em Array of elements in the vector. \end{DoxyCompactList}\item 
+\Hypertarget{classvector_1_1Vector_a45ca45c4d541c1c85b8b27d5124f310f}\label{classvector_1_1Vector_a45ca45c4d541c1c85b8b27d5124f310f} 
+size\+\_\+t {\bfseries size\+\_\+}
+\begin{DoxyCompactList}\small\item\em Number of elements. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$class T$>$\newline
+class vector\+::\+Vector$<$ T $>$}
+A custom vector class to manage dynamic arrays. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classvector_1_1Vector_a56d54129185faccbba190ad962c238b6}\label{classvector_1_1Vector_a56d54129185faccbba190ad962c238b6} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!Vector@{Vector}}
+\index{Vector@{Vector}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Vector()}{Vector()}\hspace{0.1cm}{\footnotesize\ttfamily [1/4]}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::\+Vector (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ T $>$ \&}]{elems }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Constructs a vector from a standard vector. 
+
+IMPLEMENTATION.
+
+
+\begin{DoxyParams}{Parameters}
+{\em elems} & Elements to add. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classvector_1_1Vector_a6a59e748584997cf16ab6102438180ee}\label{classvector_1_1Vector_a6a59e748584997cf16ab6102438180ee} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!Vector@{Vector}}
+\index{Vector@{Vector}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Vector()}{Vector()}\hspace{0.1cm}{\footnotesize\ttfamily [2/4]}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::\+Vector (\begin{DoxyParamCaption}\item[{const T \&}]{elem }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Constructs a vector with a single element. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em elem} & Element to add. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classvector_1_1Vector_a4034b0e9b6acc20953aedf49740ac5e4}\label{classvector_1_1Vector_a4034b0e9b6acc20953aedf49740ac5e4} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!Vector@{Vector}}
+\index{Vector@{Vector}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Vector()}{Vector()}\hspace{0.1cm}{\footnotesize\ttfamily [3/4]}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::\+Vector (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classvector_1_1Vector}{Vector}}$<$ T $>$ \&}]{vec }\end{DoxyParamCaption})}
+
+
+
+Copy constructor. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em vec} & \doxylink{classvector_1_1Vector}{Vector} to copy from. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classvector_1_1Vector_a97f4deabad7688f5ed4c0b077062c2db}\label{classvector_1_1Vector_a97f4deabad7688f5ed4c0b077062c2db} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!Vector@{Vector}}
+\index{Vector@{Vector}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Vector()}{Vector()}\hspace{0.1cm}{\footnotesize\ttfamily [4/4]}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+\mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::\+Vector (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classvector_1_1Vector}{Vector}}$<$ T $>$ \&\&}]{vec }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+Move constructor. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em vec} & \doxylink{classvector_1_1Vector}{Vector} to move from. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classvector_1_1Vector_a5f17ab8baf361ff4285e2d46ecea7c90}\label{classvector_1_1Vector_a5f17ab8baf361ff4285e2d46ecea7c90} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!append@{append}}
+\index{append@{append}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{append()}{append()}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+void \mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::append (\begin{DoxyParamCaption}\item[{const T \&}]{elem }\end{DoxyParamCaption})}
+
+
+
+Appends an element to the vector. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em elem} & Element to add. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::bad\+\_\+alloc} & if memory allocation fails. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classvector_1_1Vector_aff3a9eae2265d9e66e36b4331f09cfb8}\label{classvector_1_1Vector_aff3a9eae2265d9e66e36b4331f09cfb8} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!capacity@{capacity}}
+\index{capacity@{capacity}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{capacity()}{capacity()}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+size\+\_\+t \mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::capacity (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Returns the vector\textquotesingle{}s capacity. 
+
+\begin{DoxyReturn}{Returns}
+Current capacity. 
+\end{DoxyReturn}
+\Hypertarget{classvector_1_1Vector_a487c494735697acf64a34194f94afce3}\label{classvector_1_1Vector_a487c494735697acf64a34194f94afce3} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!operator+=@{operator+=}}
+\index{operator+=@{operator+=}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator+=()}{operator+=()}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+\mbox{\hyperlink{classvector_1_1Vector}{Vector}}$<$ T $>$ \& \mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::operator+= (\begin{DoxyParamCaption}\item[{const T \&}]{elem }\end{DoxyParamCaption})}
+
+
+
+Adds an element using the += operator. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em elem} & Element to add. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Reference to the updated vector. 
+\end{DoxyReturn}
+\Hypertarget{classvector_1_1Vector_ab03b6025d156e1cd2dc388c2aabceb5d}\label{classvector_1_1Vector_ab03b6025d156e1cd2dc388c2aabceb5d} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!operator=@{operator=}}
+\index{operator=@{operator=}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+\mbox{\hyperlink{classvector_1_1Vector}{Vector}}$<$ T $>$ \& \mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classvector_1_1Vector}{Vector}}$<$ T $>$ \&}]{vec }\end{DoxyParamCaption})}
+
+
+
+Copy assignment operator. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em vec} & \doxylink{classvector_1_1Vector}{Vector} to copy from. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classvector_1_1Vector_a4719404246d60377ad5c23af656941ec}\label{classvector_1_1Vector_a4719404246d60377ad5c23af656941ec} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!operator=@{operator=}}
+\index{operator=@{operator=}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+\mbox{\hyperlink{classvector_1_1Vector}{Vector}}$<$ T $>$ \& \mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::operator= (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classvector_1_1Vector}{Vector}}$<$ T $>$ \&\&}]{vec }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+Move assignment operator. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em vec} & \doxylink{classvector_1_1Vector}{Vector} to move from. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classvector_1_1Vector_aeef141d800eb5fef69f542f0b1dfcae2}\label{classvector_1_1Vector_aeef141d800eb5fef69f542f0b1dfcae2} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!operator\mbox{[}\mbox{]}@{operator[]}}
+\index{operator\mbox{[}\mbox{]}@{operator[]}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator[]()}{operator[]()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+T \& \mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::operator\mbox{[}$\,$\mbox{]} (\begin{DoxyParamCaption}\item[{const size\+\_\+t}]{elem\+\_\+index }\end{DoxyParamCaption})}
+
+
+
+Accesses an element by index. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em elem\+\_\+index} & Index of the element. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Reference to the element. 
+\end{DoxyReturn}
+\Hypertarget{classvector_1_1Vector_ab0a4712eea60f1718a29771762eef0b7}\label{classvector_1_1Vector_ab0a4712eea60f1718a29771762eef0b7} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!operator\mbox{[}\mbox{]}@{operator[]}}
+\index{operator\mbox{[}\mbox{]}@{operator[]}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator[]()}{operator[]()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+const T \& \mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::operator\mbox{[}$\,$\mbox{]} (\begin{DoxyParamCaption}\item[{const size\+\_\+t}]{elem\+\_\+index }\end{DoxyParamCaption}) const}
+
+
+
+Accesses an element by index (const). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em elem\+\_\+index} & Index of the element. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Constant reference to the element. 
+\end{DoxyReturn}
+\Hypertarget{classvector_1_1Vector_ad7567275163cd795445a7deb14e85b78}\label{classvector_1_1Vector_ad7567275163cd795445a7deb14e85b78} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!remove@{remove}}
+\index{remove@{remove}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{remove()}{remove()}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+void \mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::remove (\begin{DoxyParamCaption}\item[{const size\+\_\+t}]{elem\+\_\+index }\end{DoxyParamCaption})}
+
+
+
+Removes an element by index. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em elem\+\_\+index} & Index of the element to remove. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::out\+\_\+of\+\_\+range} & if index is invalid. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classvector_1_1Vector_a799449fa1b63fddc29d696cebed38f79}\label{classvector_1_1Vector_a799449fa1b63fddc29d696cebed38f79} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!reserve@{reserve}}
+\index{reserve@{reserve}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{reserve()}{reserve()}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+void \mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::reserve (\begin{DoxyParamCaption}\item[{const size\+\_\+t}]{new\+\_\+capacity }\end{DoxyParamCaption})}
+
+
+
+Reserves memory for vector. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+\_\+capacity} & Capacity to reserve. new\+\_\+capacity \texorpdfstring{$>$}{>} current size \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::logic\+\_\+error} & if requested capacity is less than current size. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classvector_1_1Vector_a0c7d26966f32b668ce502f6bd48d3a63}\label{classvector_1_1Vector_a0c7d26966f32b668ce502f6bd48d3a63} 
+\index{vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}!size@{size}}
+\index{size@{size}!vector::Vector$<$ T $>$@{vector::Vector$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{size()}{size()}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+size\+\_\+t \mbox{\hyperlink{classvector_1_1Vector}{vector\+::\+Vector}}$<$ T $>$\+::size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Returns the number of elements in the vector. 
+
+\begin{DoxyReturn}{Returns}
+Number of elements. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Table/vector.\+hpp\end{DoxyCompactItemize}

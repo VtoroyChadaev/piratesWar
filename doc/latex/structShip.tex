@@ -1,0 +1,319 @@
+\doxysection{Ship Class Reference}
+\hypertarget{structShip}{}\label{structShip}\index{Ship@{Ship}}
+
+
+Represents a ship with attributes such as speed, health, and cost.  
+
+
+
+
+{\ttfamily \#include $<$ship.\+hpp$>$}
+
+Inheritance diagram for Ship\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{structShip}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{structShip}{Ship}} $>$ \mbox{\hyperlink{structShip_ab708c613eb62259e49025384e5ed500b}{clone}} () const
+\begin{DoxyCompactList}\small\item\em Clones the ship. \end{DoxyCompactList}\item 
+\Hypertarget{structShip_ab7608fcfc4d27c678aacaf9bfd68a462}\label{structShip_ab7608fcfc4d27c678aacaf9bfd68a462} 
+{\bfseries Ship} ()
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structShip_a37336ec7265ee971b95315b9c80d68d8}{Ship}} (const std\+::string \&name, const std\+::string \&\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\+\_\+model\+\_\+}}, const \mbox{\hyperlink{structCaptain}{Captain}} \&captain, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost)
+\begin{DoxyCompactList}\small\item\em Parameterized constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structShip_a3851bf0c40c5491baa9356ef825bec92}{Ship}} (const std\+::string \&\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\+\_\+model\+\_\+}}, const double \&max\+\_\+speed, const double \&max\+\_\+health, const double \&cost)
+\begin{DoxyCompactList}\small\item\em Constructor without a captain. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structShip_a2279b0efb7870a09addb4c9e6bd054da}{Ship}} (const \mbox{\hyperlink{structShip}{Ship}} \&ship)
+\begin{DoxyCompactList}\small\item\em Copy constructor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{structShip_a4bf0e998f9e06b956b21e13a88294165}{set\+\_\+speed}} (const double \&speed)
+\begin{DoxyCompactList}\small\item\em Sets the current speed of the ship. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{structShip_a7982169cdc7b0a1c29a79060efc7c321}{take\+\_\+damage}} (const double \&amount)
+\begin{DoxyCompactList}\small\item\em Applies damage to the ship. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{structShip_a943721fad979fef5c07893f88cae6b7c}{move}} (const double \&time, const \mbox{\hyperlink{structPoint}{Point}} \&radius\+\_\+vector)
+\begin{DoxyCompactList}\small\item\em Moves the ship. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{structShip_a37ce4cdeba51c04adabd9bedd4319dde}{is\+\_\+destroyed}} () const
+\begin{DoxyCompactList}\small\item\em Checks if the ship is destroyed. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{structShip_a1f613d77da3f0cbaa52ffaafe5b339f9}{output}} (std\+::ostream \&os) const
+\begin{DoxyCompactList}\small\item\em Outputs the ship details to a stream. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{structShip_a7861eefecadc1e8e4ecb90baa826f3fc}{shop\+\_\+output}} (std\+::ostream \&os) const
+\begin{DoxyCompactList}\small\item\em Outputs the ship details for a shop context. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{structShip_a48c769da1cb16133fe43037c399652e0}{mission\+\_\+output}} (std\+::ostream \&os) const
+\begin{DoxyCompactList}\small\item\em Outputs the ship details for a mission context. \end{DoxyCompactList}\item 
+\Hypertarget{structShip_ab3d49084ee33e691b6e46bff7b3e134d}\label{structShip_ab3d49084ee33e691b6e46bff7b3e134d} 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Ship} ()=default
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{structShip_a68f9cc97aaf2aea397e9f5a1ae8c7f0b}\label{structShip_a68f9cc97aaf2aea397e9f5a1ae8c7f0b} 
+std\+::string {\bfseries name\+\_\+} = "{}"{}
+\begin{DoxyCompactList}\small\item\em The name of the ship. \end{DoxyCompactList}\item 
+\Hypertarget{structShip_a30bc21b8294d924a5e23cfc934a1a00f}\label{structShip_a30bc21b8294d924a5e23cfc934a1a00f} 
+std\+::string {\bfseries ship\+\_\+model\+\_\+} = "{}"{}
+\begin{DoxyCompactList}\small\item\em The model of the ship. \end{DoxyCompactList}\item 
+\Hypertarget{structShip_a48cbafc69653feedf58919bbe6814ac9}\label{structShip_a48cbafc69653feedf58919bbe6814ac9} 
+\mbox{\hyperlink{structCaptain}{Captain}} {\bfseries captain\+\_\+}
+\begin{DoxyCompactList}\small\item\em The captain of the ship. \end{DoxyCompactList}\item 
+\Hypertarget{structShip_a080959e7b7de3abb5f24b5c32bb6f406}\label{structShip_a080959e7b7de3abb5f24b5c32bb6f406} 
+double {\bfseries max\+\_\+speed\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Maximum speed of the ship (in m/s). \end{DoxyCompactList}\item 
+\Hypertarget{structShip_aca0d797bff7879ca0130cbe02d79c185}\label{structShip_aca0d797bff7879ca0130cbe02d79c185} 
+double {\bfseries current\+\_\+speed\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Current speed of the ship (in m/s). \end{DoxyCompactList}\item 
+\Hypertarget{structShip_a0bb2f0df299cd5db2264633ab5e14594}\label{structShip_a0bb2f0df299cd5db2264633ab5e14594} 
+double {\bfseries max\+\_\+health\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Maximum health of the ship. \end{DoxyCompactList}\item 
+\Hypertarget{structShip_acb553f891f1e62ef0b823e77485cf3ee}\label{structShip_acb553f891f1e62ef0b823e77485cf3ee} 
+double {\bfseries current\+\_\+health\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Current health of the ship. \end{DoxyCompactList}\item 
+\Hypertarget{structShip_adb464d512dd463939efc2744c4ea1515}\label{structShip_adb464d512dd463939efc2744c4ea1515} 
+double {\bfseries cost\+\_\+} = 0.\+0
+\begin{DoxyCompactList}\small\item\em Cost of the ship. \end{DoxyCompactList}\item 
+\Hypertarget{structShip_af2307213d4b133334b9002fe20ce4768}\label{structShip_af2307213d4b133334b9002fe20ce4768} 
+\mbox{\hyperlink{structPoint}{Point}} {\bfseries coords\+\_\+}
+\begin{DoxyCompactList}\small\item\em Current coordinates of the ship. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Friends}
+\begin{DoxyCompactItemize}
+\item 
+std\+::ostream \& \mbox{\hyperlink{structShip_a6142ed6e60817c52a0dab63b9fe4d2a3}{operator$<$$<$}} (std\+::ostream \&os, const \mbox{\hyperlink{structShip}{Ship}} \&ship) noexcept
+\begin{DoxyCompactList}\small\item\em Outputs the ship using the \texorpdfstring{$<$}{<}\texorpdfstring{$<$}{<} operator. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a ship with attributes such as speed, health, and cost. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{structShip_a37336ec7265ee971b95315b9c80d68d8}\label{structShip_a37336ec7265ee971b95315b9c80d68d8} 
+\index{Ship@{Ship}!Ship@{Ship}}
+\index{Ship@{Ship}!Ship@{Ship}}
+\doxysubsubsection{\texorpdfstring{Ship()}{Ship()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
+{\footnotesize\ttfamily Ship\+::\+Ship (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name,  }\item[{const std\+::string \&}]{ship\+\_\+model\+\_\+,  }\item[{const \mbox{\hyperlink{structCaptain}{Captain}} \&}]{captain,  }\item[{const double \&}]{max\+\_\+speed,  }\item[{const double \&}]{max\+\_\+health,  }\item[{const double \&}]{cost }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Parameterized constructor. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the ship. \\
+\hline
+{\em ship\+\_\+model\+\_\+} & The model of the ship. \\
+\hline
+{\em captain} & The captain of the ship. \\
+\hline
+{\em max\+\_\+speed} & The maximum speed of the ship. \\
+\hline
+{\em max\+\_\+health} & The maximum health of the ship. \\
+\hline
+{\em cost} & The cost of the ship. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{structShip_a3851bf0c40c5491baa9356ef825bec92}\label{structShip_a3851bf0c40c5491baa9356ef825bec92} 
+\index{Ship@{Ship}!Ship@{Ship}}
+\index{Ship@{Ship}!Ship@{Ship}}
+\doxysubsubsection{\texorpdfstring{Ship()}{Ship()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
+{\footnotesize\ttfamily Ship\+::\+Ship (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{ship\+\_\+model\+\_\+,  }\item[{const double \&}]{max\+\_\+speed,  }\item[{const double \&}]{max\+\_\+health,  }\item[{const double \&}]{cost }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor without a captain. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ship\+\_\+model\+\_\+} & The model of the ship. \\
+\hline
+{\em max\+\_\+speed} & The maximum speed of the ship. \\
+\hline
+{\em max\+\_\+health} & The maximum health of the ship. \\
+\hline
+{\em cost} & The cost of the ship. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{structShip_a2279b0efb7870a09addb4c9e6bd054da}\label{structShip_a2279b0efb7870a09addb4c9e6bd054da} 
+\index{Ship@{Ship}!Ship@{Ship}}
+\index{Ship@{Ship}!Ship@{Ship}}
+\doxysubsubsection{\texorpdfstring{Ship()}{Ship()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
+{\footnotesize\ttfamily Ship\+::\+Ship (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structShip}{Ship}} \&}]{ship }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Copy constructor. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ship} & The ship to copy from. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{structShip_ab708c613eb62259e49025384e5ed500b}\label{structShip_ab708c613eb62259e49025384e5ed500b} 
+\index{Ship@{Ship}!clone@{clone}}
+\index{clone@{clone}!Ship@{Ship}}
+\doxysubsubsection{\texorpdfstring{clone()}{clone()}}
+{\footnotesize\ttfamily virtual std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{structShip}{Ship}} $>$ Ship\+::clone (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Clones the ship. 
+
+\begin{DoxyReturn}{Returns}
+A shared pointer to the cloned ship. 
+\end{DoxyReturn}
+
+
+Reimplemented in \mbox{\hyperlink{structCargoShip_a475392ab2e64508c48fc1e4094bd969b}{Cargo\+Ship}}, \mbox{\hyperlink{structMilitaryShip_a6f871f663eb89b2ca2b2abc00f9acab7}{Military\+Ship}}, and \mbox{\hyperlink{structMilitaryTransport_af2b01146863c8426d2e5dc4b58c4d1ea}{Military\+Transport}}.
+
+\Hypertarget{structShip_a37ce4cdeba51c04adabd9bedd4319dde}\label{structShip_a37ce4cdeba51c04adabd9bedd4319dde} 
+\index{Ship@{Ship}!is\_destroyed@{is\_destroyed}}
+\index{is\_destroyed@{is\_destroyed}!Ship@{Ship}}
+\doxysubsubsection{\texorpdfstring{is\_destroyed()}{is\_destroyed()}}
+{\footnotesize\ttfamily bool Ship\+::is\+\_\+destroyed (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Checks if the ship is destroyed. 
+
+\begin{DoxyReturn}{Returns}
+True if the ship is destroyed, false otherwise. 
+\end{DoxyReturn}
+\Hypertarget{structShip_a48c769da1cb16133fe43037c399652e0}\label{structShip_a48c769da1cb16133fe43037c399652e0} 
+\index{Ship@{Ship}!mission\_output@{mission\_output}}
+\index{mission\_output@{mission\_output}!Ship@{Ship}}
+\doxysubsubsection{\texorpdfstring{mission\_output()}{mission\_output()}}
+{\footnotesize\ttfamily virtual void Ship\+::mission\+\_\+output (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{os }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Outputs the ship details for a mission context. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em os} & The output stream. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented in \mbox{\hyperlink{structCargoShip_a3036ae114788358de7c02d8f0021c347}{Cargo\+Ship}}, \mbox{\hyperlink{structMilitaryShip_ad3a6a63c794d75c7f27360d64f858209}{Military\+Ship}}, and \mbox{\hyperlink{structMilitaryTransport_a355f314043446b89bda84a8e269e25ab}{Military\+Transport}}.
+
+\Hypertarget{structShip_a943721fad979fef5c07893f88cae6b7c}\label{structShip_a943721fad979fef5c07893f88cae6b7c} 
+\index{Ship@{Ship}!move@{move}}
+\index{move@{move}!Ship@{Ship}}
+\doxysubsubsection{\texorpdfstring{move()}{move()}}
+{\footnotesize\ttfamily void Ship\+::move (\begin{DoxyParamCaption}\item[{const double \&}]{time,  }\item[{const \mbox{\hyperlink{structPoint}{Point}} \&}]{radius\+\_\+vector }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Moves the ship. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em time} & The time duration. \\
+\hline
+{\em radius\+\_\+vector} & The direction vector. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{structShip_a1f613d77da3f0cbaa52ffaafe5b339f9}\label{structShip_a1f613d77da3f0cbaa52ffaafe5b339f9} 
+\index{Ship@{Ship}!output@{output}}
+\index{output@{output}!Ship@{Ship}}
+\doxysubsubsection{\texorpdfstring{output()}{output()}}
+{\footnotesize\ttfamily virtual void Ship\+::output (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{os }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Outputs the ship details to a stream. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em os} & The output stream. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented in \mbox{\hyperlink{structCargoShip_a7e76f54f1abc375db73b1259c9045427}{Cargo\+Ship}}, \mbox{\hyperlink{structMilitaryShip_a1b01e97478c067f17094facbe60b17f7}{Military\+Ship}}, and \mbox{\hyperlink{structMilitaryTransport_afcc8571b0d98a29caa18da648d300492}{Military\+Transport}}.
+
+\Hypertarget{structShip_a4bf0e998f9e06b956b21e13a88294165}\label{structShip_a4bf0e998f9e06b956b21e13a88294165} 
+\index{Ship@{Ship}!set\_speed@{set\_speed}}
+\index{set\_speed@{set\_speed}!Ship@{Ship}}
+\doxysubsubsection{\texorpdfstring{set\_speed()}{set\_speed()}}
+{\footnotesize\ttfamily void Ship\+::set\+\_\+speed (\begin{DoxyParamCaption}\item[{const double \&}]{speed }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sets the current speed of the ship. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em speed} & The speed to set. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{structShip_a7861eefecadc1e8e4ecb90baa826f3fc}\label{structShip_a7861eefecadc1e8e4ecb90baa826f3fc} 
+\index{Ship@{Ship}!shop\_output@{shop\_output}}
+\index{shop\_output@{shop\_output}!Ship@{Ship}}
+\doxysubsubsection{\texorpdfstring{shop\_output()}{shop\_output()}}
+{\footnotesize\ttfamily virtual void Ship\+::shop\+\_\+output (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{os }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Outputs the ship details for a shop context. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em os} & The output stream. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented in \mbox{\hyperlink{structCargoShip_a362e953dfa47d54cc0ed3e71273cd26b}{Cargo\+Ship}}, \mbox{\hyperlink{structMilitaryShip_a31d8be8cce036878d5dbf2ef4012b5a6}{Military\+Ship}}, and \mbox{\hyperlink{structMilitaryTransport_a8cbbcdb446e21a416a88931f6b0896f7}{Military\+Transport}}.
+
+\Hypertarget{structShip_a7982169cdc7b0a1c29a79060efc7c321}\label{structShip_a7982169cdc7b0a1c29a79060efc7c321} 
+\index{Ship@{Ship}!take\_damage@{take\_damage}}
+\index{take\_damage@{take\_damage}!Ship@{Ship}}
+\doxysubsubsection{\texorpdfstring{take\_damage()}{take\_damage()}}
+{\footnotesize\ttfamily virtual void Ship\+::take\+\_\+damage (\begin{DoxyParamCaption}\item[{const double \&}]{amount }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Applies damage to the ship. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em amount} & The amount of damage. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented in \mbox{\hyperlink{structMilitaryShip_abab13b561156769da7e1b656a9bdf5f4}{Military\+Ship}}, and \mbox{\hyperlink{structMilitaryTransport_a50575e640da4616aedd362962bf92f0e}{Military\+Transport}}.
+
+
+
+\doxysubsection{Friends And Related Symbol Documentation}
+\Hypertarget{structShip_a6142ed6e60817c52a0dab63b9fe4d2a3}\label{structShip_a6142ed6e60817c52a0dab63b9fe4d2a3} 
+\index{Ship@{Ship}!operator$<$$<$@{operator$<$$<$}}
+\index{operator$<$$<$@{operator$<$$<$}!Ship@{Ship}}
+\doxysubsubsection{\texorpdfstring{operator$<$$<$}{operator<<}}
+{\footnotesize\ttfamily std\+::ostream \& operator$<$$<$ (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{os,  }\item[{const \mbox{\hyperlink{structShip}{Ship}} \&}]{ship }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [friend]}}
+
+
+
+Outputs the ship using the \texorpdfstring{$<$}{<}\texorpdfstring{$<$}{<} operator. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em os} & The output stream. \\
+\hline
+{\em ship} & The ship to output. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Reference to the output stream. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/students/m/malakhov.\+am/oop2024/3/src/\+Ships/\mbox{\hyperlink{ship_8hpp}{ship.\+hpp}}\end{DoxyCompactItemize}

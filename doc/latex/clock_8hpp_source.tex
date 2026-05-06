@@ -1,0 +1,26 @@
+\doxysection{clock.\+hpp}
+\hypertarget{clock_8hpp_source}{}\label{clock_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Mission/clock.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Mission/clock.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ CLOCK\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ CLOCK\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classClock}{Clock}}\ \{}
+\DoxyCodeLine{00005\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00006\ \ \ \mbox{\hyperlink{classClock}{Clock}}()\ \{\};}
+\DoxyCodeLine{00007\ \ \ \textcolor{keywordtype}{void}\ reset();}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \ \ \mbox{\hyperlink{classClock}{Clock}}\ \&operator+=(\textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&time)\ \{}
+\DoxyCodeLine{00010\ \ \ \ \ current\_time\_\ +=\ time;}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keywordflow}{return}\ *\textcolor{keyword}{this};}
+\DoxyCodeLine{00012\ \ \ \}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \ \ \textcolor{keywordtype}{double}\ current\_time()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00017\ \ \ \textcolor{keywordtype}{double}\ current\_time\_\ =\ 0.0;}
+\DoxyCodeLine{00018\ \};}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ CLOCK\_HPP}}
+
+\end{DoxyCode}

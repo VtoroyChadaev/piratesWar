@@ -1,0 +1,142 @@
+\doxysection{military\+\_\+ship.\+hpp}
+\hypertarget{military__ship_8hpp_source}{}\label{military__ship_8hpp_source}\index{/home/students/m/malakhov.am/oop2024/3/src/Ships/military\_ship.hpp@{/home/students/m/malakhov.am/oop2024/3/src/Ships/military\_ship.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MILITARY\_SHIP\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MILITARY\_SHIP\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}../Weapon/weapon.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}military.hpp"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{ship_8hpp}{ship.hpp}}"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <algorithm>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <array>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <stdexcept>}}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structMilitaryShip}{MilitaryShip}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{structShip}{Ship}},\ \mbox{\hyperlink{structMilitary}{Military}}\ \{}
+\DoxyCodeLine{00012\ \ \ \textcolor{keyword}{const}\ \textcolor{keyword}{static}\ \textcolor{keywordtype}{unsigned}\ places\_amount\_\ =\ 4;}
+\DoxyCodeLine{00013\ \ \ std::array<Weapon,\ places\_amount\_>\ weapons\_\ =}
+\DoxyCodeLine{00014\ \ \ \ \ \ \ \{\};\ \textcolor{comment}{//\ CCW\ starting\ from\ right\ side;}}
+\DoxyCodeLine{00015\ \ \ \textcolor{keywordtype}{double}\ armour\_\ =\ 0.0;}
+\DoxyCodeLine{00016\ \ \ \textcolor{keywordtype}{unsigned}\ weapons\_installed\_\ =\ 0;}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00018\ \ \ std::shared\_ptr<Ship>\ \mbox{\hyperlink{structMilitaryShip_a6f871f663eb89b2ca2b2abc00f9acab7}{clone}}()\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keywordflow}{return}\ std::make\_shared<MilitaryShip>(*\textcolor{keyword}{this});}
+\DoxyCodeLine{00020\ \ \ \}}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \ \ \mbox{\hyperlink{structMilitaryShip}{MilitaryShip}}()\ \{\};}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \ \ \mbox{\hyperlink{structMilitaryShip}{MilitaryShip}}(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keyword}{const}\ std::string\ \&\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\_model\_}},}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structCaptain}{Captain}}\ \&captain,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_speed,}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_health,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&cost,}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&armour)}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ :\ \mbox{\hyperlink{structShip}{Ship}}(name,\ \mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\_model\_}},\ captain,\ max\_speed,\ max\_health,\ cost),}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ armour\_(armour)\ \{\};}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \ \ \mbox{\hyperlink{structMilitaryShip}{MilitaryShip}}(\textcolor{keyword}{const}\ std::string\ \&\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\_model\_}},\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_speed,}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&max\_health,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&cost,}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&armour)}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ :\ \mbox{\hyperlink{structShip}{Ship}}(\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\_model\_}},\ max\_speed,\ max\_health,\ cost),}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ armour\_(armour)\ \{\};}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00037\ \ \ \mbox{\hyperlink{structMilitaryShip}{MilitaryShip}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{structMilitaryShip}{MilitaryShip}}\ \&ship)\ \{}
+\DoxyCodeLine{00038\ \ \ \ \ \mbox{\hyperlink{structShip_a68f9cc97aaf2aea397e9f5a1ae8c7f0b}{name\_}}\ =\ ship.\mbox{\hyperlink{structShip_a68f9cc97aaf2aea397e9f5a1ae8c7f0b}{name\_}};}
+\DoxyCodeLine{00039\ \ \ \ \ \mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\_model\_}}\ =\ ship.\mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\_model\_}};}
+\DoxyCodeLine{00040\ \ \ \ \ \mbox{\hyperlink{structShip_a48cbafc69653feedf58919bbe6814ac9}{captain\_}}\ =\ ship.\mbox{\hyperlink{structShip_a48cbafc69653feedf58919bbe6814ac9}{captain\_}};}
+\DoxyCodeLine{00041\ \ \ \ \ \mbox{\hyperlink{structShip_a080959e7b7de3abb5f24b5c32bb6f406}{max\_speed\_}}\ =\ ship.\mbox{\hyperlink{structShip_a080959e7b7de3abb5f24b5c32bb6f406}{max\_speed\_}};\ \textcolor{comment}{//\ speed\ in\ m/s}}
+\DoxyCodeLine{00042\ \ \ \ \ \mbox{\hyperlink{structShip_aca0d797bff7879ca0130cbe02d79c185}{current\_speed\_}}\ =\ ship.\mbox{\hyperlink{structShip_aca0d797bff7879ca0130cbe02d79c185}{current\_speed\_}};}
+\DoxyCodeLine{00043\ \ \ \ \ \mbox{\hyperlink{structShip_a0bb2f0df299cd5db2264633ab5e14594}{max\_health\_}}\ =\ ship.\mbox{\hyperlink{structShip_a0bb2f0df299cd5db2264633ab5e14594}{max\_health\_}};}
+\DoxyCodeLine{00044\ \ \ \ \ \mbox{\hyperlink{structShip_acb553f891f1e62ef0b823e77485cf3ee}{current\_health\_}}\ =\ ship.\mbox{\hyperlink{structShip_acb553f891f1e62ef0b823e77485cf3ee}{current\_health\_}};}
+\DoxyCodeLine{00045\ \ \ \ \ \mbox{\hyperlink{structShip_adb464d512dd463939efc2744c4ea1515}{cost\_}}\ =\ ship.\mbox{\hyperlink{structShip_adb464d512dd463939efc2744c4ea1515}{cost\_}};}
+\DoxyCodeLine{00046\ \ \ \ \ \mbox{\hyperlink{structShip_af2307213d4b133334b9002fe20ce4768}{coords\_}}\ =\ ship.\mbox{\hyperlink{structShip_af2307213d4b133334b9002fe20ce4768}{coords\_}};\ \textcolor{comment}{//\ coords\ in\ m}}
+\DoxyCodeLine{00047\ \ \ \ \ armour\_\ =\ ship.armour\_;}
+\DoxyCodeLine{00048\ \ \ \}}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ \ \ \textcolor{keywordtype}{void}\ add\_weapon(\textcolor{keyword}{const}\ \mbox{\hyperlink{classWeapon}{Weapon}}\ \&weapon)\textcolor{keyword}{\ override\ }\{}
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{keywordflow}{if}\ (weapons\_installed\_\ ==\ places\_amount\_)\ \{}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}NO\ PLACES\ LEFT\ FOR\ WEAPONS"{}});}
+\DoxyCodeLine{00053\ \ \ \ \ \}}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ \ \ \ \ weapons\_[weapons\_installed\_++]\ =\ weapon;}
+\DoxyCodeLine{00056\ \ \ \ \ \mbox{\hyperlink{structShip_adb464d512dd463939efc2744c4ea1515}{cost\_}}\ +=\ weapon.cost();}
+\DoxyCodeLine{00057\ \ \ \}}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00059\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structMilitaryShip_abab13b561156769da7e1b656a9bdf5f4}{take\_damage}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \&amount)\textcolor{keyword}{\ override\ }\{}
+\DoxyCodeLine{00060\ \ \ \ \ \textcolor{keywordtype}{double}\ health\_damage\ =\ amount\ -\/\ armour\_;}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00062\ \ \ \ \ \textcolor{keywordflow}{if}\ (health\_damage\ >=\ 0.0)\ \{}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ armour\_\ =\ 0.0;}
+\DoxyCodeLine{00064\ \ \ \ \ \}}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordflow}{if}\ (health\_damage\ <\ 0.0)\ \{}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ armour\_\ =\ (-\/1)\ *\ health\_damage;}
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00069\ \ \ \ \ \}}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keywordflow}{if}\ (health\_damage\ >=\ \mbox{\hyperlink{structShip_acb553f891f1e62ef0b823e77485cf3ee}{current\_health\_}})\ \{}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \mbox{\hyperlink{structShip_acb553f891f1e62ef0b823e77485cf3ee}{current\_health\_}}\ =\ 0.0;}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00074\ \ \ \ \ \}}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00076\ \ \ \ \ \mbox{\hyperlink{structShip_acb553f891f1e62ef0b823e77485cf3ee}{current\_health\_}}\ -\/=\ health\_damage;}
+\DoxyCodeLine{00077\ \ \ \}}
+\DoxyCodeLine{00078\ }
+\DoxyCodeLine{00079\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structMilitaryShip_a1b01e97478c067f17094facbe60b17f7}{output}}(std::ostream\ \&os)\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00080\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Name:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a68f9cc97aaf2aea397e9f5a1ae8c7f0b}{name\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00081\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Model:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\_model\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00082\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Captain:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a48cbafc69653feedf58919bbe6814ac9}{captain\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00083\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Max\ speed:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a080959e7b7de3abb5f24b5c32bb6f406}{max\_speed\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00084\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Current\ speed:\ "{}}\ <<\ \mbox{\hyperlink{structShip_aca0d797bff7879ca0130cbe02d79c185}{current\_speed\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00085\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Max\ health:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a0bb2f0df299cd5db2264633ab5e14594}{max\_health\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00086\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Current\ health:\ "{}}\ <<\ \mbox{\hyperlink{structShip_acb553f891f1e62ef0b823e77485cf3ee}{current\_health\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00087\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Cost:\ "{}}\ <<\ \mbox{\hyperlink{structShip_adb464d512dd463939efc2744c4ea1515}{cost\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00088\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Coords:\ "{}}\ <<\ \mbox{\hyperlink{structShip_af2307213d4b133334b9002fe20ce4768}{coords\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00089\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Armour:\ "{}}\ <<\ armour\_\ <<\ std::endl;}
+\DoxyCodeLine{00090\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Weapons\ installed:\ "{}}\ <<\ weapons\_installed\_;}
+\DoxyCodeLine{00091\ \ \ \}}
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00093\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structMilitaryShip_a31d8be8cce036878d5dbf2ef4012b5a6}{shop\_output}}(std::ostream\ \&os)\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00094\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Model:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a30bc21b8294d924a5e23cfc934a1a00f}{ship\_model\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00095\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Max\ speed:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a080959e7b7de3abb5f24b5c32bb6f406}{max\_speed\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00096\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Max\ health:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a0bb2f0df299cd5db2264633ab5e14594}{max\_health\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00097\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Cost:\ "{}}\ <<\ \mbox{\hyperlink{structShip_adb464d512dd463939efc2744c4ea1515}{cost\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00098\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Armour:\ "{}}\ <<\ armour\_;}
+\DoxyCodeLine{00099\ \ \ \}}
+\DoxyCodeLine{00100\ }
+\DoxyCodeLine{00101\ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structMilitaryShip_ad3a6a63c794d75c7f27360d64f858209}{mission\_output}}(std::ostream\ \&os)\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00102\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Name:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a68f9cc97aaf2aea397e9f5a1ae8c7f0b}{name\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00103\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Captain:\ "{}}\ <<\ \mbox{\hyperlink{structShip_a48cbafc69653feedf58919bbe6814ac9}{captain\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00104\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Speed:\ "{}}\ <<\ \mbox{\hyperlink{structShip_aca0d797bff7879ca0130cbe02d79c185}{current\_speed\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00105\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Health:\ "{}}\ <<\ \mbox{\hyperlink{structShip_acb553f891f1e62ef0b823e77485cf3ee}{current\_health\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00106\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Location:\ "{}}\ <<\ \mbox{\hyperlink{structShip_af2307213d4b133334b9002fe20ce4768}{coords\_}}\ <<\ std::endl;}
+\DoxyCodeLine{00107\ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}Armour:\ "{}}\ <<\ armour\_;}
+\DoxyCodeLine{00108\ \ \ \}}
+\DoxyCodeLine{00109\ }
+\DoxyCodeLine{00110\ }
+\DoxyCodeLine{00111\ \ \ \textcolor{keywordtype}{unsigned}\ max\_weapons\_amount()\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00112\ \ \ \ \ \textcolor{keywordflow}{return}\ places\_amount\_;}
+\DoxyCodeLine{00113\ \ \ \}}
+\DoxyCodeLine{00114\ }
+\DoxyCodeLine{00115\ \ \ \textcolor{comment}{//\ UPGRADE:\ shoot\ only\ from\ valid\ side}}
+\DoxyCodeLine{00116\ \ \ \textcolor{comment}{//\ UPGRADE:\ auto\_shoot\ from\ weapon\ during\ time}}
+\DoxyCodeLine{00117\ \ \ \textcolor{keywordtype}{double}\ try\_shoot(\textcolor{keyword}{const}\ \mbox{\hyperlink{structPoint}{Point}}\ \&target)\textcolor{keyword}{\ override\ }\{}
+\DoxyCodeLine{00118\ \ \ \ \ \textcolor{keywordtype}{double}\ damage\_amount\ =\ 0.0;}
+\DoxyCodeLine{00119\ \ \ \ \ std::for\_each(weapons\_.begin(),\ weapons\_.end(),\ [\&](\mbox{\hyperlink{classWeapon}{Weapon}}\ \&weapon)\ \{}
+\DoxyCodeLine{00120\ \ \ \ \ \ \ damage\_amount\ +=\ weapon.single\_shoot(coords\_,\ target);}
+\DoxyCodeLine{00121\ \ \ \ \ \});}
+\DoxyCodeLine{00122\ \ \ \ \ \textcolor{keywordflow}{return}\ damage\_amount;}
+\DoxyCodeLine{00123\ \ \ \};}
+\DoxyCodeLine{00124\ }
+\DoxyCodeLine{00125\ \ \ \textcolor{keywordtype}{void}\ try\_shoot(std::shared\_ptr<Ship>\ ship)\textcolor{keyword}{\ override\ }\{}
+\DoxyCodeLine{00126\ \ \ \ \ \textcolor{keywordtype}{double}\ damage\_amount\ =\ 0.0;}
+\DoxyCodeLine{00127\ }
+\DoxyCodeLine{00128\ \ \ \ \ std::for\_each(weapons\_.begin(),\ weapons\_.end(),\ [\&](\mbox{\hyperlink{classWeapon}{Weapon}}\ \&weapon)\ \{}
+\DoxyCodeLine{00129\ \ \ \ \ \ \ damage\_amount\ +=\ weapon.single\_shoot(coords\_,\ ship-\/>coords\_);}
+\DoxyCodeLine{00130\ \ \ \ \ \});}
+\DoxyCodeLine{00131\ \ \ \ \ }
+\DoxyCodeLine{00132\ \ \ \ \ ship-\/>take\_damage(damage\_amount);}
+\DoxyCodeLine{00133\ \ \ \}}
+\DoxyCodeLine{00134\ \};}
+\DoxyCodeLine{00135\ }
+\DoxyCodeLine{00136\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ MILITARY\_SHIP\_HPP}}
+
+\end{DoxyCode}
