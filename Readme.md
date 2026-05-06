@@ -19,16 +19,18 @@ Go to build directory
 Finally, run make
 `make`
 
-Main program called `program` will appear in `3/build/src` directory.
-Tests program will appear in `3/build/tests/` directory.
+Main program called `program` will appear in `build/src` directory.
+Tests program will appear in `build/tests/` directory.
 
 ## How to run game
 
-a JSON file named `config.json` is required to start game
+a JSON file named `config.json` is required to start game.
+
 An example of a JSON file could be found in project root directory
 
 EXAMPLE
 you can simply run game with default config `./build/src/program`
+
 or you can replace config.json file with your own
 
 ## Game rules
