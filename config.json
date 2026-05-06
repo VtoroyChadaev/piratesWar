@@ -1,0 +1,92 @@
+{
+  "cargo_bases": [
+    { "x": 100.0, "y": 200.0, "width": 100.0, "height": 150.0 },
+    { "x": 2000.0, "y": 4000.0, "width": 150.0, "height": 100.0 }
+  ],
+  "pirates_bases": [
+    { "x": 200.0, "y": 400.0, "max_capacity": 6, "range": 100.0 },
+    { "x": 850.0, "y": 1700.0, "max_capacity": 5, "range": 300.0 }
+  ],
+  "ships": [
+    { 
+      "model": "Cargo_101", 
+      "max_speed": 40.0, 
+      "max_health": 150.0, 
+      "cost": 2000.0, 
+      "max_load": 2000.0 
+    },
+    { 
+      "model": "Cargo_102", 
+      "max_speed": 38.0, 
+      "max_health": 150.0, 
+      "cost": 2200.0, 
+      "max_load": 2500.0 
+    },
+    { 
+      "model": "CG_58", 
+      "max_speed": 55.0, 
+      "max_health": 500.0, 
+      "cost": 5000.0, 
+      "armour": 100.0
+    },
+    { 
+      "model": "CG_59", 
+      "max_speed": 50.0, 
+      "max_health": 480.0, 
+      "cost": 4500.0, 
+      "armour": 90.0
+    },
+    { 
+      "model": "LSD_50", 
+      "max_speed": 30.0, 
+      "max_health": 410.0, 
+      "cost": 4000.0,
+      "armour": 40.0, 
+      "max_load": 800.0 
+    },
+    { 
+      "model": "LSD_44", 
+      "max_speed": 25.0, 
+      "max_health": 390.0, 
+      "cost": 3800.0,
+      "armour": 35.0, 
+      "max_load": 900.0 
+    },
+    { 
+      "model": "RubberBoat", 
+      "max_speed": 50.0, 
+      "max_health": 30.0, 
+      "cost": 100.0, 
+      "armour": 0.0
+    }
+  ],
+  "weapons": [
+    { 
+      "model": "LaserCannon", 
+      "damage": 40.0, 
+      "firing_rate": 1, 
+      "shooting_range": 500.0, 
+      "max_ammo": 20, 
+      "cost": 1000.0 
+    },
+    { 
+      "model": "MiniGun", 
+      "damage": 0.8, 
+      "firing_rate": 10, 
+      "shooting_range": 300.0, 
+      "max_ammo": 300, 
+      "cost": 200.0 
+    },
+    { 
+      "model": "AK-47", 
+      "damage": 1.0, 
+      "firing_rate": 2, 
+      "shooting_range": 300.0, 
+      "max_ammo": 30, 
+      "cost": 50.0 
+    }
+
+  ],
+  "budget": 15000.0,
+  "cargo": 4500.0
+}
