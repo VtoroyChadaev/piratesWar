@@ -28,7 +28,8 @@ a JSON file named `config.json` is required to start game.
 
 An example of a JSON file could be found in project root directory
 
-EXAMPLE
+**EXAMPLE**
+
 you can simply run game with default config `./build/src/program`
 
 or you can replace config.json file with your own
